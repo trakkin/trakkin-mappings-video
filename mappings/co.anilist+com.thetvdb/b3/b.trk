@@ -1,0 +1,32 @@
+#[discovered name tags dates size]
+co.anilist://media/131863 :: episode(episode=1..12) <=> com.thetvdb://series/401619 :: episode(episode=1..12, order=official, season=1)
+
+#[discovered name tags dates size]
+co.anilist://media/131863 <=> com.thetvdb://series/401619
+
+#[discovered through "net.myanimelist" through "org.themoviedb"]
+co.anilist://media/19479 :: episode(episode=1) <=> com.thetvdb://series/127221 :: episode(episode=1, order=official, season=0)
+
+#[discovered name tags dates size]
+co.anilist://media/131863 :: episode(episode=1..12) <=> com.thetvdb://series/401619 :: episode(episode=1..12, order=absolute, season=1)
+
+#[discovered through "net.anidb" through "net.myanimelist" through "org.themoviedb"]
+co.anilist://media/20853 :: episode(episode=1..12) <=> com.thetvdb://series/279827 :: episode(episode=1..12, order=alternate, season=2)
+
+#[discovered through "net.myanimelist" through "org.themoviedb"]
+co.anilist://media/19479 <=> com.thetvdb://series/127221 :: episode(episode=13, order=absolute, season=1)
+
+#[discovered through "net.myanimelist" through "org.themoviedb"]
+co.anilist://media/19479 <=> com.thetvdb://series/127221 :: episode(episode=1, order=official, season=0)
+
+#[discovered through "net.anidb" through "net.myanimelist" through "org.themoviedb"]
+co.anilist://media/20853 <=> com.thetvdb://series/279827 :: season(order=alternate, season=2)
+
+#[discovered through "net.myanimelist" through "org.themoviedb"]
+co.anilist://media/19479 :: episode(episode=1) <=> com.thetvdb://series/127221 :: episode(episode=13, order=absolute, season=1)
+
+#[discovered through "net.anidb" through "net.myanimelist" through "org.themoviedb"]
+co.anilist://media/20853 :: episode(episode=1..12) <=> com.thetvdb://series/279827 :: episode(episode=13..24, order=absolute, season=1)
+
+#[discovered through "net.anidb" through "net.myanimelist" through "org.themoviedb"]
+co.anilist://media/20853 :: episode(episode=1..12) <=> com.thetvdb://series/279827 :: episode(episode=13..24, order=official, season=1)

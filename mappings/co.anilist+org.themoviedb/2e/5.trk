@@ -1,0 +1,11 @@
+#[discovered name tags dates]
+co.anilist://media/454 <=> org.themoviedb://movie/573554
+
+#[discovered tags relation dates titles]
+co.anilist://media/454 <=> org.themoviedb://tv/333800 :: episode(episode=3, season=0)
+
+#[discovered tags relation dates titles]
+co.anilist://media/454 :: episode(episode=1) <=> org.themoviedb://tv/333800 :: episode(episode=3, season=0)
+
+#[discovered through "net.anidb" through "net.myanimelist" through "com.thetvdb"]
+co.anilist://media/128890 :: episode(episode=1..17) <=> org.themoviedb://tv/76128 :: episode(episode=14..30, season=3)

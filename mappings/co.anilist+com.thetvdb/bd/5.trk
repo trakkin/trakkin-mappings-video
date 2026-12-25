@@ -1,0 +1,8 @@
+#[discovered name tags dates]
+co.anilist://media/2019 <=> com.thetvdb://movie/81601
+
+#[discovered tags relation dates]
+co.anilist://media/2019 :: episode(episode=1) <=> com.thetvdb://series/100171 :: episode(episode=7, order=official, season=0)
+
+#[discovered tags relation dates]
+co.anilist://media/2019 <=> com.thetvdb://series/100171 :: episode(episode=7, order=official, season=0)

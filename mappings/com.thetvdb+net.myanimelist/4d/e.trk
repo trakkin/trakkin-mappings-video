@@ -1,0 +1,11 @@
+#[discovered through "net.anidb" through "co.anilist" through "org.themoviedb"]
+net.myanimelist://anime/39936 <=> com.thetvdb://series/375717
+
+#[discovered through "net.anidb" through "co.anilist" through "org.themoviedb"]
+net.myanimelist://anime/39936 :: episode(episode=1..52) <=> com.thetvdb://series/375717 :: episode(episode=1..52, order=absolute, season=1)
+
+#[discovered through "net.anidb" through "co.anilist" through "org.themoviedb"]
+net.myanimelist://anime/59985 <=> com.thetvdb://movie/374098
+
+#[discovered through "net.anidb" through "co.anilist" through "org.themoviedb"]
+net.myanimelist://anime/39936 :: episode(episode=1..52) <=> com.thetvdb://series/375717 :: episode(episode=1..52, order=official, season=1)

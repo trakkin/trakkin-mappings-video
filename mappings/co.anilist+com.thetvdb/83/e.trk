@@ -1,0 +1,23 @@
+#[discovered name tags dates]
+co.anilist://media/2017 <=> com.thetvdb://movie/68235
+
+#[discovered through "net.anidb" through "net.myanimelist" through "org.themoviedb"]
+co.anilist://media/7596 <=> com.thetvdb://series/214891 :: season(order=dvd, season=1)
+
+#[discovered through "net.anidb" through "net.myanimelist" through "org.themoviedb"]
+co.anilist://media/7596 :: episode(episode=1..9) <=> com.thetvdb://series/214891 :: episode(episode=1..9, order=official, season=0)
+
+#[discovered tags relation dates]
+co.anilist://media/2017 :: episode(episode=1) <=> com.thetvdb://series/120151 :: episode(episode=2, order=official, season=0)
+
+#[discovered through "net.anidb" through "net.myanimelist" through "org.themoviedb"]
+co.anilist://media/7596 :: episode(episode=1..9) <=> com.thetvdb://series/214891 :: episode(episode=1..9, order=dvd, season=1)
+
+#[discovered tags relation dates size]
+co.anilist://media/118630 <=> com.thetvdb://series/261667 :: season(order=official, season=16)
+
+#[discovered tags relation dates]
+co.anilist://media/2017 <=> com.thetvdb://series/120151 :: episode(episode=2, order=official, season=0)
+
+#[discovered tags relation dates size]
+co.anilist://media/118630 :: episode(episode=1..47) <=> com.thetvdb://series/261667 :: episode(episode=1..47, order=official, season=16)

@@ -1,0 +1,14 @@
+#[discovered name tags titles size]
+net.myanimelist://anime/600 :: episode(episode=1..12) <=> com.thetvdb://series/182691 :: episode(episode=1..12, order=official, season=1)
+
+#[discovered name tags dates size]
+net.myanimelist://anime/229 <=> com.thetvdb://series/82856
+
+#[discovered name tags dates size]
+net.myanimelist://anime/229 :: episode(episode=1..12) <=> com.thetvdb://series/82856 :: episode(episode=1..12, order=absolute, season=1)
+
+#[discovered name tags titles size]
+net.myanimelist://anime/600 <=> com.thetvdb://series/182691
+
+#[discovered name tags dates size]
+net.myanimelist://anime/229 :: episode(episode=1..12) <=> com.thetvdb://series/82856 :: episode(episode=1..12, order=official, season=1)

@@ -1,0 +1,23 @@
+#[discovered name tags relation dates size]
+net.myanimelist://anime/42952 :: episode(episode=1..12) <=> org.themoviedb://tv/110934 :: episode(episode=1..12, season=2)
+
+#[discovered name tags dates]
+net.myanimelist://anime/38321 <=> org.themoviedb://movie/1315082
+
+#[discovered name tags relation dates size]
+net.myanimelist://anime/42952 <=> org.themoviedb://tv/110934 :: season(season=2)
+
+#[discovered name tags relation dates]
+net.myanimelist://anime/19619 :: episode(episode=1) <=> org.themoviedb://tv/91426 :: episode(episode=1, season=0)
+
+#[discovered through "net.anidb" through "co.anilist" through "com.thetvdb"]
+net.myanimelist://anime/1600 :: episode(episode=1..13) <=> org.themoviedb://tv/95572 :: episode(episode=1..13, season=1)
+
+#[discovered name tags relation dates]
+net.myanimelist://anime/19619 <=> org.themoviedb://tv/91426 :: episode(episode=1, season=0)
+
+#[discovered through "net.anidb" through "co.anilist" through "com.thetvdb"]
+net.myanimelist://anime/1600 <=> org.themoviedb://tv/95572
+
+#[discovered name dates]
+net.myanimelist://anime/32920 <=> org.themoviedb://movie/998686

@@ -1,0 +1,8 @@
+#[discovered through "net.myanimelist" through "org.themoviedb"]
+co.anilist://media/422 :: episode(episode=1..2) <=> com.thetvdb://series/79022 :: episode(episode=2..3, order=official, season=0)
+
+#[discovered through "net.myanimelist" through "org.themoviedb"]
+co.anilist://media/422 <=> com.thetvdb://series/79022 :: season(order=dvd, season=2)
+
+#[discovered through "net.myanimelist" through "org.themoviedb"]
+co.anilist://media/422 :: episode(episode=1..2) <=> com.thetvdb://series/79022 :: episode(episode=1..2, order=dvd, season=2)

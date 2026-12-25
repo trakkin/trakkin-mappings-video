@@ -1,0 +1,47 @@
+#[discovered name tags dates size]
+net.myanimelist://anime/37223 <=> org.themoviedb://tv/80770
+
+#[discovered name tags dates size]
+net.myanimelist://anime/37223 :: episode(episode=1..6) <=> org.themoviedb://tv/80770 :: episode(episode=1..6, season=1)
+
+#[discovered name tags dates size]
+net.myanimelist://anime/4356 :: episode(episode=1..2) <=> org.themoviedb://tv/89830 :: episode(episode=1..2, season=1)
+
+#[discovered name tags titles]
+net.myanimelist://anime/7496 :: episode(episode=1) <=> org.themoviedb://tv/34660 :: episode(episode=5, season=0)
+
+#[discovered name tags relation dates titles size]
+net.myanimelist://anime/16592 :: episode(episode=1..13) <=> org.themoviedb://tv/49471 :: episode(episode=1..13, season=1)
+
+#[discovered name tags dates]
+net.myanimelist://anime/10196 <=> org.themoviedb://movie/104125
+
+#[discovered name tags titles]
+net.myanimelist://anime/7496 <=> org.themoviedb://tv/34660 :: episode(episode=5, season=0)
+
+#[discovered name tags dates]
+net.myanimelist://anime/1776 <=> org.themoviedb://movie/82586
+
+#[discovered name tags relation dates titles size]
+net.myanimelist://anime/16592 <=> org.themoviedb://tv/49471 :: season(season=1)
+
+#[discovered name tags relation dates titles size]
+net.myanimelist://anime/39355 :: episode(episode=1..21) <=> org.themoviedb://tv/82879 :: episode(episode=1..21, season=2)
+
+#[discovered through "net.anidb" through "co.anilist" through "com.thetvdb"]
+net.myanimelist://anime/7496 <=> org.themoviedb://movie/452186
+
+#[discovered name tags dates size]
+net.myanimelist://anime/4356 <=> org.themoviedb://tv/89830
+
+#[discovered name tags relation dates titles size]
+net.myanimelist://anime/39355 <=> org.themoviedb://tv/82879 :: season(season=2)
+
+#[discovered name tags dates titles size]
+net.myanimelist://anime/36009 :: episode(episode=1..12) <=> org.themoviedb://tv/74188 :: episode(episode=1..12, season=1)
+
+#[discovered name tags dates titles size]
+net.myanimelist://anime/36009 <=> org.themoviedb://tv/74188
+
+#[discovered name dates]
+net.myanimelist://anime/43897 <=> org.themoviedb://movie/998682

@@ -1,0 +1,44 @@
+#[discovered name tags relation dates size]
+co.anilist://media/137726 :: episode(episode=1..12) <=> com.thetvdb://series/328670 :: episode(episode=1..12, order=official, season=6)
+
+#[discovered name tags dates size]
+co.anilist://media/100112 <=> com.thetvdb://series/354602
+
+#[discovered name tags relation dates titles]
+co.anilist://media/21684 :: episode(episode=1) <=> com.thetvdb://series/278329 :: episode(episode=8, order=official, season=0)
+
+#[discovered name tags relation dates]
+co.anilist://media/185537 :: episode(episode=1) <=> com.thetvdb://series/79654 :: episode(episode=116, order=official, season=0)
+
+#[discovered name tags dates]
+co.anilist://media/21684 <=> com.thetvdb://movie/27507
+
+#[discovered name tags dates size]
+co.anilist://media/100112 :: episode(episode=1..12) <=> com.thetvdb://series/354602 :: episode(episode=1..12, order=official, season=1)
+
+#[discovered name tags dates size]
+co.anilist://media/100112 :: episode(episode=1..12) <=> com.thetvdb://series/354602 :: episode(episode=1..12, order=absolute, season=1)
+
+#[discovered name tags relation dates]
+co.anilist://media/117074 <=> com.thetvdb://series/357471 :: episode(episode=1, order=official, season=0)
+
+#[discovered name tags relation dates]
+co.anilist://media/117074 :: episode(episode=1) <=> com.thetvdb://series/357471 :: episode(episode=1, order=official, season=0)
+
+#[discovered name tags relation dates size]
+co.anilist://media/137726 :: episode(episode=1..12) <=> com.thetvdb://series/328670 :: episode(episode=61..72, order=absolute, season=1)
+
+#[discovered name tags relation dates]
+co.anilist://media/185537 <=> com.thetvdb://series/79654 :: episode(episode=116, order=official, season=0)
+
+#[discovered name tags]
+co.anilist://media/185537 <=> com.thetvdb://movie/362572
+
+#[discovered name tags relation dates titles]
+co.anilist://media/21684 <=> com.thetvdb://series/278329 :: episode(episode=8, order=official, season=0)
+
+#[discovered name tags relation dates size]
+co.anilist://media/137726 <=> com.thetvdb://series/328670 :: season(order=official, season=6)
+
+#[discovered through "net.anidb" through "net.myanimelist" through "org.themoviedb"]
+co.anilist://media/117074 <=> com.thetvdb://movie/342742

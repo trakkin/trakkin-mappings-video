@@ -1,0 +1,14 @@
+#[discovered name tags dates titles size]
+net.myanimelist://anime/1312 <=> com.thetvdb://series/131261
+
+#[discovered name tags dates titles size]
+net.myanimelist://anime/1312 :: episode(episode=1..26) <=> com.thetvdb://series/131261 :: episode(episode=1..26, order=absolute, season=1)
+
+#[discovered name tags dates titles size]
+net.myanimelist://anime/1312 :: episode(episode=1..26) <=> com.thetvdb://series/131261 :: episode(episode=1..26, order=official, season=1)
+
+#[discovered name tags dates]
+net.myanimelist://anime/42030 <=> com.thetvdb://movie/199664
+
+#[discovered name tags dates]
+net.myanimelist://anime/13271 <=> com.thetvdb://movie/23971

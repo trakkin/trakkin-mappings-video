@@ -1,0 +1,35 @@
+#[discovered through "net.anidb" through "net.myanimelist" through "org.themoviedb"]
+co.anilist://media/5647 :: episode(episode=1..3) <=> com.thetvdb://series/273223 :: episode(episode=21..23, order=absolute, season=1)
+
+#[discovered name tags relation dates size]
+co.anilist://media/116147 :: episode(episode=1..12) <=> com.thetvdb://series/319995 :: episode(episode=1..12, order=dvd, season=3)
+
+#[discovered name tags relation dates size]
+co.anilist://media/116147 <=> com.thetvdb://series/319995 :: season(order=dvd, season=3)
+
+#[discovered name tags relation dates titles]
+co.anilist://media/14349 <=> com.thetvdb://series/318161 :: episode(episode=1, order=dvd, season=0)
+
+#[discovered through "net.anidb" through "net.myanimelist" through "org.themoviedb"]
+co.anilist://media/5647 :: episode(episode=1..3) <=> com.thetvdb://series/273223 :: episode(episode=9..11, order=official, season=0)
+
+#[discovered name tags dates]
+co.anilist://media/14349 <=> com.thetvdb://movie/11890
+
+#[discovered name tags relation dates titles]
+co.anilist://media/14349 <=> com.thetvdb://series/318161 :: episode(episode=1, order=official, season=0)
+
+#[discovered name tags relation dates titles]
+co.anilist://media/14349 :: episode(episode=1) <=> com.thetvdb://series/318161 :: episode(episode=1, order=dvd, season=0)
+
+#[discovered name tags relation dates size]
+co.anilist://media/116147 :: episode(episode=1..12) <=> com.thetvdb://series/319995 :: episode(episode=25..36, order=absolute, season=1)
+
+#[discovered name tags relation dates titles]
+co.anilist://media/14349 :: episode(episode=1) <=> com.thetvdb://series/318161 :: episode(episode=1, order=official, season=0)
+
+#[discovered name tags relation dates size]
+co.anilist://media/116147 :: episode(episode=1..12) <=> com.thetvdb://series/319995 :: episode(episode=1..12, order=official, season=3)
+
+#[discovered name tags relation dates size]
+co.anilist://media/116147 <=> com.thetvdb://series/319995 :: season(order=official, season=3)

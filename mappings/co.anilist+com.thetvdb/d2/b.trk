@@ -1,0 +1,41 @@
+#[discovered name tags relation dates]
+co.anilist://media/1773 :: episode(episode=1) <=> com.thetvdb://series/79156 :: episode(episode=5, order=official, season=0)
+
+#[discovered name tags dates]
+co.anilist://media/1773 <=> com.thetvdb://movie/21232
+
+#[discovered name tags relation dates]
+co.anilist://media/1773 <=> com.thetvdb://series/79156 :: episode(episode=5, order=official, season=0)
+
+#[discovered tags relation dates titles]
+co.anilist://media/11531 :: episode(episode=1) <=> com.thetvdb://series/252472 :: episode(episode=1, order=absolute, season=1)
+
+#[discovered tags relation dates titles]
+co.anilist://media/11531 <=> com.thetvdb://series/252472 :: episode(episode=1, order=official, season=0)
+
+#[discovered name tags dates size]
+co.anilist://media/108444 <=> com.thetvdb://series/361754
+
+#[discovered tags relation dates titles]
+co.anilist://media/11531 <=> com.thetvdb://series/252472 :: episode(episode=1, order=absolute, season=1)
+
+#[discovered name tags dates]
+co.anilist://media/3465 <=> com.thetvdb://movie/293924
+
+#[discovered name tags dates size]
+co.anilist://media/108444 :: episode(episode=1..12) <=> com.thetvdb://series/361754 :: episode(episode=1..12, order=official, season=1)
+
+#[discovered name tags relation dates titles]
+co.anilist://media/8522 :: episode(episode=1) <=> com.thetvdb://series/407194 :: episode(episode=1, order=official, season=0)
+
+#[discovered name tags relation dates titles]
+co.anilist://media/8522 <=> com.thetvdb://series/407194 :: episode(episode=1, order=official, season=0)
+
+#[discovered tags relation dates titles]
+co.anilist://media/11531 :: episode(episode=1) <=> com.thetvdb://series/252472 :: episode(episode=1, order=official, season=0)
+
+#[discovered through "net.anidb" through "net.myanimelist" through "org.themoviedb"]
+co.anilist://media/11531 <=> com.thetvdb://movie/67652
+
+#[discovered name tags dates size]
+co.anilist://media/108444 :: episode(episode=1..12) <=> com.thetvdb://series/361754 :: episode(episode=1..12, order=absolute, season=1)

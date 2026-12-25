@@ -1,0 +1,17 @@
+#[discovered name tags dates size]
+co.anilist://media/21686 :: episode(episode=1..12) <=> org.themoviedb://tv/68188 :: episode(episode=1..12, season=1)
+
+#[discovered tags relation dates size]
+co.anilist://media/2595 :: episode(episode=1..13) <=> org.themoviedb://tv/26444 :: episode(episode=1..13, season=3)
+
+#[discovered through "net.anidb" through "net.myanimelist"]
+co.anilist://media/97916 :: episode(episode=1..6) <=> org.themoviedb://tv/71785 :: episode(episode=11..16, season=0)
+
+#[discovered through "net.anidb" through "net.myanimelist" through "com.thetvdb"]
+co.anilist://media/15067 <=> org.themoviedb://movie/362477
+
+#[discovered tags relation dates size]
+co.anilist://media/2595 <=> org.themoviedb://tv/26444 :: season(season=3)
+
+#[discovered name tags dates size]
+co.anilist://media/21686 <=> org.themoviedb://tv/68188

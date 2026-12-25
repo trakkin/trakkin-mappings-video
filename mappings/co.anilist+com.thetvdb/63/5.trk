@@ -1,0 +1,41 @@
+#[discovered name tags dates size]
+co.anilist://media/4532 :: episode(episode=1..48) <=> com.thetvdb://series/245671 :: episode(episode=1..48, order=absolute, season=1)
+
+#[discovered name tags dates size]
+co.anilist://media/333 :: episode(episode=1..51) <=> com.thetvdb://series/305858 :: episode(episode=1..51, order=absolute, season=1)
+
+#[discovered tags relation dates]
+co.anilist://media/145766 <=> com.thetvdb://series/111011 :: episode(episode=10, order=official, season=0)
+
+#[discovered name tags dates]
+co.anilist://media/6567 <=> com.thetvdb://movie/188940
+
+#[discovered name tags dates size]
+co.anilist://media/4532 :: episode(episode=1..48) <=> com.thetvdb://series/245671 :: episode(episode=1..48, order=official, season=1)
+
+#[discovered name tags relation dates]
+co.anilist://media/6492 :: episode(episode=1) <=> com.thetvdb://series/74504 :: episode(episode=5, order=official, season=0)
+
+#[discovered name tags relation dates]
+co.anilist://media/6492 <=> com.thetvdb://series/74504 :: episode(episode=5, order=official, season=0)
+
+#[discovered name tags dates size]
+co.anilist://media/333 :: episode(episode=1..51) <=> com.thetvdb://series/305858 :: episode(episode=1..51, order=official, season=1)
+
+#[discovered name tags dates size]
+co.anilist://media/333 <=> com.thetvdb://series/305858
+
+#[discovered name tags dates size]
+co.anilist://media/4532 <=> com.thetvdb://series/245671
+
+#[discovered through "net.anidb" through "net.myanimelist" through "org.themoviedb"]
+co.anilist://media/6492 <=> com.thetvdb://movie/189362
+
+#[discovered name tags relation dates titles]
+co.anilist://media/6567 :: episode(episode=1) <=> com.thetvdb://series/75113 :: episode(episode=20, order=official, season=0)
+
+#[discovered tags relation dates]
+co.anilist://media/145766 :: episode(episode=1) <=> com.thetvdb://series/111011 :: episode(episode=10, order=official, season=0)
+
+#[discovered name tags relation dates titles]
+co.anilist://media/6567 <=> com.thetvdb://series/75113 :: episode(episode=20, order=official, season=0)

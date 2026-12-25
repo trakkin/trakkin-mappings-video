@@ -1,0 +1,17 @@
+#[discovered name tags relation dates size]
+co.anilist://media/21471 :: episode(episode=1..12) <=> com.thetvdb://series/304106 :: episode(episode=1..12, order=official, season=1)
+
+#[discovered name tags relation dates size]
+co.anilist://media/21471 <=> com.thetvdb://series/304106 :: season(order=official, season=1)
+
+#[discovered name tags dates size]
+co.anilist://media/853 :: episode(episode=1..26) <=> com.thetvdb://series/79713 :: episode(episode=1..26, order=absolute, season=1)
+
+#[discovered name tags dates size]
+co.anilist://media/853 :: episode(episode=1..26) <=> com.thetvdb://series/79713 :: episode(episode=1..26, order=official, season=1)
+
+#[discovered name tags relation dates size]
+co.anilist://media/21471 :: episode(episode=1..12) <=> com.thetvdb://series/304106 :: episode(episode=1..12, order=absolute, season=1)
+
+#[discovered name tags dates size]
+co.anilist://media/853 <=> com.thetvdb://series/79713

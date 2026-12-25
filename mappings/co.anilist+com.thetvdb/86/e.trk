@@ -1,0 +1,11 @@
+#[discovered name tags dates]
+co.anilist://media/14293 <=> com.thetvdb://movie/20315
+
+#[discovered name tags dates size]
+co.anilist://media/156090 <=> com.thetvdb://series/476533
+
+#[discovered name tags dates size]
+co.anilist://media/156090 :: episode(episode=1..16) <=> com.thetvdb://series/476533 :: episode(episode=1..16, order=absolute, season=1)
+
+#[discovered name tags dates size]
+co.anilist://media/156090 :: episode(episode=1..16) <=> com.thetvdb://series/476533 :: episode(episode=1..16, order=official, season=1)

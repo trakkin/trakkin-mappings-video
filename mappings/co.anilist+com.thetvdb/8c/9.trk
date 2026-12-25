@@ -1,0 +1,8 @@
+#[discovered name tags relation dates]
+co.anilist://media/7330 :: episode(episode=1) <=> com.thetvdb://series/70817 :: episode(episode=2, order=official, season=0)
+
+#[discovered through "net.anidb" through "net.myanimelist" through "org.themoviedb"]
+co.anilist://media/7330 <=> com.thetvdb://movie/115374
+
+#[discovered name tags relation dates]
+co.anilist://media/7330 <=> com.thetvdb://series/70817 :: episode(episode=2, order=official, season=0)

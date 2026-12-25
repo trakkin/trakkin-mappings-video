@@ -1,0 +1,35 @@
+#[discovered through "net.anidb" through "co.anilist" through "org.themoviedb"]
+net.myanimelist://anime/63013 :: episode(episode=1..5) <=> com.thetvdb://series/450707 :: episode(episode=6..10, order=official, season=1)
+
+#[discovered name tags relation dates titles size]
+net.myanimelist://anime/49515 <=> com.thetvdb://series/407850
+
+#[discovered name tags dates titles size]
+net.myanimelist://anime/57822 :: episode(episode=1..5) <=> com.thetvdb://series/450707 :: episode(episode=1..5, order=absolute, season=1)
+
+#[discovered through "net.anidb" through "co.anilist" through "org.themoviedb"]
+net.myanimelist://anime/2280 :: episode(episode=1..61) <=> com.thetvdb://series/71160 :: episode(episode=1..61, order=official, season=1)
+
+#[discovered through "net.anidb" through "co.anilist" through "org.themoviedb"]
+net.myanimelist://anime/2280 :: episode(episode=1..61) <=> com.thetvdb://series/71160 :: episode(episode=1..61, order=absolute, season=1)
+
+#[discovered name tags relation dates titles size]
+net.myanimelist://anime/49515 :: episode(episode=1..67) <=> com.thetvdb://series/407850 :: episode(episode=1..67, order=official, season=1)
+
+#[discovered name tags dates titles size]
+net.myanimelist://anime/57822 <=> com.thetvdb://series/450707
+
+#[discovered through "net.anidb" through "co.anilist" through "org.themoviedb"]
+net.myanimelist://anime/2280 <=> com.thetvdb://series/71160
+
+#[discovered name tags relation dates]
+net.myanimelist://anime/51780 :: episode(episode=1) <=> com.thetvdb://series/407850 :: episode(episode=1, order=official, season=0)
+
+#[discovered name tags dates titles size]
+net.myanimelist://anime/57822 :: episode(episode=1..5) <=> com.thetvdb://series/450707 :: episode(episode=1..5, order=official, season=1)
+
+#[discovered name tags relation dates]
+net.myanimelist://anime/51780 <=> com.thetvdb://series/407850 :: episode(episode=1, order=official, season=0)
+
+#[discovered name tags relation dates titles size]
+net.myanimelist://anime/49515 :: episode(episode=1..67) <=> com.thetvdb://series/407850 :: episode(episode=1..67, order=absolute, season=1)

@@ -1,0 +1,17 @@
+#[discovered name tags relation dates size]
+co.anilist://media/21792 <=> com.thetvdb://series/280410 :: season(order=official, season=2)
+
+#[discovered through "net.myanimelist" through "org.themoviedb"]
+co.anilist://media/102349 <=> com.thetvdb://movie/101227
+
+#[discovered name tags relation dates size]
+co.anilist://media/21792 :: episode(episode=1..2) <=> com.thetvdb://series/280410 :: episode(episode=1..2, order=official, season=2)
+
+#[discovered name tags relation dates size]
+co.anilist://media/2696 :: episode(episode=1..2) <=> com.thetvdb://series/82965 :: episode(episode=1..2, order=absolute, season=1)
+
+#[discovered name tags relation dates size]
+co.anilist://media/2696 :: episode(episode=1..2) <=> com.thetvdb://series/82965 :: episode(episode=1..2, order=official, season=1)
+
+#[discovered name tags relation dates size]
+co.anilist://media/2696 <=> com.thetvdb://series/82965

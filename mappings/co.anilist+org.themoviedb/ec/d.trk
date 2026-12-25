@@ -1,0 +1,5 @@
+#[discovered name tags relation dates size]
+co.anilist://media/21048 <=> org.themoviedb://tv/210064 :: season(season=2)
+
+#[discovered name tags relation dates size]
+co.anilist://media/21048 :: episode(episode=1..24) <=> org.themoviedb://tv/210064 :: episode(episode=1..24, season=2)

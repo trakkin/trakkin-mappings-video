@@ -1,0 +1,14 @@
+#[discovered name tags relation dates titles size]
+net.myanimelist://anime/925 <=> com.thetvdb://series/71475
+
+#[discovered name tags relation dates titles size]
+net.myanimelist://anime/925 :: episode(episode=1..35) <=> com.thetvdb://series/71475 :: episode(episode=1..35, order=official, season=1)
+
+#[discovered tags relation titles]
+net.myanimelist://anime/6800 <=> com.thetvdb://series/71475 :: episode(episode=1, order=official, season=0)
+
+#[discovered tags relation titles]
+net.myanimelist://anime/6800 :: episode(episode=1) <=> com.thetvdb://series/71475 :: episode(episode=1, order=official, season=0)
+
+#[discovered name tags relation dates titles size]
+net.myanimelist://anime/925 :: episode(episode=1..35) <=> com.thetvdb://series/71475 :: episode(episode=1..35, order=dvd, season=1)

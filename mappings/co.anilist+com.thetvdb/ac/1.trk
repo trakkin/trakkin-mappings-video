@@ -1,0 +1,8 @@
+#[discovered through "net.anidb" through "net.myanimelist" through "org.themoviedb"]
+co.anilist://media/158988 <=> com.thetvdb://series/351487 :: season(order=official, season=3)
+
+#[discovered through "net.anidb" through "net.myanimelist" through "org.themoviedb"]
+co.anilist://media/158988 :: episode(episode=1..12) <=> com.thetvdb://series/351487 :: episode(episode=25..36, order=absolute, season=1)
+
+#[discovered through "net.anidb" through "net.myanimelist" through "org.themoviedb"]
+co.anilist://media/158988 :: episode(episode=1..12) <=> com.thetvdb://series/351487 :: episode(episode=1..12, order=official, season=3)

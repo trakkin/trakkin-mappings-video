@@ -1,0 +1,11 @@
+#[discovered through "net.myanimelist" through "org.themoviedb"]
+co.anilist://media/6945 :: episode(episode=1) <=> com.thetvdb://series/79895 :: episode(episode=2, order=official, season=0)
+
+#[discovered through "net.anidb" through "net.myanimelist" through "org.themoviedb"]
+co.anilist://media/4095 <=> com.thetvdb://movie/110944
+
+#[discovered tags relation dates]
+co.anilist://media/1959 :: episode(episode=1..2) <=> com.thetvdb://series/232181 :: episode(episode=1..2, order=official, season=0)
+
+#[discovered through "net.myanimelist" through "org.themoviedb"]
+co.anilist://media/6945 <=> com.thetvdb://series/79895 :: episode(episode=2, order=official, season=0)

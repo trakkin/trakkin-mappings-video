@@ -1,0 +1,35 @@
+#[discovered name tags relation dates titles size]
+net.myanimelist://anime/31229 :: episode(episode=1..12) <=> com.thetvdb://series/307110 :: episode(episode=1..12, order=absolute, season=1)
+
+#[discovered name tags relation dates titles]
+net.myanimelist://anime/33994 :: episode(episode=3) <=> com.thetvdb://series/307110 :: episode(episode=4, order=official, season=0)
+
+#[discovered name tags relation dates titles]
+net.myanimelist://anime/33994 :: episode(episode=1..2) <=> com.thetvdb://series/307110 :: episode(episode=1..2, order=official, season=0)
+
+#[discovered name tags relation dates titles]
+net.myanimelist://anime/33994 :: episode(episode=4) <=> com.thetvdb://series/307110 :: episode(episode=3, order=official, season=0)
+
+#[discovered name tags dates titles size]
+net.myanimelist://anime/3425 :: episode(episode=1..25) <=> com.thetvdb://series/374678 :: episode(episode=1..25, order=official, season=1)
+
+#[discovered through "co.anilist" through "org.themoviedb"]
+net.myanimelist://anime/35593 :: episode(episode=1) <=> com.thetvdb://series/374678 :: episode(episode=26, order=official, season=1)
+
+#[discovered tags relation dates]
+net.myanimelist://anime/36803 <=> com.thetvdb://series/307110 :: episode(episode=5, order=official, season=0)
+
+#[discovered name tags dates titles size]
+net.myanimelist://anime/3425 <=> com.thetvdb://series/374678
+
+#[discovered name tags relation dates titles size]
+net.myanimelist://anime/31229 :: episode(episode=1..12) <=> com.thetvdb://series/307110 :: episode(episode=1..12, order=official, season=1)
+
+#[discovered name tags relation dates titles size]
+net.myanimelist://anime/31229 <=> com.thetvdb://series/307110
+
+#[discovered through "co.anilist" through "org.themoviedb"]
+net.myanimelist://anime/35593 <=> com.thetvdb://series/374678 :: episode(episode=26, order=official, season=1)
+
+#[discovered tags relation dates]
+net.myanimelist://anime/36803 :: episode(episode=1) <=> com.thetvdb://series/307110 :: episode(episode=5, order=official, season=0)

@@ -1,0 +1,11 @@
+#[discovered through "net.anidb" through "co.anilist" through "org.themoviedb"]
+net.myanimelist://anime/310 <=> com.thetvdb://series/401207
+
+#[discovered through "net.anidb" through "co.anilist" through "org.themoviedb"]
+net.myanimelist://anime/310 :: episode(episode=1..50) <=> com.thetvdb://series/401207 :: episode(episode=1..50, order=official, season=1)
+
+#[discovered through "net.anidb" through "co.anilist" through "org.themoviedb"]
+net.myanimelist://anime/53780 <=> com.thetvdb://movie/346874
+
+#[discovered name tags dates]
+net.myanimelist://anime/62582 <=> com.thetvdb://movie/369977

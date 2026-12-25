@@ -1,0 +1,38 @@
+#[discovered name tags dates size]
+co.anilist://media/149810 <=> com.thetvdb://series/420970
+
+#[discovered name tags relation dates size]
+co.anilist://media/101167 <=> com.thetvdb://series/289882 :: season(order=official, season=2)
+
+#[discovered name tags relation dates]
+co.anilist://media/21660 :: episode(episode=1) <=> com.thetvdb://series/289882 :: episode(episode=1, order=official, season=0)
+
+#[discovered name tags relation dates size]
+co.anilist://media/142877 :: episode(episode=1..24) <=> com.thetvdb://series/413578 :: episode(episode=1..24, order=official, season=1)
+
+#[discovered name tags relation dates]
+co.anilist://media/21660 :: episode(episode=1) <=> com.thetvdb://series/289882 :: episode(episode=60, order=absolute, season=1)
+
+#[discovered name tags dates size]
+co.anilist://media/149810 :: episode(episode=1..48) <=> com.thetvdb://series/420970 :: episode(episode=1..48, order=absolute, season=1)
+
+#[discovered name tags relation dates]
+co.anilist://media/21660 <=> com.thetvdb://series/289882 :: episode(episode=1, order=official, season=0)
+
+#[discovered name tags relation dates]
+co.anilist://media/21660 <=> com.thetvdb://series/289882 :: episode(episode=60, order=absolute, season=1)
+
+#[discovered name tags relation dates size]
+co.anilist://media/101167 :: episode(episode=1..12) <=> com.thetvdb://series/289882 :: episode(episode=1..12, order=official, season=2)
+
+#[discovered name tags relation dates size]
+co.anilist://media/142877 :: episode(episode=1..24) <=> com.thetvdb://series/413578 :: episode(episode=1..24, order=absolute, season=1)
+
+#[discovered name tags dates size]
+co.anilist://media/149810 :: episode(episode=1..48) <=> com.thetvdb://series/420970 :: episode(episode=1..48, order=official, season=1)
+
+#[discovered name tags relation dates size]
+co.anilist://media/142877 <=> com.thetvdb://series/413578 :: season(order=official, season=1)
+
+#[discovered name tags relation dates size]
+co.anilist://media/101167 :: episode(episode=1..12) <=> com.thetvdb://series/289882 :: episode(episode=14..25, order=absolute, season=1)

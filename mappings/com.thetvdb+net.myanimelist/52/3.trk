@@ -1,0 +1,41 @@
+#[discovered name tags dates size]
+net.myanimelist://anime/60571 :: episode(episode=1..19) <=> com.thetvdb://series/477644 :: episode(episode=1..19, order=absolute, season=1)
+
+#[discovered name tags dates size]
+net.myanimelist://anime/60571 <=> com.thetvdb://series/477644
+
+#[discovered name tags relation dates]
+net.myanimelist://anime/36556 :: episode(episode=1) <=> com.thetvdb://series/74633 :: episode(episode=2, order=official, season=0)
+
+#[discovered name tags relation dates]
+net.myanimelist://anime/36556 <=> com.thetvdb://series/74633 :: episode(episode=2, order=official, season=0)
+
+#[discovered name tags dates size]
+net.myanimelist://anime/1975 <=> com.thetvdb://series/234921
+
+#[discovered name tags dates size]
+net.myanimelist://anime/60571 :: episode(episode=1..19) <=> com.thetvdb://series/477644 :: episode(episode=1..19, order=official, season=1)
+
+#[discovered name tags]
+net.myanimelist://anime/55874 <=> com.thetvdb://movie/348686
+
+#[discovered name tags relation dates size]
+net.myanimelist://anime/161 :: episode(episode=1..24) <=> com.thetvdb://series/74633 :: episode(episode=1..24, order=absolute, season=1)
+
+#[discovered name tags relation dates]
+net.myanimelist://anime/33185 :: episode(episode=1) <=> com.thetvdb://series/74633 :: episode(episode=1, order=official, season=0)
+
+#[discovered name tags dates size]
+net.myanimelist://anime/1975 :: episode(episode=1..22) <=> com.thetvdb://series/234921 :: episode(episode=1..22, order=official, season=1)
+
+#[discovered name tags relation dates size]
+net.myanimelist://anime/161 <=> com.thetvdb://series/74633
+
+#[discovered through "net.anidb" through "co.anilist" through "org.themoviedb"]
+net.myanimelist://anime/28827 <=> com.thetvdb://movie/268554
+
+#[discovered name tags relation dates size]
+net.myanimelist://anime/161 :: episode(episode=1..24) <=> com.thetvdb://series/74633 :: episode(episode=1..24, order=official, season=1)
+
+#[discovered name tags relation dates]
+net.myanimelist://anime/33185 <=> com.thetvdb://series/74633 :: episode(episode=1, order=official, season=0)

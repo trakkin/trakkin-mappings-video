@@ -1,0 +1,32 @@
+#[discovered name tags dates size]
+co.anilist://media/7751 <=> org.themoviedb://tv/19682
+
+#[discovered name tags relation dates size]
+co.anilist://media/98229 <=> org.themoviedb://tv/71919 :: season(season=4)
+
+#[discovered name tags dates]
+co.anilist://media/21396 <=> org.themoviedb://movie/433156
+
+#[discovered name tags dates]
+co.anilist://media/208055 <=> org.themoviedb://movie/1499017
+
+#[discovered name tags dates]
+co.anilist://media/6622 <=> org.themoviedb://tv/125852
+
+#[discovered name tags dates size]
+co.anilist://media/7751 :: episode(episode=1..52) <=> org.themoviedb://tv/19682 :: episode(episode=1..52, season=1)
+
+#[discovered name tags dates]
+co.anilist://media/6622 <=> org.themoviedb://tv/125852 :: episode(episode=1, season=1)
+
+#[discovered name tags relation dates size]
+co.anilist://media/98229 :: episode(episode=1..52) <=> org.themoviedb://tv/71919 :: episode(episode=1..52, season=4)
+
+#[discovered name tags dates]
+co.anilist://media/6622 :: episode(episode=1) <=> org.themoviedb://tv/125852 :: episode(episode=1, season=1)
+
+#[discovered name tags dates size]
+co.anilist://media/185722 <=> org.themoviedb://tv/276365
+
+#[discovered name tags dates size]
+co.anilist://media/185722 :: episode(episode=1..12) <=> org.themoviedb://tv/276365 :: episode(episode=1..12, season=1)

@@ -1,0 +1,14 @@
+#[discovered name tags dates]
+net.myanimelist://anime/51302 <=> com.thetvdb://movie/168766
+
+#[discovered name tags dates]
+net.myanimelist://anime/5581 <=> com.thetvdb://movie/217639
+
+#[discovered name tags relation size]
+net.myanimelist://anime/44280 <=> com.thetvdb://series/427075
+
+#[discovered through "net.anidb" through "co.anilist" through "org.themoviedb"]
+net.myanimelist://anime/8108 <=> com.thetvdb://movie/205103
+
+#[discovered name tags relation size]
+net.myanimelist://anime/44280 :: episode(episode=1..52) <=> com.thetvdb://series/427075 :: episode(episode=1..52, order=official, season=1)

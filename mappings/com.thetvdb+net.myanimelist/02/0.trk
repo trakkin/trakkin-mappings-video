@@ -1,0 +1,38 @@
+#[discovered name tags size]
+net.myanimelist://anime/32248 <=> com.thetvdb://series/389631
+
+#[discovered through "net.anidb" through "co.anilist" through "org.themoviedb"]
+net.myanimelist://anime/34993 <=> com.thetvdb://movie/260906
+
+#[discovered name tags size]
+net.myanimelist://anime/32248 :: episode(episode=1..6) <=> com.thetvdb://series/389631 :: episode(episode=1..6, order=official, season=1)
+
+#[discovered name tags dates titles size]
+net.myanimelist://anime/63764 <=> com.thetvdb://series/475739
+
+#[discovered name tags relation dates titles size]
+net.myanimelist://anime/750 :: episode(episode=1..12) <=> com.thetvdb://series/106511 :: episode(episode=1..12, order=absolute, season=1)
+
+#[discovered name tags relation dates titles size]
+net.myanimelist://anime/750 <=> com.thetvdb://series/106511
+
+#[discovered name tags dates titles size]
+net.myanimelist://anime/63764 :: episode(episode=1..12) <=> com.thetvdb://series/475739 :: episode(episode=1..12, order=official, season=1)
+
+#[discovered name tags relation dates titles size]
+net.myanimelist://anime/750 :: episode(episode=1..12) <=> com.thetvdb://series/106511 :: episode(episode=1..12, order=official, season=1)
+
+#[discovered name tags relation dates titles size]
+net.myanimelist://anime/750 :: episode(episode=1..12) <=> com.thetvdb://series/106511 :: episode(episode=1..12, order=dvd, season=1)
+
+#[discovered name tags size]
+net.myanimelist://anime/32248 :: episode(episode=1..6) <=> com.thetvdb://series/389631 :: episode(episode=1..6, order=absolute, season=1)
+
+#[discovered name tags relation dates]
+net.myanimelist://anime/1926 :: episode(episode=1) <=> com.thetvdb://series/106511 :: episode(episode=1, order=official, season=0)
+
+#[discovered name tags relation dates]
+net.myanimelist://anime/1926 <=> com.thetvdb://series/106511 :: episode(episode=1, order=official, season=0)
+
+#[discovered name tags dates titles size]
+net.myanimelist://anime/63764 :: episode(episode=1..12) <=> com.thetvdb://series/475739 :: episode(episode=1..12, order=absolute, season=1)

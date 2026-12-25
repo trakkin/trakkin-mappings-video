@@ -1,0 +1,41 @@
+#[discovered name tags dates size]
+co.anilist://media/3437 :: episode(episode=1..99) <=> com.thetvdb://series/144801 :: episode(episode=1..99, order=official, season=1)
+
+#[discovered name tags relation dates]
+co.anilist://media/103050 :: episode(episode=1) <=> com.thetvdb://series/275582 :: episode(episode=5, order=official, season=0)
+
+#[discovered name tags dates size]
+co.anilist://media/13203 <=> com.thetvdb://series/257875
+
+#[discovered name tags dates size]
+co.anilist://media/3437 :: episode(episode=1..99) <=> com.thetvdb://series/144801 :: episode(episode=1..99, order=absolute, season=1)
+
+#[discovered name tags relation dates]
+co.anilist://media/103050 <=> com.thetvdb://series/275582 :: episode(episode=5, order=official, season=0)
+
+#[discovered name tags dates size]
+co.anilist://media/13203 :: episode(episode=1..13) <=> com.thetvdb://series/257875 :: episode(episode=1..13, order=official, season=1)
+
+#[discovered name tags dates]
+co.anilist://media/103050 <=> com.thetvdb://movie/300284
+
+#[discovered name tags dates size]
+co.anilist://media/3437 <=> com.thetvdb://series/144801
+
+#[discovered name tags relation dates size]
+co.anilist://media/3182 :: episode(episode=1..5) <=> com.thetvdb://series/208741 :: episode(episode=5..9, order=absolute, season=1)
+
+#[discovered name tags dates size]
+co.anilist://media/13203 :: episode(episode=1..13) <=> com.thetvdb://series/257875 :: episode(episode=1..13, order=absolute, season=1)
+
+#[discovered name tags relation dates size]
+co.anilist://media/118200 :: episode(episode=1..26) <=> com.thetvdb://series/353090 :: episode(episode=1..26, order=official, season=2)
+
+#[discovered name tags relation dates size]
+co.anilist://media/3182 :: episode(episode=1..5) <=> com.thetvdb://series/208741 :: episode(episode=1..5, order=official, season=2)
+
+#[discovered name tags relation dates size]
+co.anilist://media/118200 <=> com.thetvdb://series/353090 :: season(order=official, season=2)
+
+#[discovered name tags relation dates size]
+co.anilist://media/3182 <=> com.thetvdb://series/208741 :: season(order=official, season=2)

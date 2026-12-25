@@ -1,0 +1,41 @@
+#[discovered name tags relation dates]
+co.anilist://media/2100 <=> com.thetvdb://series/72493 :: episode(episode=2, order=official, season=0)
+
+#[discovered tags relation titles]
+co.anilist://media/3067 :: episode(episode=1) <=> com.thetvdb://series/77773 :: episode(episode=2, order=official, season=0)
+
+#[discovered name tags relation dates size]
+co.anilist://media/191788 :: episode(episode=1..12) <=> com.thetvdb://series/407840 :: episode(episode=1..12, order=official, season=2)
+
+#[discovered name tags dates size]
+co.anilist://media/97821 <=> com.thetvdb://series/324709
+
+#[discovered name tags relation dates size]
+co.anilist://media/191788 :: episode(episode=1..12) <=> com.thetvdb://series/407840 :: episode(episode=25..36, order=absolute, season=1)
+
+#[discovered name tags relation dates size]
+co.anilist://media/185860 <=> com.thetvdb://series/410632 :: season(order=official, season=2)
+
+#[discovered tags relation titles]
+co.anilist://media/3067 <=> com.thetvdb://series/77773 :: episode(episode=2, order=official, season=0)
+
+#[discovered name tags dates size]
+co.anilist://media/97821 :: episode(episode=1..12) <=> com.thetvdb://series/324709 :: episode(episode=1..12, order=official, season=1)
+
+#[discovered name tags dates]
+co.anilist://media/2100 <=> com.thetvdb://movie/82243
+
+#[discovered name tags relation dates size]
+co.anilist://media/185860 :: episode(episode=1..14) <=> com.thetvdb://series/410632 :: episode(episode=1..14, order=official, season=2)
+
+#[discovered name tags relation dates]
+co.anilist://media/2100 :: episode(episode=1) <=> com.thetvdb://series/72493 :: episode(episode=2, order=official, season=0)
+
+#[discovered name tags relation dates size]
+co.anilist://media/185860 :: episode(episode=1..14) <=> com.thetvdb://series/410632 :: episode(episode=61..74, order=absolute, season=1)
+
+#[discovered name tags dates size]
+co.anilist://media/97821 :: episode(episode=1..12) <=> com.thetvdb://series/324709 :: episode(episode=1..12, order=absolute, season=1)
+
+#[discovered through "net.anidb" through "net.myanimelist" through "org.themoviedb"]
+co.anilist://media/3067 <=> com.thetvdb://movie/80323

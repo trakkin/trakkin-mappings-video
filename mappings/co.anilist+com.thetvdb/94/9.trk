@@ -1,0 +1,41 @@
+#[discovered name tags relation dates size]
+co.anilist://media/395 <=> com.thetvdb://series/78916 :: season(order=official, season=2)
+
+#[discovered name tags dates titles]
+co.anilist://media/2657 :: episode(episode=1) <=> com.thetvdb://series/252696 :: episode(episode=8, order=official, season=0)
+
+#[discovered name tags dates size]
+co.anilist://media/1200 :: episode(episode=1..26) <=> com.thetvdb://series/328177 :: episode(episode=1..26, order=official, season=1)
+
+#[discovered name tags dates size]
+co.anilist://media/1200 :: episode(episode=1..26) <=> com.thetvdb://series/328177 :: episode(episode=1..26, order=absolute, season=1)
+
+#[discovered name tags relation dates size]
+co.anilist://media/395 :: episode(episode=1..13) <=> com.thetvdb://series/78916 :: episode(episode=1..13, order=official, season=2)
+
+#[discovered name tags dates]
+co.anilist://media/20491 <=> com.thetvdb://movie/288496
+
+#[discovered name tags dates]
+co.anilist://media/1095 :: episode(episode=1) <=> com.thetvdb://series/80789 :: episode(episode=8, order=official, season=0)
+
+#[discovered name tags dates]
+co.anilist://media/1095 <=> com.thetvdb://movie/15937
+
+#[discovered name tags dates size]
+co.anilist://media/1200 <=> com.thetvdb://series/328177
+
+#[discovered name tags dates titles]
+co.anilist://media/2657 <=> com.thetvdb://series/252696 :: episode(episode=8, order=official, season=0)
+
+#[discovered name tags relation dates size]
+co.anilist://media/395 :: episode(episode=1..13) <=> com.thetvdb://series/78916 :: episode(episode=14..26, order=dvd, season=1)
+
+#[discovered name tags relation dates size]
+co.anilist://media/395 :: episode(episode=1..13) <=> com.thetvdb://series/78916 :: episode(episode=14..26, order=absolute, season=1)
+
+#[discovered name tags dates]
+co.anilist://media/1095 <=> com.thetvdb://series/80789 :: episode(episode=8, order=official, season=0)
+
+#[discovered through "net.anidb" through "net.myanimelist" through "org.themoviedb"]
+co.anilist://media/2657 <=> com.thetvdb://movie/17457

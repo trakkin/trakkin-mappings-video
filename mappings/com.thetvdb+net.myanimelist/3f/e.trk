@@ -1,0 +1,14 @@
+#[discovered name tags dates titles]
+net.myanimelist://anime/1303 :: episode(episode=1..9) <=> com.thetvdb://series/80468 :: episode(episode=1..9, order=absolute, season=1)
+
+#[discovered name tags dates titles]
+net.myanimelist://anime/1303 :: episode(episode=1..9) <=> com.thetvdb://series/80468 :: episode(episode=1..9, order=dvd, season=1)
+
+#[discovered name tags dates titles]
+net.myanimelist://anime/1303 :: episode(episode=1) <=> com.thetvdb://series/80468 :: episode(episode=9, order=official, season=1)
+
+#[discovered name tags dates titles]
+net.myanimelist://anime/1303 :: episode(episode=2..9) <=> com.thetvdb://series/80468 :: episode(episode=1..8, order=official, season=1)
+
+#[discovered name tags dates titles]
+net.myanimelist://anime/1303 <=> com.thetvdb://series/80468

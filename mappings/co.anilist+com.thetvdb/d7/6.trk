@@ -1,0 +1,38 @@
+#[discovered name tags relation dates]
+co.anilist://media/15307 :: episode(episode=1) <=> com.thetvdb://series/255904 :: episode(episode=2, order=official, season=0)
+
+#[discovered name tags relation dates size]
+co.anilist://media/1648 :: episode(episode=1..2) <=> com.thetvdb://series/81477 :: episode(episode=1..2, order=official, season=4)
+
+#[discovered name tags relation dates]
+co.anilist://media/21786 :: episode(episode=1..7) <=> com.thetvdb://series/305104 :: episode(episode=36..42, order=official, season=0)
+
+#[discovered name tags relation dates size]
+co.anilist://media/403 :: episode(episode=1..12) <=> com.thetvdb://series/80654 :: episode(episode=1..12, order=official, season=1)
+
+#[discovered name tags dates size]
+co.anilist://media/181443 <=> com.thetvdb://series/454526
+
+#[discovered name tags dates size]
+co.anilist://media/181443 :: episode(episode=1..12) <=> com.thetvdb://series/454526 :: episode(episode=1..12, order=official, season=1)
+
+#[discovered name tags relation dates]
+co.anilist://media/15307 <=> com.thetvdb://series/255904 :: episode(episode=2, order=official, season=0)
+
+#[discovered name tags dates size]
+co.anilist://media/181443 :: episode(episode=1..12) <=> com.thetvdb://series/454526 :: episode(episode=1..12, order=absolute, season=1)
+
+#[discovered name tags relation dates size]
+co.anilist://media/1648 :: episode(episode=1..2) <=> com.thetvdb://series/81477 :: episode(episode=31..32, order=absolute, season=1)
+
+#[discovered name tags relation dates size]
+co.anilist://media/1648 <=> com.thetvdb://series/81477 :: season(order=official, season=4)
+
+#[discovered through "net.anidb" through "net.myanimelist" through "org.themoviedb"]
+co.anilist://media/15307 <=> com.thetvdb://movie/60693
+
+#[discovered name tags relation dates size]
+co.anilist://media/403 :: episode(episode=1..12) <=> com.thetvdb://series/80654 :: episode(episode=1..12, order=absolute, season=1)
+
+#[discovered name tags relation dates size]
+co.anilist://media/403 <=> com.thetvdb://series/80654

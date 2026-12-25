@@ -1,0 +1,5 @@
+#[discovered through "net.anidb" through "co.anilist" through "com.thetvdb"]
+net.myanimelist://anime/44001 <=> org.themoviedb://tv/121094
+
+#[discovered through "net.anidb" through "co.anilist" through "com.thetvdb"]
+net.myanimelist://anime/44001 :: episode(episode=1..60) <=> org.themoviedb://tv/121094 :: episode(episode=1..60, season=1)

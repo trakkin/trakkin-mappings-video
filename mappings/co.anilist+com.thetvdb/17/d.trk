@@ -1,0 +1,41 @@
+#[discovered name tags dates size]
+co.anilist://media/1580 :: episode(episode=1..2) <=> com.thetvdb://series/258415 :: episode(episode=1..2, order=absolute, season=1)
+
+#[discovered tags relation dates]
+co.anilist://media/21267 :: episode(episode=1) <=> com.thetvdb://series/167131 :: episode(episode=3, order=official, season=0)
+
+#[discovered name tags relation dates size]
+co.anilist://media/9934 :: episode(episode=1..12) <=> com.thetvdb://series/249875 :: episode(episode=1..12, order=absolute, season=1)
+
+#[discovered through "net.anidb" through "net.myanimelist" through "org.themoviedb"]
+co.anilist://media/21267 <=> com.thetvdb://movie/69218
+
+#[discovered tags relation dates]
+co.anilist://media/21267 <=> com.thetvdb://series/167131 :: episode(episode=3, order=official, season=0)
+
+#[discovered name tags relation dates size]
+co.anilist://media/9934 <=> com.thetvdb://series/249875
+
+#[discovered name tags relation dates size]
+co.anilist://media/137736 :: episode(episode=1..12) <=> com.thetvdb://series/371131 :: episode(episode=59..70, order=absolute, season=1)
+
+#[discovered name tags dates size]
+co.anilist://media/1580 <=> com.thetvdb://series/258415
+
+#[discovered name tags dates]
+co.anilist://media/6517 <=> com.thetvdb://movie/205622
+
+#[discovered name tags relation dates size]
+co.anilist://media/137736 :: episode(episode=1..12) <=> com.thetvdb://series/371131 :: episode(episode=1..12, order=official, season=4)
+
+#[discovered name tags relation dates size]
+co.anilist://media/137736 <=> com.thetvdb://series/371131 :: season(order=official, season=4)
+
+#[discovered name tags dates size]
+co.anilist://media/1580 :: episode(episode=1..2) <=> com.thetvdb://series/258415 :: episode(episode=1..2, order=official, season=1)
+
+#[discovered name tags relation dates size]
+co.anilist://media/9934 :: episode(episode=1..12) <=> com.thetvdb://series/249875 :: episode(episode=1..12, order=official, season=1)
+
+#[discovered name tags dates]
+co.anilist://media/1160 <=> com.thetvdb://movie/102572

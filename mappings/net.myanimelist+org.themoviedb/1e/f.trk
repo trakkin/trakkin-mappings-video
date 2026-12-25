@@ -1,0 +1,44 @@
+#[discovered through "net.anidb" through "co.anilist" through "com.thetvdb"]
+net.myanimelist://anime/3823 <=> org.themoviedb://tv/122039
+
+#[discovered name tags relation dates titles]
+net.myanimelist://anime/40080 :: episode(episode=1) <=> org.themoviedb://tv/71194 :: episode(episode=4, season=0)
+
+#[discovered name tags dates]
+net.myanimelist://anime/40080 <=> org.themoviedb://movie/613200
+
+#[discovered name tags relation dates]
+net.myanimelist://anime/59006 :: episode(episode=1) <=> org.themoviedb://tv/129833 :: episode(episode=1, season=1)
+
+#[discovered name tags dates size]
+net.myanimelist://anime/4646 :: episode(episode=1..4) <=> org.themoviedb://tv/76614 :: episode(episode=1..4, season=1)
+
+#[discovered name tags dates titles size]
+net.myanimelist://anime/1614 :: episode(episode=1..52) <=> org.themoviedb://tv/24106 :: episode(episode=1..52, season=1)
+
+#[discovered name tags dates size]
+net.myanimelist://anime/4646 <=> org.themoviedb://tv/76614 :: season(season=1)
+
+#[discovered name tags relation dates]
+net.myanimelist://anime/8042 :: episode(episode=1..2) <=> org.themoviedb://tv/25887 :: episode(episode=1..2, season=0)
+
+#[discovered name tags dates size]
+net.myanimelist://anime/43741 <=> org.themoviedb://tv/122827
+
+#[discovered through "net.anidb" through "co.anilist" through "com.thetvdb"]
+net.myanimelist://anime/3823 :: episode(episode=1..26) <=> org.themoviedb://tv/122039 :: episode(episode=1..26, season=1)
+
+#[discovered name tags dates titles size]
+net.myanimelist://anime/1614 <=> org.themoviedb://tv/24106
+
+#[discovered name tags dates size]
+net.myanimelist://anime/43741 :: episode(episode=1..13) <=> org.themoviedb://tv/122827 :: episode(episode=1..13, season=1)
+
+#[discovered name tags relation dates]
+net.myanimelist://anime/59006 <=> org.themoviedb://tv/129833 :: episode(episode=1, season=1)
+
+#[discovered name tags relation dates titles]
+net.myanimelist://anime/40080 <=> org.themoviedb://tv/71194 :: episode(episode=4, season=0)
+
+#[discovered name tags relation dates]
+net.myanimelist://anime/59006 <=> org.themoviedb://tv/129833 :: season(season=1)

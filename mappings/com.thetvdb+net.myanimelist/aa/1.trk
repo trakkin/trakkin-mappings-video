@@ -1,0 +1,11 @@
+#[discovered through "net.anidb" through "co.anilist" through "org.themoviedb"]
+net.myanimelist://anime/659 <=> com.thetvdb://movie/170561
+
+#[discovered name tags dates titles size]
+net.myanimelist://anime/58833 <=> com.thetvdb://series/449914
+
+#[discovered name tags dates titles size]
+net.myanimelist://anime/58833 :: episode(episode=1..12) <=> com.thetvdb://series/449914 :: episode(episode=1..12, order=absolute, season=1)
+
+#[discovered name tags dates titles size]
+net.myanimelist://anime/58833 :: episode(episode=1..12) <=> com.thetvdb://series/449914 :: episode(episode=1..12, order=official, season=1)

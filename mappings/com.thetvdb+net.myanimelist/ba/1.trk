@@ -1,0 +1,41 @@
+#[discovered name tags relation dates titles size]
+net.myanimelist://anime/35203 <=> com.thetvdb://series/329992 :: season(order=official, season=1)
+
+#[discovered name tags relation dates titles size]
+net.myanimelist://anime/51632 :: episode(episode=1..12) <=> com.thetvdb://series/329992 :: episode(episode=1..12, order=official, season=2)
+
+#[discovered name tags relation dates titles size]
+net.myanimelist://anime/35203 <=> com.thetvdb://series/329992
+
+#[discovered name tags dates size]
+net.myanimelist://anime/2797 <=> com.thetvdb://series/262313
+
+#[discovered name tags dates size]
+net.myanimelist://anime/2797 :: episode(episode=1..3) <=> com.thetvdb://series/262313 :: episode(episode=1..3, order=absolute, season=1)
+
+#[discovered name tags relation dates titles size]
+net.myanimelist://anime/51632 <=> com.thetvdb://series/329992 :: season(order=official, season=2)
+
+#[discovered name tags relation dates titles size]
+net.myanimelist://anime/35203 :: episode(episode=1..12) <=> com.thetvdb://series/329992 :: episode(episode=1..12, order=official, season=1)
+
+#[discovered name tags relation dates titles size]
+net.myanimelist://anime/35203 :: episode(episode=1..12) <=> com.thetvdb://series/329992 :: episode(episode=1..12, order=absolute, season=1)
+
+#[discovered name tags dates]
+net.myanimelist://anime/38449 <=> com.thetvdb://series/356310
+
+#[discovered name tags dates size]
+net.myanimelist://anime/2797 :: episode(episode=1..3) <=> com.thetvdb://series/262313 :: episode(episode=1..3, order=official, season=1)
+
+#[discovered name tags dates]
+net.myanimelist://anime/38449 :: episode(episode=1..11) <=> com.thetvdb://series/356310 :: episode(episode=1..11, order=official, season=1)
+
+#[discovered name tags dates]
+net.myanimelist://anime/38449 :: episode(episode=1..11) <=> com.thetvdb://series/356310 :: episode(episode=1..11, order=absolute, season=1)
+
+#[discovered name tags relation dates titles size]
+net.myanimelist://anime/35203 :: episode(episode=1..12) <=> com.thetvdb://series/329992 :: episode(episode=1..12, order=dvd, season=1)
+
+#[discovered name tags relation dates titles size]
+net.myanimelist://anime/51632 :: episode(episode=1..12) <=> com.thetvdb://series/329992 :: episode(episode=13..24, order=absolute, season=1)

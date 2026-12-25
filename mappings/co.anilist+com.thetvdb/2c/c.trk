@@ -1,0 +1,41 @@
+#[discovered name tags]
+co.anilist://media/10718 <=> com.thetvdb://movie/191074
+
+#[discovered name tags relation dates size]
+co.anilist://media/125367 <=> com.thetvdb://series/354198 :: season(order=official, season=3)
+
+#[discovered through "net.anidb" through "net.myanimelist" through "org.themoviedb"]
+co.anilist://media/190574 <=> com.thetvdb://movie/366044
+
+#[discovered name tags relation dates size]
+co.anilist://media/125367 :: episode(episode=1..13) <=> com.thetvdb://series/354198 :: episode(episode=1..13, order=official, season=3)
+
+#[discovered name tags relation dates size]
+co.anilist://media/125367 :: episode(episode=1..13) <=> com.thetvdb://series/354198 :: episode(episode=1..13, order=dvd, season=3)
+
+#[discovered name tags relation dates size]
+co.anilist://media/125367 <=> com.thetvdb://series/354198 :: season(order=dvd, season=3)
+
+#[discovered name tags relation dates]
+co.anilist://media/4712 <=> com.thetvdb://series/339733 :: episode(episode=3, order=official, season=0)
+
+#[discovered name tags relation dates size]
+co.anilist://media/20474 :: episode(episode=1..24) <=> com.thetvdb://series/262954 :: episode(episode=27..50, order=absolute, season=1)
+
+#[discovered name tags relation dates size]
+co.anilist://media/20474 :: episode(episode=1..24) <=> com.thetvdb://series/262954 :: episode(episode=1..24, order=official, season=2)
+
+#[discovered name tags dates size]
+co.anilist://media/157883 <=> com.thetvdb://series/427819
+
+#[discovered name tags relation dates]
+co.anilist://media/4712 :: episode(episode=1) <=> com.thetvdb://series/339733 :: episode(episode=3, order=official, season=0)
+
+#[discovered name tags relation dates size]
+co.anilist://media/125367 :: episode(episode=1..13) <=> com.thetvdb://series/354198 :: episode(episode=25..37, order=absolute, season=1)
+
+#[discovered name tags dates size]
+co.anilist://media/157883 :: episode(episode=1..50) <=> com.thetvdb://series/427819 :: episode(episode=1..50, order=official, season=1)
+
+#[discovered name tags dates size]
+co.anilist://media/157883 :: episode(episode=1..50) <=> com.thetvdb://series/427819 :: episode(episode=1..50, order=absolute, season=1)

@@ -1,0 +1,38 @@
+#[discovered name tags dates size]
+co.anilist://media/125867 <=> com.thetvdb://series/397870
+
+#[discovered through "net.anidb" through "net.myanimelist" through "org.themoviedb"]
+co.anilist://media/102697 <=> com.thetvdb://movie/66512
+
+#[discovered name tags relation dates titles]
+co.anilist://media/11553 :: episode(episode=1) <=> com.thetvdb://series/83277 :: episode(episode=14, order=dvd, season=1)
+
+#[discovered name tags relation dates titles]
+co.anilist://media/11553 <=> com.thetvdb://series/83277 :: episode(episode=5, order=official, season=0)
+
+#[discovered name tags relation dates size]
+co.anilist://media/97889 :: episode(episode=1..12) <=> com.thetvdb://series/79895 :: episode(episode=1..12, order=official, season=8)
+
+#[discovered name tags relation dates titles]
+co.anilist://media/11553 <=> com.thetvdb://series/83277 :: episode(episode=26, order=absolute, season=1)
+
+#[discovered name tags relation dates titles]
+co.anilist://media/11553 <=> com.thetvdb://series/83277 :: episode(episode=14, order=dvd, season=1)
+
+#[discovered name tags relation dates size]
+co.anilist://media/97889 <=> com.thetvdb://series/79895 :: season(order=official, season=8)
+
+#[discovered name tags dates size]
+co.anilist://media/125867 :: episode(episode=1..11) <=> com.thetvdb://series/397870 :: episode(episode=1..11, order=official, season=1)
+
+#[discovered name tags relation dates size]
+co.anilist://media/97889 :: episode(episode=1..12) <=> com.thetvdb://series/79895 :: episode(episode=317..328, order=absolute, season=1)
+
+#[discovered name tags relation dates titles]
+co.anilist://media/11553 :: episode(episode=1) <=> com.thetvdb://series/83277 :: episode(episode=26, order=absolute, season=1)
+
+#[discovered name tags relation dates titles]
+co.anilist://media/11553 :: episode(episode=1) <=> com.thetvdb://series/83277 :: episode(episode=5, order=official, season=0)
+
+#[discovered name tags dates size]
+co.anilist://media/125867 :: episode(episode=1..11) <=> com.thetvdb://series/397870 :: episode(episode=1..11, order=absolute, season=1)

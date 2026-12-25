@@ -1,0 +1,35 @@
+#[discovered through "net.anidb" through "net.myanimelist" through "org.themoviedb"]
+co.anilist://media/97672 <=> com.thetvdb://series/314361 :: episode(episode=1, order=official, season=0)
+
+#[discovered name tags relation dates size]
+co.anilist://media/4362 :: episode(episode=1..13) <=> com.thetvdb://series/97621 :: episode(episode=1..13, order=official, season=1)
+
+#[discovered through "net.anidb" through "net.myanimelist" through "org.themoviedb"]
+co.anilist://media/97672 :: episode(episode=1) <=> com.thetvdb://series/314361 :: episode(episode=1, order=official, season=0)
+
+#[discovered name tags relation dates size]
+co.anilist://media/176660 :: episode(episode=1..22) <=> com.thetvdb://series/438151 :: episode(episode=1..22, order=official, season=2)
+
+#[discovered name tags relation dates size]
+co.anilist://media/4362 <=> com.thetvdb://series/97621 :: season(order=official, season=1)
+
+#[discovered name tags relation dates size]
+co.anilist://media/176660 <=> com.thetvdb://series/438151 :: season(order=official, season=2)
+
+#[discovered through "net.anidb" through "net.myanimelist" through "org.themoviedb"]
+co.anilist://media/97672 :: episode(episode=1) <=> com.thetvdb://series/314361 :: episode(episode=12, order=absolute, season=1)
+
+#[discovered name tags dates]
+co.anilist://media/100893 <=> com.thetvdb://movie/15621
+
+#[discovered name tags relation dates size]
+co.anilist://media/176660 :: episode(episode=1..22) <=> com.thetvdb://series/438151 :: episode(episode=14..35, order=absolute, season=1)
+
+#[discovered name tags relation dates size]
+co.anilist://media/4362 :: episode(episode=1..13) <=> com.thetvdb://series/97621 :: episode(episode=1..13, order=absolute, season=1)
+
+#[discovered through "net.anidb" through "net.myanimelist" through "org.themoviedb"]
+co.anilist://media/97672 <=> com.thetvdb://movie/112328
+
+#[discovered through "net.anidb" through "net.myanimelist" through "org.themoviedb"]
+co.anilist://media/97672 <=> com.thetvdb://series/314361 :: episode(episode=12, order=absolute, season=1)

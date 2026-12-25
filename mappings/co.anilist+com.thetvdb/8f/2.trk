@@ -1,0 +1,35 @@
+#[discovered name tags relation dates titles]
+co.anilist://media/1424 <=> com.thetvdb://series/71863 :: episode(episode=25, order=official, season=0)
+
+#[discovered name tags relation dates size]
+co.anilist://media/166062 <=> com.thetvdb://series/339076 :: season(order=official, season=7)
+
+#[discovered through "net.anidb" through "net.myanimelist" through "org.themoviedb"]
+co.anilist://media/3112 :: episode(episode=1..6) <=> com.thetvdb://series/265533 :: episode(episode=1..6, order=official, season=1)
+
+#[discovered name tags relation dates size]
+co.anilist://media/166062 :: episode(episode=1..26) <=> com.thetvdb://series/339076 :: episode(episode=310..335, order=absolute, season=1)
+
+#[discovered name tags relation dates size]
+co.anilist://media/166062 :: episode(episode=1..26) <=> com.thetvdb://series/339076 :: episode(episode=1..26, order=official, season=7)
+
+#[discovered through "net.anidb" through "net.myanimelist" through "org.themoviedb"]
+co.anilist://media/3112 <=> com.thetvdb://series/265533
+
+#[discovered through "net.anidb" through "net.myanimelist" through "org.themoviedb"]
+co.anilist://media/1424 <=> com.thetvdb://movie/32411
+
+#[discovered name tags relation dates titles]
+co.anilist://media/1424 :: episode(episode=1) <=> com.thetvdb://series/71863 :: episode(episode=25, order=official, season=0)
+
+#[discovered name tags relation dates size]
+co.anilist://media/155389 :: episode(episode=1..12) <=> com.thetvdb://series/425474 :: episode(episode=1..12, order=official, season=1)
+
+#[discovered name tags relation dates size]
+co.anilist://media/155389 :: episode(episode=1..12) <=> com.thetvdb://series/425474 :: episode(episode=1..12, order=absolute, season=1)
+
+#[discovered through "net.anidb" through "net.myanimelist" through "org.themoviedb"]
+co.anilist://media/3112 :: episode(episode=1..6) <=> com.thetvdb://series/265533 :: episode(episode=2..7, order=absolute, season=1)
+
+#[discovered name tags relation dates size]
+co.anilist://media/155389 <=> com.thetvdb://series/425474 :: season(order=official, season=1)

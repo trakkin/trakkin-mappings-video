@@ -1,0 +1,41 @@
+#[discovered name tags relation dates titles size]
+net.myanimelist://anime/729 <=> com.thetvdb://series/251005
+
+#[discovered name tags relation dates titles size]
+net.myanimelist://anime/729 :: episode(episode=1..48) <=> com.thetvdb://series/251005 :: episode(episode=1..48, order=absolute, season=1)
+
+#[discovered name tags dates size]
+net.myanimelist://anime/34088 :: episode(episode=1..12) <=> com.thetvdb://series/320560 :: episode(episode=1..12, order=absolute, season=1)
+
+#[discovered name tags dates size]
+net.myanimelist://anime/34088 :: episode(episode=1..12) <=> com.thetvdb://series/320560 :: episode(episode=1..12, order=official, season=1)
+
+#[discovered name tags dates]
+net.myanimelist://anime/62233 <=> com.thetvdb://series/466748 :: episode(episode=1, order=official, season=1)
+
+#[discovered name tags dates size]
+net.myanimelist://anime/34088 <=> com.thetvdb://series/320560
+
+#[discovered name tags relation dates]
+net.myanimelist://anime/1552 <=> com.thetvdb://series/251005 :: episode(episode=1, order=official, season=0)
+
+#[discovered name tags relation dates titles size]
+net.myanimelist://anime/729 :: episode(episode=1..48) <=> com.thetvdb://series/251005 :: episode(episode=1..48, order=official, season=1)
+
+#[discovered name tags dates]
+net.myanimelist://anime/39760 <=> com.thetvdb://movie/157532
+
+#[discovered name tags relation dates]
+net.myanimelist://anime/1552 :: episode(episode=1) <=> com.thetvdb://series/251005 :: episode(episode=1, order=official, season=0)
+
+#[discovered name tags dates]
+net.myanimelist://anime/62233 <=> com.thetvdb://series/466748
+
+#[discovered name tags dates]
+net.myanimelist://anime/62233 :: episode(episode=1) <=> com.thetvdb://series/466748 :: episode(episode=1, order=absolute, season=1)
+
+#[discovered name tags dates]
+net.myanimelist://anime/62233 :: episode(episode=1) <=> com.thetvdb://series/466748 :: episode(episode=1, order=official, season=1)
+
+#[discovered name tags dates]
+net.myanimelist://anime/62233 <=> com.thetvdb://series/466748 :: episode(episode=1, order=absolute, season=1)

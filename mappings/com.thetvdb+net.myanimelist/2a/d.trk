@@ -1,0 +1,23 @@
+#[discovered name tags relation dates]
+net.myanimelist://anime/4361 :: episode(episode=1..5) <=> com.thetvdb://series/79132 :: episode(episode=13..17, order=absolute, season=1)
+
+#[discovered name tags relation dates titles size]
+net.myanimelist://anime/297 :: episode(episode=1..12) <=> com.thetvdb://series/79132 :: episode(episode=1..12, order=official, season=1)
+
+#[discovered name tags dates titles size]
+net.myanimelist://anime/37965 :: episode(episode=1..23) <=> com.thetvdb://series/352853 :: episode(episode=1..23, order=official, season=1)
+
+#[discovered name tags dates titles size]
+net.myanimelist://anime/37965 :: episode(episode=1..23) <=> com.thetvdb://series/352853 :: episode(episode=1..23, order=absolute, season=1)
+
+#[discovered name tags relation dates titles size]
+net.myanimelist://anime/297 :: episode(episode=1..12) <=> com.thetvdb://series/79132 :: episode(episode=1..12, order=absolute, season=1)
+
+#[discovered name tags relation dates]
+net.myanimelist://anime/4361 :: episode(episode=1..6) <=> com.thetvdb://series/79132 :: episode(episode=1..6, order=official, season=0)
+
+#[discovered name tags relation dates titles size]
+net.myanimelist://anime/297 <=> com.thetvdb://series/79132
+
+#[discovered name tags dates titles size]
+net.myanimelist://anime/37965 <=> com.thetvdb://series/352853

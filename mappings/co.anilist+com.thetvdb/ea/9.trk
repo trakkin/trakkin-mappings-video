@@ -1,0 +1,38 @@
+#[discovered name tags dates size]
+co.anilist://media/838 <=> com.thetvdb://series/79061
+
+#[discovered name tags dates size]
+co.anilist://media/20840 :: episode(episode=1..12) <=> com.thetvdb://series/286856 :: episode(episode=1..12, order=absolute, season=1)
+
+#[discovered name tags dates size]
+co.anilist://media/838 :: episode(episode=1..13) <=> com.thetvdb://series/79061 :: episode(episode=1..13, order=absolute, season=1)
+
+#[discovered name tags dates size]
+co.anilist://media/838 :: episode(episode=1..13) <=> com.thetvdb://series/79061 :: episode(episode=1..13, order=official, season=1)
+
+#[discovered name tags dates size]
+co.anilist://media/20840 :: episode(episode=1..12) <=> com.thetvdb://series/286856 :: episode(episode=1..12, order=official, season=1)
+
+#[discovered name tags relation dates size]
+co.anilist://media/6213 <=> com.thetvdb://series/114921 :: season(order=official, season=1)
+
+#[discovered through "net.anidb" through "net.myanimelist" through "org.themoviedb"]
+co.anilist://media/4513 <=> com.thetvdb://movie/61491
+
+#[discovered through "net.anidb" through "net.myanimelist" through "org.themoviedb"]
+co.anilist://media/203296 :: episode(episode=1..12) <=> com.thetvdb://series/245821 :: episode(episode=52..63, order=official, season=16)
+
+#[discovered through "net.anidb" through "org.themoviedb"]
+co.anilist://media/129595 <=> com.thetvdb://movie/70516
+
+#[discovered name tags relation dates size]
+co.anilist://media/6213 :: episode(episode=1..24) <=> com.thetvdb://series/114921 :: episode(episode=1..24, order=absolute, season=1)
+
+#[discovered name tags relation dates size]
+co.anilist://media/6213 :: episode(episode=1..24) <=> com.thetvdb://series/114921 :: episode(episode=1..24, order=official, season=1)
+
+#[discovered through "net.anidb" through "net.myanimelist" through "org.themoviedb"]
+co.anilist://media/203296 :: episode(episode=1..12) <=> com.thetvdb://series/245821 :: episode(episode=609..620, order=absolute, season=1)
+
+#[discovered name tags dates size]
+co.anilist://media/20840 <=> com.thetvdb://series/286856

@@ -1,0 +1,32 @@
+#[discovered name tags relation dates size]
+co.anilist://media/8409 :: episode(episode=1..30) <=> com.thetvdb://series/199111 :: episode(episode=1..30, order=official, season=2)
+
+#[discovered name tags relation dates size]
+co.anilist://media/210031 <=> com.thetvdb://series/457078 :: season(order=official, season=2)
+
+#[discovered name tags relation dates]
+co.anilist://media/1922 :: episode(episode=1) <=> com.thetvdb://series/75113 :: episode(episode=5, order=official, season=0)
+
+#[discovered name tags relation dates size]
+co.anilist://media/210031 :: episode(episode=1..13) <=> com.thetvdb://series/457078 :: episode(episode=1..13, order=official, season=2)
+
+#[discovered name tags relation dates]
+co.anilist://media/20563 :: episode(episode=2) <=> com.thetvdb://series/79456 :: episode(episode=22, order=absolute, season=1)
+
+#[discovered name tags relation dates size]
+co.anilist://media/210031 :: episode(episode=1..13) <=> com.thetvdb://series/457078 :: episode(episode=13..25, order=absolute, season=1)
+
+#[discovered name tags relation dates]
+co.anilist://media/20563 :: episode(episode=1..2) <=> com.thetvdb://series/79456 :: episode(episode=1..2, order=official, season=0)
+
+#[discovered name tags relation dates size]
+co.anilist://media/8409 <=> com.thetvdb://series/199111 :: season(order=official, season=2)
+
+#[discovered through "net.anidb" through "net.myanimelist" through "org.themoviedb"]
+co.anilist://media/1922 <=> com.thetvdb://movie/63983
+
+#[discovered name tags relation dates]
+co.anilist://media/1922 <=> com.thetvdb://series/75113 :: episode(episode=5, order=official, season=0)
+
+#[discovered name tags relation dates]
+co.anilist://media/20563 :: episode(episode=1) <=> com.thetvdb://series/79456 :: episode(episode=17, order=absolute, season=1)

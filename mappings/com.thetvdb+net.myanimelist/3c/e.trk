@@ -1,0 +1,14 @@
+#[discovered through "org.themoviedb"]
+net.myanimelist://anime/48213 <=> com.thetvdb://series/303956
+
+#[discovered name tags titles size]
+net.myanimelist://anime/62342 :: episode(episode=1..12) <=> com.thetvdb://series/467292 :: episode(episode=1..12, order=official, season=1)
+
+#[discovered through "org.themoviedb"]
+net.myanimelist://anime/48213 :: episode(episode=1..52) <=> com.thetvdb://series/303956 :: episode(episode=1..52, order=official, season=1)
+
+#[discovered name tags titles size]
+net.myanimelist://anime/62342 <=> com.thetvdb://series/467292
+
+#[discovered name tags titles size]
+net.myanimelist://anime/62342 :: episode(episode=1..12) <=> com.thetvdb://series/467292 :: episode(episode=1..12, order=absolute, season=1)

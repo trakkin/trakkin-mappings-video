@@ -1,0 +1,17 @@
+#[discovered through "co.anilist" through "org.themoviedb"]
+net.myanimelist://anime/49430 <=> com.thetvdb://series/438199
+
+#[discovered through "org.themoviedb"]
+net.myanimelist://anime/65193 :: episode(episode=1) <=> com.thetvdb://series/438199 :: episode(episode=1, order=official, season=0)
+
+#[discovered through "org.themoviedb"]
+net.myanimelist://anime/65193 <=> com.thetvdb://series/438199 :: episode(episode=1, order=official, season=0)
+
+#[discovered through "co.anilist" through "org.themoviedb"]
+net.myanimelist://anime/49430 :: episode(episode=1..12) <=> com.thetvdb://series/438199 :: episode(episode=1..12, order=absolute, season=1)
+
+#[discovered through "net.anidb" through "org.themoviedb"]
+net.myanimelist://anime/48279 <=> com.thetvdb://movie/99565
+
+#[discovered through "co.anilist" through "org.themoviedb"]
+net.myanimelist://anime/49430 :: episode(episode=1..12) <=> com.thetvdb://series/438199 :: episode(episode=1..12, order=official, season=1)

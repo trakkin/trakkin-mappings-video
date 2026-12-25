@@ -1,0 +1,38 @@
+#[discovered name tags relation dates size]
+net.myanimelist://anime/196 :: episode(episode=1..12) <=> com.thetvdb://series/72977 :: episode(episode=1..12, order=dvd, season=1)
+
+#[discovered name tags relation dates titles]
+net.myanimelist://anime/524 <=> com.thetvdb://series/72977 :: episode(episode=1, order=official, season=0)
+
+#[discovered name tags relation dates titles]
+net.myanimelist://anime/524 :: episode(episode=1) <=> com.thetvdb://series/72977 :: episode(episode=13, order=absolute, season=1)
+
+#[discovered name tags relation dates titles]
+net.myanimelist://anime/524 :: episode(episode=1) <=> com.thetvdb://series/72977 :: episode(episode=1, order=official, season=0)
+
+#[discovered name tags relation dates size]
+net.myanimelist://anime/196 :: episode(episode=1..12) <=> com.thetvdb://series/72977 :: episode(episode=1..12, order=absolute, season=1)
+
+#[discovered name tags relation dates titles]
+net.myanimelist://anime/524 <=> com.thetvdb://series/72977 :: episode(episode=13, order=dvd, season=1)
+
+#[discovered name tags relation dates titles]
+net.myanimelist://anime/524 <=> com.thetvdb://series/72977 :: episode(episode=13, order=absolute, season=1)
+
+#[discovered name tags relation dates size]
+net.myanimelist://anime/196 :: episode(episode=1..12) <=> com.thetvdb://series/72977 :: episode(episode=1..12, order=official, season=1)
+
+#[discovered name tags relation dates titles]
+net.myanimelist://anime/524 :: episode(episode=1) <=> com.thetvdb://series/72977 :: episode(episode=13, order=dvd, season=1)
+
+#[discovered name tags relation dates]
+net.myanimelist://anime/52864 <=> com.thetvdb://series/72977 :: episode(episode=8, order=official, season=0)
+
+#[discovered name tags relation dates]
+net.myanimelist://anime/52864 :: episode(episode=1) <=> com.thetvdb://series/72977 :: episode(episode=8, order=official, season=0)
+
+#[discovered name tags relation dates size]
+net.myanimelist://anime/196 <=> com.thetvdb://series/72977
+
+#[discovered name tags dates]
+net.myanimelist://anime/9751 <=> com.thetvdb://movie/71613

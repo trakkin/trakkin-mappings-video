@@ -1,0 +1,17 @@
+#[discovered name tags relation dates]
+co.anilist://media/5196 :: episode(episode=1..7) <=> com.thetvdb://series/79839 :: episode(episode=4..10, order=official, season=0)
+
+#[discovered name tags dates]
+co.anilist://media/2020 :: episode(episode=1) <=> com.thetvdb://series/81797 :: episode(episode=14, order=official, season=0)
+
+#[discovered through "net.myanimelist" through "org.themoviedb"]
+co.anilist://media/103793 <=> com.thetvdb://movie/7455
+
+#[discovered name tags]
+co.anilist://media/20903 <=> com.thetvdb://movie/363356
+
+#[discovered through "net.myanimelist" through "org.themoviedb"]
+co.anilist://media/2020 <=> com.thetvdb://movie/136747
+
+#[discovered name tags dates]
+co.anilist://media/2020 <=> com.thetvdb://series/81797 :: episode(episode=14, order=official, season=0)

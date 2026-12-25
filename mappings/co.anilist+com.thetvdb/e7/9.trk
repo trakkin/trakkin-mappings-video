@@ -1,0 +1,11 @@
+#[discovered through "net.anidb" through "net.myanimelist" through "org.themoviedb"]
+co.anilist://media/17699 <=> com.thetvdb://movie/166128
+
+#[discovered name tags dates]
+co.anilist://media/5232 <=> com.thetvdb://movie/63312
+
+#[discovered tags relation dates]
+co.anilist://media/17699 <=> com.thetvdb://series/247231 :: episode(episode=4, order=official, season=0)
+
+#[discovered tags relation dates]
+co.anilist://media/17699 :: episode(episode=1) <=> com.thetvdb://series/247231 :: episode(episode=4, order=official, season=0)

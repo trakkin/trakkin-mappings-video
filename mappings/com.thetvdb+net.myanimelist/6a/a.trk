@@ -1,0 +1,11 @@
+#[discovered name tags dates]
+net.myanimelist://anime/6331 <=> com.thetvdb://movie/285930
+
+#[discovered name tags dates titles size]
+net.myanimelist://anime/267 <=> com.thetvdb://series/78963
+
+#[discovered name tags dates titles size]
+net.myanimelist://anime/267 :: episode(episode=1..26) <=> com.thetvdb://series/78963 :: episode(episode=1..26, order=absolute, season=1)
+
+#[discovered name tags dates titles size]
+net.myanimelist://anime/267 :: episode(episode=1..26) <=> com.thetvdb://series/78963 :: episode(episode=1..26, order=official, season=1)

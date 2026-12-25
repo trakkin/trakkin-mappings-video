@@ -1,0 +1,41 @@
+#[discovered name tags relation dates size]
+co.anilist://media/103900 :: episode(episode=1..13) <=> com.thetvdb://series/359095 :: episode(episode=1..13, order=dvd, season=1)
+
+#[discovered name tags relation dates size]
+co.anilist://media/103900 :: episode(episode=1..13) <=> com.thetvdb://series/359095 :: episode(episode=1..13, order=absolute, season=1)
+
+#[discovered name tags relation dates size]
+co.anilist://media/103900 <=> com.thetvdb://series/359095 :: season(order=dvd, season=1)
+
+#[discovered name tags dates]
+co.anilist://media/143322 <=> com.thetvdb://movie/39585
+
+#[discovered name tags relation dates titles]
+co.anilist://media/10886 :: episode(episode=1) <=> com.thetvdb://series/171731 :: episode(episode=17, order=absolute, season=1)
+
+#[discovered name tags relation dates size]
+co.anilist://media/2035 <=> com.thetvdb://series/83303 :: season(order=official, season=2)
+
+#[discovered name tags dates]
+co.anilist://media/2973 <=> com.thetvdb://movie/48584
+
+#[discovered name tags relation dates size]
+co.anilist://media/2035 :: episode(episode=1..12) <=> com.thetvdb://series/83303 :: episode(episode=1..12, order=official, season=2)
+
+#[discovered name tags relation dates size]
+co.anilist://media/103900 <=> com.thetvdb://series/359095 :: season(order=official, season=1)
+
+#[discovered name tags relation dates size]
+co.anilist://media/2035 :: episode(episode=1..12) <=> com.thetvdb://series/83303 :: episode(episode=14..25, order=absolute, season=1)
+
+#[discovered name tags relation dates titles]
+co.anilist://media/10886 :: episode(episode=1) <=> com.thetvdb://series/171731 :: episode(episode=2, order=official, season=0)
+
+#[discovered name tags relation dates size]
+co.anilist://media/103900 :: episode(episode=1..13) <=> com.thetvdb://series/359095 :: episode(episode=1..13, order=official, season=1)
+
+#[discovered name tags relation dates titles]
+co.anilist://media/10886 <=> com.thetvdb://series/171731 :: episode(episode=2, order=official, season=0)
+
+#[discovered name tags relation dates titles]
+co.anilist://media/10886 <=> com.thetvdb://series/171731 :: episode(episode=17, order=absolute, season=1)

@@ -1,0 +1,35 @@
+#[discovered name tags relation dates titles]
+net.myanimelist://anime/12673 :: episode(episode=1) <=> com.thetvdb://series/254654 :: episode(episode=13, order=dvd, season=1)
+
+#[discovered name tags relation dates]
+net.myanimelist://anime/17875 :: episode(episode=1..2) <=> com.thetvdb://series/254654 :: episode(episode=2..3, order=official, season=0)
+
+#[discovered name tags relation dates titles]
+net.myanimelist://anime/12673 <=> com.thetvdb://series/254654 :: episode(episode=13, order=dvd, season=1)
+
+#[discovered name tags relation dates titles size]
+net.myanimelist://anime/11179 <=> com.thetvdb://series/254654
+
+#[discovered name tags relation dates titles size]
+net.myanimelist://anime/11179 :: episode(episode=1..12) <=> com.thetvdb://series/254654 :: episode(episode=1..12, order=dvd, season=1)
+
+#[discovered name tags relation dates titles]
+net.myanimelist://anime/12673 :: episode(episode=1) <=> com.thetvdb://series/254654 :: episode(episode=13, order=absolute, season=1)
+
+#[discovered name tags relation dates titles]
+net.myanimelist://anime/12673 :: episode(episode=1) <=> com.thetvdb://series/254654 :: episode(episode=1, order=official, season=0)
+
+#[discovered name tags relation dates titles]
+net.myanimelist://anime/12673 <=> com.thetvdb://series/254654 :: episode(episode=1, order=official, season=0)
+
+#[discovered name tags relation dates titles size]
+net.myanimelist://anime/11179 :: episode(episode=1..12) <=> com.thetvdb://series/254654 :: episode(episode=1..12, order=absolute, season=1)
+
+#[discovered name tags relation dates]
+net.myanimelist://anime/17875 :: episode(episode=1..2) <=> com.thetvdb://series/254654 :: episode(episode=14..15, order=absolute, season=1)
+
+#[discovered name tags relation dates titles]
+net.myanimelist://anime/12673 <=> com.thetvdb://series/254654 :: episode(episode=13, order=absolute, season=1)
+
+#[discovered name tags relation dates titles size]
+net.myanimelist://anime/11179 :: episode(episode=1..12) <=> com.thetvdb://series/254654 :: episode(episode=1..12, order=official, season=1)

@@ -1,0 +1,8 @@
+#[discovered through "net.anidb" through "net.myanimelist" through "org.themoviedb"]
+co.anilist://media/102091 <=> com.thetvdb://movie/261005
+
+#[discovered name tags relation size]
+co.anilist://media/12485 <=> com.thetvdb://series/286497 :: season(order=official, season=4)
+
+#[discovered name tags relation size]
+co.anilist://media/12485 :: episode(episode=1..12) <=> com.thetvdb://series/286497 :: episode(episode=1..12, order=official, season=4)

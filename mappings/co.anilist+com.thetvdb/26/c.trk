@@ -1,0 +1,35 @@
+#[discovered through "net.anidb" through "net.myanimelist" through "org.themoviedb"]
+co.anilist://media/1166 :: episode(episode=1..6) <=> com.thetvdb://series/84527 :: episode(episode=5..10, order=absolute, season=1)
+
+#[discovered through "net.anidb" through "net.myanimelist" through "org.themoviedb"]
+co.anilist://media/1166 <=> com.thetvdb://series/84527 :: season(order=official, season=2)
+
+#[discovered name tags relation dates size]
+co.anilist://media/13367 :: episode(episode=1..12) <=> com.thetvdb://series/259645 :: episode(episode=1..12, order=absolute, season=1)
+
+#[discovered name tags dates size]
+co.anilist://media/198117 :: episode(episode=1..24) <=> com.thetvdb://series/467450 :: episode(episode=1..24, order=official, season=1)
+
+#[discovered name tags relation dates size]
+co.anilist://media/184560 <=> com.thetvdb://series/443124 :: season(order=official, season=2)
+
+#[discovered name tags relation dates size]
+co.anilist://media/184560 :: episode(episode=1..14) <=> com.thetvdb://series/443124 :: episode(episode=13..26, order=absolute, season=1)
+
+#[discovered name tags relation dates size]
+co.anilist://media/13367 <=> com.thetvdb://series/259645
+
+#[discovered through "net.anidb" through "net.myanimelist" through "org.themoviedb"]
+co.anilist://media/1166 :: episode(episode=1..6) <=> com.thetvdb://series/84527 :: episode(episode=1..6, order=official, season=2)
+
+#[discovered name tags dates size]
+co.anilist://media/198117 <=> com.thetvdb://series/467450
+
+#[discovered name tags dates size]
+co.anilist://media/198117 :: episode(episode=1..24) <=> com.thetvdb://series/467450 :: episode(episode=1..24, order=absolute, season=1)
+
+#[discovered name tags relation dates size]
+co.anilist://media/184560 :: episode(episode=1..14) <=> com.thetvdb://series/443124 :: episode(episode=1..14, order=official, season=2)
+
+#[discovered name tags relation dates size]
+co.anilist://media/13367 :: episode(episode=1..12) <=> com.thetvdb://series/259645 :: episode(episode=1..12, order=official, season=1)

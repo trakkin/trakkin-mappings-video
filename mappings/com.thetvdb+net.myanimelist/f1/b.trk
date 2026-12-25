@@ -1,0 +1,14 @@
+#[discovered name tags dates titles size]
+net.myanimelist://anime/25 :: episode(episode=1..24) <=> com.thetvdb://series/80242 :: episode(episode=1..24, order=dvd, season=1)
+
+#[discovered name tags dates titles size]
+net.myanimelist://anime/25 :: episode(episode=1..24) <=> com.thetvdb://series/80242 :: episode(episode=1..24, order=absolute, season=1)
+
+#[discovered name tags dates titles size]
+net.myanimelist://anime/25 <=> com.thetvdb://series/80242
+
+#[discovered name tags dates titles size]
+net.myanimelist://anime/25 :: episode(episode=1..24) <=> com.thetvdb://series/80242 :: episode(episode=1..24, order=official, season=1)
+
+#[discovered through "net.anidb" through "co.anilist" through "org.themoviedb"]
+net.myanimelist://anime/6372 <=> com.thetvdb://movie/21459

@@ -1,0 +1,41 @@
+#[discovered name tags dates size]
+co.anilist://media/9561 <=> com.thetvdb://series/284497
+
+#[discovered name tags relation dates size]
+co.anilist://media/474 <=> com.thetvdb://series/81832
+
+#[discovered name tags dates size]
+co.anilist://media/3036 :: episode(episode=6..36) <=> com.thetvdb://series/173601 :: episode(episode=7..37, order=official, season=1)
+
+#[discovered name tags dates size]
+co.anilist://media/3036 :: episode(episode=1..5) <=> com.thetvdb://series/173601 :: episode(episode=1..5, order=official, season=1)
+
+#[discovered name tags dates size]
+co.anilist://media/3036 :: episode(episode=37) <=> com.thetvdb://series/173601 :: episode(episode=6, order=official, season=1)
+
+#[discovered name tags dates size]
+co.anilist://media/3036 <=> com.thetvdb://series/173601
+
+#[discovered name tags dates size]
+co.anilist://media/9561 :: episode(episode=1..16) <=> com.thetvdb://series/284497 :: episode(episode=1..16, order=official, season=1)
+
+#[discovered name tags relation dates size]
+co.anilist://media/474 :: episode(episode=1..4) <=> com.thetvdb://series/81832 :: episode(episode=1..4, order=official, season=1)
+
+#[discovered name tags dates size]
+co.anilist://media/3036 :: episode(episode=38..50) <=> com.thetvdb://series/173601 :: episode(episode=38..50, order=official, season=1)
+
+#[discovered name tags relation dates size]
+co.anilist://media/474 :: episode(episode=1..4) <=> com.thetvdb://series/81832 :: episode(episode=1..4, order=absolute, season=1)
+
+#[discovered through "net.anidb" through "net.myanimelist"]
+co.anilist://media/2113 :: episode(episode=1..38) <=> com.thetvdb://series/384408 :: episode(episode=1..38, order=official, season=1)
+
+#[discovered name tags relation dates]
+co.anilist://media/4798 <=> com.thetvdb://series/81744 :: episode(episode=1, order=official, season=0)
+
+#[discovered name tags relation dates]
+co.anilist://media/4798 :: episode(episode=1) <=> com.thetvdb://series/81744 :: episode(episode=1, order=official, season=0)
+
+#[discovered through "net.anidb" through "net.myanimelist"]
+co.anilist://media/2113 <=> com.thetvdb://series/384408

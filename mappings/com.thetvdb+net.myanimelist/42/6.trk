@@ -1,0 +1,8 @@
+#[discovered name dates size]
+net.myanimelist://anime/38919 <=> com.thetvdb://series/366364
+
+#[discovered name dates size]
+net.myanimelist://anime/38919 :: episode(episode=1..20) <=> com.thetvdb://series/366364 :: episode(episode=1..20, order=official, season=1)
+
+#[discovered name dates size]
+net.myanimelist://anime/38919 :: episode(episode=1..20) <=> com.thetvdb://series/366364 :: episode(episode=1..20, order=absolute, season=1)

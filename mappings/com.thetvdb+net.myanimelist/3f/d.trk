@@ -1,0 +1,26 @@
+#[discovered name tags relation size]
+net.myanimelist://anime/38535 :: episode(episode=1..26) <=> com.thetvdb://series/405840 :: episode(episode=1..26, order=official, season=4)
+
+#[discovered name tags relation size]
+net.myanimelist://anime/38534 <=> com.thetvdb://series/405840 :: season(order=official, season=3)
+
+#[discovered name tags relation size]
+net.myanimelist://anime/38534 :: episode(episode=1..40) <=> com.thetvdb://series/405840 :: episode(episode=1..40, order=official, season=3)
+
+#[discovered through "net.anidb" through "co.anilist" through "org.themoviedb"]
+net.myanimelist://anime/6065 :: episode(episode=1..2) <=> com.thetvdb://series/376463 :: episode(episode=1..2, order=absolute, season=1)
+
+#[discovered through "net.anidb" through "co.anilist" through "org.themoviedb"]
+net.myanimelist://anime/6065 :: episode(episode=1..2) <=> com.thetvdb://series/376463 :: episode(episode=1..2, order=official, season=1)
+
+#[discovered through "net.anidb" through "co.anilist" through "org.themoviedb"]
+net.myanimelist://anime/6065 <=> com.thetvdb://series/376463
+
+#[discovered name tags relation size]
+net.myanimelist://anime/38534 <=> com.thetvdb://series/405840
+
+#[discovered name tags relation size]
+net.myanimelist://anime/38534 :: episode(episode=1..40) <=> com.thetvdb://series/405840 :: episode(episode=1..40, order=absolute, season=3)
+
+#[discovered name tags relation size]
+net.myanimelist://anime/38535 <=> com.thetvdb://series/405840 :: season(order=official, season=4)

@@ -1,0 +1,23 @@
+#[discovered through "net.anidb" through "co.anilist" through "org.themoviedb"]
+net.myanimelist://anime/3112 <=> com.thetvdb://series/265533
+
+#[discovered through "co.anilist" through "org.themoviedb"]
+net.myanimelist://anime/33087 <=> com.thetvdb://movie/19237
+
+#[discovered through "net.anidb" through "co.anilist" through "org.themoviedb"]
+net.myanimelist://anime/1995 :: episode(episode=1) <=> com.thetvdb://series/265533 :: episode(episode=1, order=absolute, season=1)
+
+#[discovered through "net.anidb" through "co.anilist" through "org.themoviedb"]
+net.myanimelist://anime/1995 :: episode(episode=1) <=> com.thetvdb://series/265533 :: episode(episode=1, order=official, season=0)
+
+#[discovered through "net.anidb" through "co.anilist" through "org.themoviedb"]
+net.myanimelist://anime/1995 <=> com.thetvdb://series/265533 :: episode(episode=1, order=official, season=0)
+
+#[discovered through "net.anidb" through "co.anilist" through "org.themoviedb"]
+net.myanimelist://anime/1995 <=> com.thetvdb://series/265533 :: episode(episode=1, order=absolute, season=1)
+
+#[discovered through "net.anidb" through "co.anilist" through "org.themoviedb"]
+net.myanimelist://anime/3112 :: episode(episode=1..6) <=> com.thetvdb://series/265533 :: episode(episode=2..7, order=absolute, season=1)
+
+#[discovered through "net.anidb" through "co.anilist" through "org.themoviedb"]
+net.myanimelist://anime/3112 :: episode(episode=1..6) <=> com.thetvdb://series/265533 :: episode(episode=1..6, order=official, season=1)

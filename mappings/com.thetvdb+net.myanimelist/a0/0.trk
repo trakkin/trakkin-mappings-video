@@ -1,0 +1,32 @@
+#[discovered name tags relation dates titles size]
+net.myanimelist://anime/41169 :: episode(episode=1..12) <=> com.thetvdb://series/400512 :: episode(episode=1..12, order=official, season=1)
+
+#[discovered name tags relation dates titles size]
+net.myanimelist://anime/41169 :: episode(episode=1..12) <=> com.thetvdb://series/400512 :: episode(episode=1..12, order=absolute, season=1)
+
+#[discovered name tags relation dates titles size]
+net.myanimelist://anime/50203 :: episode(episode=1..12) <=> com.thetvdb://series/400512 :: episode(episode=13..24, order=absolute, season=1)
+
+#[discovered name tags relation dates titles size]
+net.myanimelist://anime/53287 :: episode(episode=1..12) <=> com.thetvdb://series/400512 :: episode(episode=25..36, order=absolute, season=1)
+
+#[discovered name tags relation dates titles size]
+net.myanimelist://anime/50203 <=> com.thetvdb://series/400512 :: season(order=official, season=2)
+
+#[discovered name tags relation dates titles size]
+net.myanimelist://anime/50203 :: episode(episode=1..12) <=> com.thetvdb://series/400512 :: episode(episode=1..12, order=official, season=2)
+
+#[discovered name tags relation dates titles size]
+net.myanimelist://anime/53287 :: episode(episode=1..12) <=> com.thetvdb://series/400512 :: episode(episode=1..12, order=official, season=3)
+
+#[discovered tags relation dates titles]
+net.myanimelist://anime/50066 <=> com.thetvdb://series/400512 :: episode(episode=13, order=official, season=0)
+
+#[discovered tags relation dates titles]
+net.myanimelist://anime/50066 :: episode(episode=1) <=> com.thetvdb://series/400512 :: episode(episode=13, order=official, season=0)
+
+#[discovered name tags relation dates titles size]
+net.myanimelist://anime/53287 <=> com.thetvdb://series/400512 :: season(order=official, season=3)
+
+#[discovered name tags relation dates titles size]
+net.myanimelist://anime/41169 <=> com.thetvdb://series/400512 :: season(order=official, season=1)

@@ -1,0 +1,14 @@
+#[discovered name tags dates size]
+co.anilist://media/138383 <=> org.themoviedb://tv/132058
+
+#[discovered through "net.anidb" through "net.myanimelist" through "com.thetvdb"]
+co.anilist://media/3121 :: episode(episode=1) <=> org.themoviedb://tv/46179 :: episode(episode=1, season=0)
+
+#[discovered name tags relation dates size]
+co.anilist://media/14213 :: episode(episode=1..54) <=> org.themoviedb://tv/210220 :: episode(episode=1..54, season=2)
+
+#[discovered through "net.anidb" through "net.myanimelist" through "com.thetvdb"]
+co.anilist://media/3121 :: episode(episode=2..3) <=> org.themoviedb://tv/46179 :: episode(episode=3..4, season=0)
+
+#[discovered name tags dates size]
+co.anilist://media/138383 :: episode(episode=1..12) <=> org.themoviedb://tv/132058 :: episode(episode=1..12, season=1)

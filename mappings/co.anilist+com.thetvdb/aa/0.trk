@@ -1,0 +1,38 @@
+#[discovered name tags dates]
+co.anilist://media/7972 :: episode(episode=1) <=> com.thetvdb://series/81844 :: episode(episode=1, order=official, season=0)
+
+#[discovered name tags relation dates size]
+co.anilist://media/6067 :: episode(episode=1..24) <=> com.thetvdb://series/330514 :: episode(episode=1..24, order=official, season=1)
+
+#[discovered name tags relation dates size]
+co.anilist://media/6067 <=> com.thetvdb://series/330514
+
+#[discovered name tags relation dates size]
+co.anilist://media/21115 :: episode(episode=1..26) <=> com.thetvdb://series/79886 :: episode(episode=1..26, order=official, season=3)
+
+#[discovered name tags dates]
+co.anilist://media/151896 <=> com.thetvdb://movie/345581
+
+#[discovered name tags dates]
+co.anilist://media/17819 <=> com.thetvdb://movie/114799
+
+#[discovered name tags relation dates size]
+co.anilist://media/6067 :: episode(episode=1..24) <=> com.thetvdb://series/330514 :: episode(episode=1..24, order=absolute, season=1)
+
+#[discovered name tags dates]
+co.anilist://media/7972 <=> com.thetvdb://series/81844 :: episode(episode=1, order=official, season=0)
+
+#[discovered name tags relation dates size]
+co.anilist://media/21115 <=> com.thetvdb://series/79886 :: season(order=official, season=3)
+
+#[discovered name tags relation dates size]
+co.anilist://media/21115 :: episode(episode=1..26) <=> com.thetvdb://series/79886 :: episode(episode=53..78, order=absolute, season=1)
+
+#[discovered name tags relation dates size]
+co.anilist://media/6067 :: episode(episode=1) <=> com.thetvdb://series/330514 :: episode(episode=1, order=dvd, season=1)
+
+#[discovered through "net.anidb" through "net.myanimelist" through "org.themoviedb"]
+co.anilist://media/151896 :: episode(episode=1) <=> com.thetvdb://series/281405 :: episode(episode=101, order=official, season=0)
+
+#[discovered through "net.anidb" through "net.myanimelist" through "org.themoviedb"]
+co.anilist://media/151896 <=> com.thetvdb://series/281405 :: episode(episode=101, order=official, season=0)

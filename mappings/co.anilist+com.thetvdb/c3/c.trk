@@ -1,0 +1,38 @@
+#[discovered name tags relation dates]
+co.anilist://media/9136 :: episode(episode=1..6) <=> com.thetvdb://series/83996 :: episode(episode=3..8, order=official, season=0)
+
+#[discovered name tags relation dates]
+co.anilist://media/8190 <=> com.thetvdb://series/80005 :: episode(episode=5, order=official, season=0)
+
+#[discovered name tags relation dates]
+co.anilist://media/8190 <=> com.thetvdb://series/80005 :: episode(episode=13, order=dvd, season=3)
+
+#[discovered name tags dates size]
+co.anilist://media/186052 :: episode(episode=1..12) <=> com.thetvdb://series/456435 :: episode(episode=1..12, order=absolute, season=1)
+
+#[discovered name tags dates size]
+co.anilist://media/186052 :: episode(episode=1..12) <=> com.thetvdb://series/456435 :: episode(episode=1..12, order=official, season=1)
+
+#[discovered name tags dates size]
+co.anilist://media/150909 :: episode(episode=1..12) <=> com.thetvdb://series/421860 :: episode(episode=1..12, order=absolute, season=1)
+
+#[discovered name tags dates size]
+co.anilist://media/186052 <=> com.thetvdb://series/456435
+
+#[discovered name tags dates size]
+co.anilist://media/150909 <=> com.thetvdb://series/421860
+
+#[discovered name tags dates size]
+co.anilist://media/150909 :: episode(episode=1..12) <=> com.thetvdb://series/421860 :: episode(episode=1..12, order=official, season=1)
+
+#[discovered through "net.anidb" through "net.myanimelist" through "org.themoviedb"]
+co.anilist://media/182159 :: episode(episode=1..26) <=> com.thetvdb://series/378671 :: episode(episode=1..26, order=official, season=5)
+
+#[discovered name tags relation dates]
+co.anilist://media/8190 :: episode(episode=1) <=> com.thetvdb://series/80005 :: episode(episode=5, order=official, season=0)
+
+#[discovered name tags relation dates]
+co.anilist://media/8190 :: episode(episode=1) <=> com.thetvdb://series/80005 :: episode(episode=13, order=dvd, season=3)
+
+#[discovered through "net.anidb" through "net.myanimelist" through "org.themoviedb"]
+co.anilist://media/182159 <=> com.thetvdb://series/378671 :: season(order=official, season=5)

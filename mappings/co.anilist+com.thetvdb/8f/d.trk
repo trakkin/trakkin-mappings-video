@@ -1,0 +1,41 @@
+#[discovered name tags dates size]
+co.anilist://media/194219 <=> com.thetvdb://series/464625
+
+#[discovered name tags dates size]
+co.anilist://media/194219 :: episode(episode=1..12) <=> com.thetvdb://series/464625 :: episode(episode=1..12, order=official, season=1)
+
+#[discovered name tags dates size]
+co.anilist://media/194219 :: episode(episode=1..12) <=> com.thetvdb://series/464625 :: episode(episode=1..12, order=absolute, season=1)
+
+#[discovered name tags relation dates titles]
+co.anilist://media/21753 :: episode(episode=1) <=> com.thetvdb://series/269872 :: episode(episode=25, order=absolute, season=1)
+
+#[discovered name tags dates]
+co.anilist://media/11355 <=> com.thetvdb://movie/84466
+
+#[discovered name tags relation dates size]
+co.anilist://media/20918 <=> com.thetvdb://series/460809
+
+#[discovered name tags relation dates size]
+co.anilist://media/20918 :: episode(episode=1..4) <=> com.thetvdb://series/460809 :: episode(episode=1..4, order=official, season=1)
+
+#[discovered name tags relation dates]
+co.anilist://media/117765 <=> com.thetvdb://series/320002 :: episode(episode=6, order=official, season=0)
+
+#[discovered name tags relation dates titles]
+co.anilist://media/21753 <=> com.thetvdb://series/269872 :: episode(episode=25, order=absolute, season=1)
+
+#[discovered name tags relation dates size]
+co.anilist://media/20918 :: episode(episode=1..4) <=> com.thetvdb://series/460809 :: episode(episode=1..4, order=absolute, season=1)
+
+#[discovered name tags relation dates]
+co.anilist://media/117765 :: episode(episode=1) <=> com.thetvdb://series/320002 :: episode(episode=6, order=official, season=0)
+
+#[discovered name tags relation dates titles]
+co.anilist://media/21753 :: episode(episode=1) <=> com.thetvdb://series/269872 :: episode(episode=1, order=official, season=0)
+
+#[discovered name tags relation dates titles]
+co.anilist://media/21753 <=> com.thetvdb://series/269872 :: episode(episode=1, order=official, season=0)
+
+#[discovered through "net.anidb" through "net.myanimelist" through "org.themoviedb"]
+co.anilist://media/117765 <=> com.thetvdb://movie/373213

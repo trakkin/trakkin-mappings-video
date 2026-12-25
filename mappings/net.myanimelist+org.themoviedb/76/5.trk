@@ -1,0 +1,44 @@
+#[discovered name tags relation dates size]
+net.myanimelist://anime/64 <=> org.themoviedb://tv/42828 :: season(season=1)
+
+#[discovered name tags relation dates size]
+net.myanimelist://anime/64 :: episode(episode=1..12) <=> org.themoviedb://tv/42828 :: episode(episode=1..12, season=1)
+
+#[discovered name tags relation dates titles]
+net.myanimelist://anime/33071 :: episode(episode=1) <=> org.themoviedb://tv/65931 :: episode(episode=1, season=0)
+
+#[discovered name tags relation dates titles size]
+net.myanimelist://anime/40852 <=> org.themoviedb://tv/86031 :: season(season=2)
+
+#[discovered name tags relation dates titles size]
+net.myanimelist://anime/42627 :: episode(episode=1..12) <=> org.themoviedb://tv/107003 :: episode(episode=1..12, season=1)
+
+#[discovered name tags relation dates titles size]
+net.myanimelist://anime/40852 :: episode(episode=1..11) <=> org.themoviedb://tv/86031 :: episode(episode=1..11, season=2)
+
+#[discovered name tags dates titles size]
+net.myanimelist://anime/37259 <=> org.themoviedb://tv/80537
+
+#[discovered name tags relation dates titles size]
+net.myanimelist://anime/2104 :: episode(episode=1..26) <=> org.themoviedb://tv/56834 :: episode(episode=1..26, season=1)
+
+#[discovered name tags relation dates titles]
+net.myanimelist://anime/33071 <=> org.themoviedb://tv/65931 :: episode(episode=1, season=0)
+
+#[discovered name tags relation dates titles size]
+net.myanimelist://anime/2104 <=> org.themoviedb://tv/56834
+
+#[discovered name tags relation dates]
+net.myanimelist://anime/13851 :: episode(episode=1..6) <=> org.themoviedb://tv/34742 :: episode(episode=7..12, season=0)
+
+#[discovered name tags relation dates titles size]
+net.myanimelist://anime/1676 :: episode(episode=1..13) <=> org.themoviedb://tv/25708 :: episode(episode=1..13, season=1)
+
+#[discovered name tags relation dates titles size]
+net.myanimelist://anime/42627 <=> org.themoviedb://tv/107003
+
+#[discovered name tags relation dates titles size]
+net.myanimelist://anime/1676 <=> org.themoviedb://tv/25708 :: season(season=1)
+
+#[discovered name tags dates titles size]
+net.myanimelist://anime/37259 :: episode(episode=1..13) <=> org.themoviedb://tv/80537 :: episode(episode=1..13, season=1)

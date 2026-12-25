@@ -1,0 +1,11 @@
+#[discovered name tags dates]
+net.myanimelist://anime/44869 <=> org.themoviedb://movie/1634805
+
+#[discovered through "net.anidb" through "co.anilist" through "com.thetvdb"]
+net.myanimelist://anime/48405 <=> org.themoviedb://movie/802699
+
+#[discovered name tags relation dates titles size]
+net.myanimelist://anime/1579 <=> org.themoviedb://tv/42952
+
+#[discovered name tags relation dates titles size]
+net.myanimelist://anime/1579 :: episode(episode=1..25) <=> org.themoviedb://tv/42952 :: episode(episode=1..25, season=1)

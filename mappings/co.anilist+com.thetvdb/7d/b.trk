@@ -1,0 +1,35 @@
+#[discovered name tags relation dates size]
+co.anilist://media/4181 :: episode(episode=1..24) <=> com.thetvdb://series/80644 :: episode(episode=1..24, order=official, season=2)
+
+#[discovered through "net.myanimelist" through "org.themoviedb"]
+co.anilist://media/21348 <=> com.thetvdb://series/278157 :: episode(episode=30, order=absolute, season=1)
+
+#[discovered name tags]
+co.anilist://media/21348 <=> com.thetvdb://movie/160771
+
+#[discovered name tags relation dates size]
+co.anilist://media/4181 :: episode(episode=1..24) <=> com.thetvdb://series/80644 :: episode(episode=1..24, order=dvd, season=2)
+
+#[discovered through "net.myanimelist" through "org.themoviedb"]
+co.anilist://media/21348 <=> com.thetvdb://series/278157 :: episode(episode=3, order=official, season=0)
+
+#[discovered name tags relation dates size]
+co.anilist://media/4181 <=> com.thetvdb://series/80644 :: season(order=official, season=2)
+
+#[discovered through "net.anidb" through "net.myanimelist" through "org.themoviedb"]
+co.anilist://media/7363 <=> com.thetvdb://series/79156 :: episode(episode=10, order=official, season=0)
+
+#[discovered through "net.myanimelist" through "org.themoviedb"]
+co.anilist://media/21348 :: episode(episode=1) <=> com.thetvdb://series/278157 :: episode(episode=3, order=official, season=0)
+
+#[discovered through "net.anidb" through "net.myanimelist" through "org.themoviedb"]
+co.anilist://media/7363 :: episode(episode=1) <=> com.thetvdb://series/79156 :: episode(episode=10, order=official, season=0)
+
+#[discovered name tags relation dates size]
+co.anilist://media/4181 <=> com.thetvdb://series/80644 :: season(order=dvd, season=2)
+
+#[discovered name tags relation dates size]
+co.anilist://media/4181 :: episode(episode=1..24) <=> com.thetvdb://series/80644 :: episode(episode=25..48, order=absolute, season=1)
+
+#[discovered through "net.myanimelist" through "org.themoviedb"]
+co.anilist://media/21348 :: episode(episode=1) <=> com.thetvdb://series/278157 :: episode(episode=30, order=absolute, season=1)

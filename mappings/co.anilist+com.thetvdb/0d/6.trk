@@ -1,0 +1,41 @@
+#[discovered name tags relation dates size]
+co.anilist://media/185642 :: episode(episode=1..5) <=> com.thetvdb://series/422579 :: episode(episode=1..5, order=official, season=2)
+
+#[discovered name tags dates size]
+co.anilist://media/153 :: episode(episode=1..45) <=> com.thetvdb://series/74125 :: episode(episode=1..45, order=official, season=1)
+
+#[discovered name tags dates size]
+co.anilist://media/153 :: episode(episode=23..40) <=> com.thetvdb://series/74125 :: episode(episode=1..18, order=dvd, season=3)
+
+#[discovered name tags dates size]
+co.anilist://media/153 <=> com.thetvdb://series/74125
+
+#[discovered name tags dates size]
+co.anilist://media/153 :: episode(episode=1..45) <=> com.thetvdb://series/74125 :: episode(episode=1..45, order=absolute, season=1)
+
+#[discovered name tags dates size]
+co.anilist://media/153 :: episode(episode=41..45) <=> com.thetvdb://series/74125 :: episode(episode=1..5, order=dvd, season=4)
+
+#[discovered name tags dates size]
+co.anilist://media/153 :: episode(episode=15..22) <=> com.thetvdb://series/74125 :: episode(episode=1..8, order=dvd, season=2)
+
+#[discovered name tags dates size]
+co.anilist://media/153 :: episode(episode=1..14) <=> com.thetvdb://series/74125 :: episode(episode=1..14, order=dvd, season=1)
+
+#[discovered name tags dates size]
+co.anilist://media/5217 :: episode(episode=1..39) <=> com.thetvdb://series/320139 :: episode(episode=1..39, order=official, season=1)
+
+#[discovered name tags dates size]
+co.anilist://media/5217 <=> com.thetvdb://series/320139
+
+#[discovered name tags dates]
+co.anilist://media/132655 <=> com.thetvdb://series/184211 :: episode(episode=9, order=official, season=0)
+
+#[discovered name tags dates]
+co.anilist://media/132655 :: episode(episode=1) <=> com.thetvdb://series/184211 :: episode(episode=9, order=official, season=0)
+
+#[discovered name tags relation dates size]
+co.anilist://media/185642 <=> com.thetvdb://series/422579 :: season(order=official, season=2)
+
+#[discovered name tags dates]
+co.anilist://media/132655 <=> com.thetvdb://movie/126108

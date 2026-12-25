@@ -1,0 +1,17 @@
+#[discovered name tags dates size]
+co.anilist://media/131721 <=> org.themoviedb://tv/196416
+
+#[discovered name tags relation dates size]
+co.anilist://media/23 :: episode(episode=1..12) <=> org.themoviedb://tv/35876 :: episode(episode=1..12, season=1)
+
+#[discovered name tags dates size]
+co.anilist://media/607 <=> org.themoviedb://tv/34212
+
+#[discovered name tags dates size]
+co.anilist://media/607 :: episode(episode=1..39) <=> org.themoviedb://tv/34212 :: episode(episode=1..39, season=1)
+
+#[discovered name tags relation dates size]
+co.anilist://media/23 <=> org.themoviedb://tv/35876 :: season(season=1)
+
+#[discovered name tags dates size]
+co.anilist://media/131721 :: episode(episode=1..60) <=> org.themoviedb://tv/196416 :: episode(episode=1..60, season=1)

@@ -1,0 +1,14 @@
+#[discovered tags relation dates]
+net.myanimelist://anime/33808 :: episode(episode=1..3) <=> com.thetvdb://series/283928 :: episode(episode=1..3, order=official, season=0)
+
+#[discovered through "net.anidb" through "co.anilist" through "org.themoviedb"]
+net.myanimelist://anime/2022 <=> com.thetvdb://movie/202131
+
+#[discovered name tags relation dates size]
+net.myanimelist://anime/24855 :: episode(episode=1..12) <=> com.thetvdb://series/283928 :: episode(episode=1..12, order=absolute, season=1)
+
+#[discovered name tags relation dates size]
+net.myanimelist://anime/24855 :: episode(episode=1..12) <=> com.thetvdb://series/283928 :: episode(episode=1..12, order=official, season=1)
+
+#[discovered name tags relation dates size]
+net.myanimelist://anime/24855 <=> com.thetvdb://series/283928

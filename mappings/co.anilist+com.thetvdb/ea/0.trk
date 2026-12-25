@@ -1,0 +1,26 @@
+#[discovered name tags relation dates size]
+co.anilist://media/103223 :: episode(episode=1..12) <=> com.thetvdb://series/305075 :: episode(episode=26..37, order=absolute, season=1)
+
+#[discovered name tags relation dates size]
+co.anilist://media/103223 :: episode(episode=1..12) <=> com.thetvdb://series/305075 :: episode(episode=1..12, order=official, season=2)
+
+#[discovered name tags relation dates size]
+co.anilist://media/103223 <=> com.thetvdb://series/305075 :: season(order=dvd, season=3)
+
+#[discovered name tags relation dates size]
+co.anilist://media/103223 <=> com.thetvdb://series/305075 :: season(order=official, season=2)
+
+#[discovered name tags relation dates size]
+co.anilist://media/103223 :: episode(episode=1..12) <=> com.thetvdb://series/305075 :: episode(episode=1..12, order=dvd, season=3)
+
+#[discovered name tags relation dates]
+co.anilist://media/110208 :: episode(episode=1..2) <=> com.thetvdb://series/315093 :: episode(episode=1..2, order=official, season=0)
+
+#[discovered through "net.anidb" through "net.myanimelist" through "org.themoviedb"]
+co.anilist://media/107858 <=> com.thetvdb://movie/457
+
+#[discovered name tags relation dates size]
+co.anilist://media/103223 <=> com.thetvdb://series/305075 :: season(order=alternate, season=3)
+
+#[discovered name tags relation dates size]
+co.anilist://media/103223 :: episode(episode=1..12) <=> com.thetvdb://series/305075 :: episode(episode=1..12, order=alternate, season=3)

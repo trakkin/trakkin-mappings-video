@@ -1,0 +1,38 @@
+#[discovered name tags relation dates titles]
+co.anilist://media/12879 <=> com.thetvdb://series/249868 :: episode(episode=1, order=official, season=0)
+
+#[discovered name tags relation dates titles]
+co.anilist://media/12879 :: episode(episode=1) <=> com.thetvdb://series/249868 :: episode(episode=1, order=official, season=0)
+
+#[discovered name tags dates size]
+co.anilist://media/818 :: episode(episode=1..12) <=> com.thetvdb://series/84141 :: episode(episode=1..12, order=absolute, season=1)
+
+#[discovered name tags relation dates size]
+co.anilist://media/100402 :: episode(episode=1..13) <=> com.thetvdb://series/352796 :: episode(episode=1..13, order=absolute, season=1)
+
+#[discovered name tags relation dates size]
+co.anilist://media/100402 :: episode(episode=1..13) <=> com.thetvdb://series/352796 :: episode(episode=1..13, order=official, season=1)
+
+#[discovered name tags relation dates size]
+co.anilist://media/186497 :: episode(episode=1..14) <=> com.thetvdb://series/459627 :: episode(episode=1..14, order=absolute, season=1)
+
+#[discovered name tags dates size]
+co.anilist://media/818 :: episode(episode=1..12) <=> com.thetvdb://series/84141 :: episode(episode=1..12, order=official, season=1)
+
+#[discovered name tags relation dates size]
+co.anilist://media/100402 <=> com.thetvdb://series/352796 :: season(order=official, season=1)
+
+#[discovered name tags dates size]
+co.anilist://media/818 <=> com.thetvdb://series/84141
+
+#[discovered name tags relation dates size]
+co.anilist://media/186497 :: episode(episode=1..14) <=> com.thetvdb://series/459627 :: episode(episode=1..14, order=official, season=1)
+
+#[discovered name tags relation dates size]
+co.anilist://media/100402 :: episode(episode=1..13) <=> com.thetvdb://series/352796 :: episode(episode=1..13, order=dvd, season=1)
+
+#[discovered name tags relation dates size]
+co.anilist://media/186497 <=> com.thetvdb://series/459627 :: season(order=official, season=1)
+
+#[discovered name tags relation dates size]
+co.anilist://media/100402 <=> com.thetvdb://series/352796 :: season(order=dvd, season=1)

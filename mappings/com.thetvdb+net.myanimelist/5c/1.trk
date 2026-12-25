@@ -1,0 +1,41 @@
+#[discovered name tags relation dates titles size]
+net.myanimelist://anime/54595 :: episode(episode=1..12) <=> com.thetvdb://series/407520 :: episode(episode=1..12, order=official, season=2)
+
+#[discovered name tags relation titles]
+net.myanimelist://anime/57584 <=> com.thetvdb://series/407520 :: episode(episode=31, order=official, season=0)
+
+#[discovered name tags relation dates size]
+net.myanimelist://anime/40327 :: episode(episode=1..48) <=> com.thetvdb://series/376043 :: episode(episode=1..48, order=official, season=1)
+
+#[discovered name tags relation dates size]
+net.myanimelist://anime/40327 <=> com.thetvdb://series/376043 :: season(order=official, season=1)
+
+#[discovered name tags relation dates titles size]
+net.myanimelist://anime/48316 <=> com.thetvdb://series/407520 :: season(order=official, season=1)
+
+#[discovered name tags relation dates titles size]
+net.myanimelist://anime/54595 <=> com.thetvdb://series/407520 :: season(order=official, season=2)
+
+#[discovered name tags relation dates titles size]
+net.myanimelist://anime/44273 :: episode(episode=1..37) <=> com.thetvdb://series/376043 :: episode(episode=1..37, order=official, season=2)
+
+#[discovered name tags relation dates titles size]
+net.myanimelist://anime/48316 :: episode(episode=1..20) <=> com.thetvdb://series/407520 :: episode(episode=1..20, order=official, season=1)
+
+#[discovered name tags relation dates titles size]
+net.myanimelist://anime/54595 :: episode(episode=1..12) <=> com.thetvdb://series/407520 :: episode(episode=21..32, order=absolute, season=1)
+
+#[discovered name tags dates]
+net.myanimelist://anime/1234 <=> com.thetvdb://movie/329302
+
+#[discovered name tags relation dates titles size]
+net.myanimelist://anime/44273 :: episode(episode=1..37) <=> com.thetvdb://series/376043 :: episode(episode=49..85, order=absolute, season=1)
+
+#[discovered name tags relation dates titles size]
+net.myanimelist://anime/48316 :: episode(episode=1..20) <=> com.thetvdb://series/407520 :: episode(episode=1..20, order=absolute, season=1)
+
+#[discovered name tags relation dates size]
+net.myanimelist://anime/40327 :: episode(episode=1..48) <=> com.thetvdb://series/376043 :: episode(episode=1..48, order=absolute, season=1)
+
+#[discovered name tags relation titles]
+net.myanimelist://anime/57584 :: episode(episode=1) <=> com.thetvdb://series/407520 :: episode(episode=31, order=official, season=0)

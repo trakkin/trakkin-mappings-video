@@ -1,0 +1,38 @@
+#[discovered name tags relation dates titles]
+co.anilist://media/109190 :: episode(episode=1) <=> com.thetvdb://series/330139 :: episode(episode=2, order=official, season=0)
+
+#[discovered name tags dates]
+co.anilist://media/109190 <=> com.thetvdb://movie/132819
+
+#[discovered name tags dates size]
+co.anilist://media/3561 :: episode(episode=1..52) <=> com.thetvdb://series/294907 :: episode(episode=1..52, order=official, season=1)
+
+#[discovered name tags relation dates titles]
+co.anilist://media/7308 :: episode(episode=1) <=> com.thetvdb://series/80294 :: episode(episode=1, order=official, season=0)
+
+#[discovered name tags dates size]
+co.anilist://media/3561 <=> com.thetvdb://series/294907
+
+#[discovered through "net.anidb" through "net.myanimelist" through "org.themoviedb"]
+co.anilist://media/7308 <=> com.thetvdb://movie/188337
+
+#[discovered name tags relation dates size]
+co.anilist://media/10015 :: episode(episode=1..73) <=> com.thetvdb://series/248049 :: episode(episode=1..73, order=absolute, season=1)
+
+#[discovered name tags dates size]
+co.anilist://media/3561 :: episode(episode=1..52) <=> com.thetvdb://series/294907 :: episode(episode=1..52, order=absolute, season=1)
+
+#[discovered name tags relation dates size]
+co.anilist://media/10015 :: episode(episode=26..49) <=> com.thetvdb://series/248049 :: episode(episode=1..24, order=official, season=2)
+
+#[discovered name tags relation dates size]
+co.anilist://media/10015 :: episode(episode=50..73) <=> com.thetvdb://series/248049 :: episode(episode=1..24, order=official, season=3)
+
+#[discovered name tags relation dates size]
+co.anilist://media/10015 :: episode(episode=1..25) <=> com.thetvdb://series/248049 :: episode(episode=1..25, order=official, season=1)
+
+#[discovered name tags relation dates titles]
+co.anilist://media/7308 <=> com.thetvdb://series/80294 :: episode(episode=1, order=official, season=0)
+
+#[discovered name tags relation dates titles]
+co.anilist://media/109190 <=> com.thetvdb://series/330139 :: episode(episode=2, order=official, season=0)

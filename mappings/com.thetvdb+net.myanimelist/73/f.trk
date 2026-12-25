@@ -1,0 +1,8 @@
+#[discovered through "net.anidb" through "co.anilist" through "org.themoviedb"]
+net.myanimelist://anime/2308 <=> com.thetvdb://series/396336
+
+#[discovered through "net.anidb" through "co.anilist" through "org.themoviedb"]
+net.myanimelist://anime/2308 :: episode(episode=1..13) <=> com.thetvdb://series/396336 :: episode(episode=1..13, order=absolute, season=1)
+
+#[discovered through "net.anidb" through "co.anilist" through "org.themoviedb"]
+net.myanimelist://anime/2308 :: episode(episode=1..13) <=> com.thetvdb://series/396336 :: episode(episode=1..13, order=official, season=1)

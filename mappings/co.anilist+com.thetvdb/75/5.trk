@@ -1,0 +1,8 @@
+#[discovered name tags dates]
+co.anilist://media/9789 <=> com.thetvdb://movie/195643
+
+#[discovered name tags relation dates size]
+co.anilist://media/1912 <=> com.thetvdb://series/269955
+
+#[discovered name tags relation dates size]
+co.anilist://media/1912 :: episode(episode=1..13) <=> com.thetvdb://series/269955 :: episode(episode=1..13, order=official, season=1)

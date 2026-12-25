@@ -1,0 +1,14 @@
+#[discovered name tags relation dates]
+co.anilist://media/98069 :: episode(episode=2..24) <=> org.themoviedb://tv/69084 :: episode(episode=1..23, season=2)
+
+#[discovered name tags dates size]
+co.anilist://media/1628 :: episode(episode=1..13) <=> org.themoviedb://tv/34060 :: episode(episode=1..13, season=1)
+
+#[discovered name tags relation dates]
+co.anilist://media/98069 <=> org.themoviedb://tv/69084 :: season(season=2)
+
+#[discovered name tags dates size]
+co.anilist://media/1628 <=> org.themoviedb://tv/34060
+
+#[discovered name tags relation dates]
+co.anilist://media/98069 :: episode(episode=1) <=> org.themoviedb://tv/69084 :: episode(episode=3, season=0)

@@ -1,0 +1,47 @@
+#[discovered name tags relation dates size]
+net.myanimelist://anime/9598 <=> com.thetvdb://series/214891 :: season(order=dvd, season=2)
+
+#[discovered name tags relation dates size]
+net.myanimelist://anime/9598 :: episode(episode=1..11) <=> com.thetvdb://series/214891 :: episode(episode=1..11, order=official, season=1)
+
+#[discovered name tags relation dates size]
+net.myanimelist://anime/9598 :: episode(episode=1..11) <=> com.thetvdb://series/214891 :: episode(episode=1..11, order=dvd, season=2)
+
+#[discovered name tags relation dates]
+net.myanimelist://anime/10477 :: episode(episode=1) <=> com.thetvdb://series/214891 :: episode(episode=10, order=official, season=0)
+
+#[discovered name tags dates]
+net.myanimelist://anime/44931 <=> com.thetvdb://movie/347418
+
+#[discovered name tags relation dates size]
+net.myanimelist://anime/9598 <=> com.thetvdb://series/214891
+
+#[discovered name tags relation dates]
+net.myanimelist://anime/10477 <=> com.thetvdb://series/214891 :: episode(episode=10, order=official, season=0)
+
+#[discovered name tags dates]
+net.myanimelist://anime/2071 <=> com.thetvdb://movie/155887
+
+#[discovered name tags relation dates]
+net.myanimelist://anime/10477 :: episode(episode=1) <=> com.thetvdb://series/214891 :: episode(episode=10, order=dvd, season=1)
+
+#[discovered through "net.anidb" through "co.anilist" through "org.themoviedb"]
+net.myanimelist://anime/7596 :: episode(episode=1..9) <=> com.thetvdb://series/214891 :: episode(episode=1..9, order=official, season=0)
+
+#[discovered name tags relation dates]
+net.myanimelist://anime/10477 :: episode(episode=1) <=> com.thetvdb://series/214891 :: episode(episode=12, order=absolute, season=2)
+
+#[discovered through "net.anidb" through "co.anilist" through "org.themoviedb"]
+net.myanimelist://anime/7596 :: episode(episode=1..9) <=> com.thetvdb://series/214891 :: episode(episode=1..9, order=dvd, season=1)
+
+#[discovered name tags relation dates]
+net.myanimelist://anime/10477 <=> com.thetvdb://series/214891 :: episode(episode=12, order=absolute, season=2)
+
+#[discovered through "net.anidb" through "co.anilist" through "org.themoviedb"]
+net.myanimelist://anime/7596 <=> com.thetvdb://series/214891 :: season(order=dvd, season=1)
+
+#[discovered name tags relation dates]
+net.myanimelist://anime/10477 <=> com.thetvdb://series/214891 :: episode(episode=10, order=dvd, season=1)
+
+#[discovered name tags relation dates size]
+net.myanimelist://anime/9598 :: episode(episode=1..11) <=> com.thetvdb://series/214891 :: episode(episode=1..11, order=absolute, season=2)
