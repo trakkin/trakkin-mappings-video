@@ -1,0 +1,47 @@
+#[discovered name tags dates titles size]
+net.anidb://anime/4090 <=> com.thetvdb://series/405285
+
+#[discovered name tags relation dates titles]
+net.anidb://anime/14421 :: episode(episode=1..2) <=> com.thetvdb://series/344315 :: episode(episode=3..4, order=official, season=0)
+
+#[discovered identifier name tags]
+net.anidb://anime/6999 <=> com.thetvdb://movie/179309
+
+#[discovered name tags relation dates titles]
+net.anidb://anime/11607 :: episode(episode=1) <=> com.thetvdb://series/344315 :: episode(episode=1, order=official, season=0)
+
+#[discovered name tags relation dates titles]
+net.anidb://anime/11607 <=> com.thetvdb://series/344315 :: episode(episode=1, order=dvd, season=0)
+
+#[discovered identifier name tags relation dates titles size]
+net.anidb://anime/13331 <=> com.thetvdb://series/344315
+
+#[discovered name tags relation dates titles]
+net.anidb://anime/14421 :: episode(episode=1..2) <=> com.thetvdb://series/344315 :: episode(episode=3..4, order=dvd, season=0)
+
+#[discovered name tags relation dates titles]
+net.anidb://anime/11607 <=> com.thetvdb://series/344315 :: episode(episode=1, order=official, season=0)
+
+#[discovered name tags relation dates titles]
+net.anidb://anime/11607 :: episode(episode=1) <=> com.thetvdb://series/344315 :: episode(episode=1, order=dvd, season=0)
+
+#[discovered name tags dates titles size]
+net.anidb://anime/4090 :: episode(episode=13..100) <=> com.thetvdb://series/405285 :: episode(episode=14..101, order=official, season=1)
+
+#[discovered through "co.anilist" through "net.myanimelist" through "org.themoviedb"]
+net.anidb://anime/8256 <=> com.thetvdb://movie/104375
+
+#[discovered identifier name tags relation dates titles size]
+net.anidb://anime/13331 :: episode(episode=1..26) <=> com.thetvdb://series/344315 :: episode(episode=1..26, order=official, season=1)
+
+#[discovered identifier name tags relation dates titles size]
+net.anidb://anime/13331 :: episode(episode=1..26) <=> com.thetvdb://series/344315 :: episode(episode=1..26, order=absolute, season=1)
+
+#[discovered name tags relation dates titles]
+net.anidb://anime/14421 :: episode(episode=1..2) <=> com.thetvdb://series/344315 :: episode(episode=27..28, order=absolute, season=1)
+
+#[discovered identifier name tags relation dates titles size]
+net.anidb://anime/13331 :: episode(episode=1..26) <=> com.thetvdb://series/344315 :: episode(episode=1..26, order=dvd, season=1)
+
+#[discovered name tags dates titles size]
+net.anidb://anime/4090 :: episode(episode=1..12) <=> com.thetvdb://series/405285 :: episode(episode=1..12, order=official, season=1)

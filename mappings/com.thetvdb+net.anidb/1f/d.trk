@@ -1,0 +1,74 @@
+#[discovered identifier name tags dates]
+net.anidb://anime/2857 <=> com.thetvdb://movie/267344
+
+#[discovered name tags relation dates]
+net.anidb://anime/3120 :: episode(episode=1) <=> com.thetvdb://series/74739 :: episode(episode=54, order=absolute, season=1)
+
+#[discovered identifier name tags relation dates titles size]
+net.anidb://anime/16312 :: episode(episode=1..13) <=> com.thetvdb://series/384641 :: episode(episode=14..26, order=absolute, season=1)
+
+#[discovered identifier name tags relation dates titles size]
+net.anidb://anime/635 :: episode(episode=1..51) <=> com.thetvdb://series/74739 :: episode(episode=1..51, order=absolute, season=1)
+
+#[discovered identifier name tags relation dates titles size]
+net.anidb://anime/635 :: episode(episode=1..26) <=> com.thetvdb://series/74739 :: episode(episode=1..26, order=official, season=1)
+
+#[discovered identifier name tags relation dates size]
+net.anidb://anime/15615 :: episode(episode=1..13) <=> com.thetvdb://series/384641 :: episode(episode=1..13, order=official, season=1)
+
+#[discovered identifier name tags relation dates titles size]
+net.anidb://anime/635 :: episode(episode=27..51) <=> com.thetvdb://series/74739 :: episode(episode=1..25, order=official, season=2)
+
+#[discovered name tags relation dates]
+net.anidb://anime/3120 <=> com.thetvdb://series/74739 :: episode(episode=54, order=absolute, season=1)
+
+#[discovered through "co.anilist" through "net.myanimelist" through "org.themoviedb"]
+net.anidb://anime/7337 <=> com.thetvdb://series/77344
+
+#[discovered name tags relation dates]
+net.anidb://anime/4123 <=> com.thetvdb://series/74739 :: episode(episode=53, order=absolute, season=1)
+
+#[discovered name tags relation dates]
+net.anidb://anime/2418 <=> com.thetvdb://series/74739 :: episode(episode=52, order=absolute, season=1)
+
+#[discovered identifier name tags relation dates size]
+net.anidb://anime/15615 :: episode(episode=1..13) <=> com.thetvdb://series/384641 :: episode(episode=1..13, order=absolute, season=1)
+
+#[discovered name tags relation dates]
+net.anidb://anime/2418 :: episode(episode=1) <=> com.thetvdb://series/74739 :: episode(episode=52, order=absolute, season=1)
+
+#[discovered identifier name tags relation dates size]
+net.anidb://anime/15615 <=> com.thetvdb://series/384641 :: season(order=official, season=1)
+
+#[discovered through "co.anilist" through "net.myanimelist" through "org.themoviedb"]
+net.anidb://anime/7337 :: episode(episode=1..26) <=> com.thetvdb://series/77344 :: episode(episode=1..26, order=official, season=1)
+
+#[discovered name tags relation dates]
+net.anidb://anime/4123 :: episode(episode=1) <=> com.thetvdb://series/74739 :: episode(episode=53, order=absolute, season=1)
+
+#[discovered identifier name tags relation dates titles size]
+net.anidb://anime/16312 :: episode(episode=1..13) <=> com.thetvdb://series/384641 :: episode(episode=1..13, order=official, season=2)
+
+#[discovered name tags relation dates]
+net.anidb://anime/3120 <=> com.thetvdb://series/74739 :: episode(episode=3, order=official, season=0)
+
+#[discovered identifier name tags relation dates titles size]
+net.anidb://anime/16312 <=> com.thetvdb://series/384641 :: season(order=official, season=2)
+
+#[discovered identifier name tags relation dates titles size]
+net.anidb://anime/635 <=> com.thetvdb://series/74739
+
+#[discovered name tags relation dates]
+net.anidb://anime/4123 :: episode(episode=1) <=> com.thetvdb://series/74739 :: episode(episode=2, order=official, season=0)
+
+#[discovered name tags relation dates]
+net.anidb://anime/2418 <=> com.thetvdb://series/74739 :: episode(episode=1, order=official, season=0)
+
+#[discovered name tags relation dates]
+net.anidb://anime/3120 :: episode(episode=1) <=> com.thetvdb://series/74739 :: episode(episode=3, order=official, season=0)
+
+#[discovered name tags relation dates]
+net.anidb://anime/2418 :: episode(episode=1) <=> com.thetvdb://series/74739 :: episode(episode=1, order=official, season=0)
+
+#[discovered name tags relation dates]
+net.anidb://anime/4123 <=> com.thetvdb://series/74739 :: episode(episode=2, order=official, season=0)

@@ -1,0 +1,8 @@
+#[discovered through "co.anilist" through "net.myanimelist"]
+net.anidb://anime/12559 <=> org.themoviedb://movie/1531220
+
+#[discovered tags relation dates]
+net.anidb://anime/3329 :: episode(episode=1) <=> org.themoviedb://tv/5622 :: episode(episode=5, season=0)
+
+#[discovered tags relation dates]
+net.anidb://anime/3329 <=> org.themoviedb://tv/5622 :: episode(episode=5, season=0)

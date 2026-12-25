@@ -1,0 +1,23 @@
+#[discovered identifier name tags dates size]
+net.anidb://anime/12020 :: episode(episode=1..12) <=> com.thetvdb://series/346799 :: episode(episode=1..12, order=official, season=1)
+
+#[discovered name tags dates size]
+net.anidb://anime/4367 :: episode(episode=1..2) <=> com.thetvdb://series/207081 :: episode(episode=1..2, order=absolute, season=1)
+
+#[discovered identifier name tags dates size]
+net.anidb://anime/12020 :: episode(episode=2..3) <=> com.thetvdb://series/346799 :: episode(episode=2..3, order=dvd, season=1)
+
+#[discovered name tags dates size]
+net.anidb://anime/4367 :: episode(episode=1..2) <=> com.thetvdb://series/207081 :: episode(episode=1..2, order=official, season=1)
+
+#[discovered name tags dates size]
+net.anidb://anime/4367 <=> com.thetvdb://series/207081
+
+#[discovered identifier name tags dates size]
+net.anidb://anime/12020 <=> com.thetvdb://series/346799
+
+#[discovered identifier name tags dates size]
+net.anidb://anime/12020 :: episode(episode=1..12) <=> com.thetvdb://series/346799 :: episode(episode=1..12, order=absolute, season=1)
+
+#[discovered identifier name tags dates size]
+net.anidb://anime/12020 :: episode(episode=9..12) <=> com.thetvdb://series/346799 :: episode(episode=9..12, order=dvd, season=1)

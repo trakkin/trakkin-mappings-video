@@ -1,0 +1,14 @@
+#[discovered through "co.anilist" through "net.myanimelist" through "org.themoviedb"]
+net.anidb://anime/3293 :: episode(episode=1..13) <=> com.thetvdb://series/405243 :: episode(episode=1..13, order=official, season=1)
+
+#[discovered name tags dates]
+net.anidb://anime/19524 <=> com.thetvdb://movie/368773
+
+#[discovered through "co.anilist" through "net.myanimelist" through "org.themoviedb"]
+net.anidb://anime/4271 <=> com.thetvdb://series/405243 :: season(order=official, season=2)
+
+#[discovered through "co.anilist" through "net.myanimelist" through "org.themoviedb"]
+net.anidb://anime/4271 :: episode(episode=1..13) <=> com.thetvdb://series/405243 :: episode(episode=1..13, order=official, season=2)
+
+#[discovered through "co.anilist" through "net.myanimelist" through "org.themoviedb"]
+net.anidb://anime/3293 <=> com.thetvdb://series/405243 :: season(order=official, season=1)

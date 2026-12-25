@@ -1,0 +1,38 @@
+#[discovered name tags relation dates titles size]
+net.anidb://anime/5801 <=> com.thetvdb://series/81844 :: season(order=official, season=1)
+
+#[discovered name tags dates size]
+net.anidb://anime/994 :: episode(episode=1..2) <=> com.thetvdb://series/337778 :: episode(episode=1..2, order=absolute, season=1)
+
+#[discovered name tags relation dates titles size]
+net.anidb://anime/6452 <=> com.thetvdb://series/81844 :: season(order=official, season=2)
+
+#[discovered name tags relation dates titles size]
+net.anidb://anime/5801 :: episode(episode=1..104) <=> com.thetvdb://series/81844 :: episode(episode=1..104, order=official, season=1)
+
+#[discovered name dates titles size]
+net.anidb://anime/4073 :: episode(episode=1..11) <=> com.thetvdb://series/258987 :: episode(episode=1..11, order=official, season=1)
+
+#[discovered name tags relation dates titles]
+net.anidb://anime/8946 :: episode(episode=1) <=> com.thetvdb://series/81844 :: episode(episode=1, order=official, season=0)
+
+#[discovered name tags relation dates titles size]
+net.anidb://anime/5801 :: episode(episode=1..104) <=> com.thetvdb://series/81844 :: episode(episode=1..104, order=absolute, season=1)
+
+#[discovered name dates titles size]
+net.anidb://anime/4073 <=> com.thetvdb://series/258987
+
+#[discovered name tags dates size]
+net.anidb://anime/994 <=> com.thetvdb://series/337778
+
+#[discovered name tags dates size]
+net.anidb://anime/994 :: episode(episode=1..2) <=> com.thetvdb://series/337778 :: episode(episode=1..2, order=official, season=1)
+
+#[discovered name tags relation dates titles size]
+net.anidb://anime/6452 :: episode(episode=1..104) <=> com.thetvdb://series/81844 :: episode(episode=1..104, order=official, season=2)
+
+#[discovered name tags relation dates titles size]
+net.anidb://anime/6452 :: episode(episode=1..104) <=> com.thetvdb://series/81844 :: episode(episode=105..208, order=absolute, season=1)
+
+#[discovered name tags relation dates titles]
+net.anidb://anime/8946 <=> com.thetvdb://series/81844 :: episode(episode=1, order=official, season=0)

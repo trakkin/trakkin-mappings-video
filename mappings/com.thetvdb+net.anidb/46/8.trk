@@ -1,0 +1,14 @@
+#[discovered name tags dates size]
+net.anidb://anime/2707 :: episode(episode=1..26) <=> com.thetvdb://series/74972 :: episode(episode=1..26, order=official, season=1)
+
+#[discovered identifier name tags dates titles size]
+net.anidb://anime/17948 :: episode(episode=1..12) <=> com.thetvdb://series/432838 :: episode(episode=1..12, order=absolute, season=1)
+
+#[discovered identifier name tags dates titles size]
+net.anidb://anime/17948 :: episode(episode=1..12) <=> com.thetvdb://series/432838 :: episode(episode=1..12, order=official, season=1)
+
+#[discovered identifier name tags dates titles size]
+net.anidb://anime/17948 <=> com.thetvdb://series/432838
+
+#[discovered name tags dates size]
+net.anidb://anime/2707 <=> com.thetvdb://series/74972 :: season(order=official, season=1)

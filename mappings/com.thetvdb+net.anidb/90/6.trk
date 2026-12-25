@@ -1,0 +1,11 @@
+#[discovered name tags dates titles size]
+net.anidb://anime/9341 <=> com.thetvdb://series/264047
+
+#[discovered identifier tags dates]
+net.anidb://anime/8159 <=> com.thetvdb://movie/133657
+
+#[discovered name tags dates titles size]
+net.anidb://anime/9341 :: episode(episode=1..12) <=> com.thetvdb://series/264047 :: episode(episode=1..12, order=absolute, season=1)
+
+#[discovered name tags dates titles size]
+net.anidb://anime/9341 :: episode(episode=1..12) <=> com.thetvdb://series/264047 :: episode(episode=1..12, order=official, season=1)

@@ -1,0 +1,29 @@
+#[discovered through "net.myanimelist"]
+net.anidb://anime/19052 <=> co.anilist://media/185543
+
+#[discovered identifier name tags dates size]
+net.anidb://anime/12270 <=> co.anilist://media/98092
+
+#[discovered identifier name tags size]
+net.anidb://anime/5923 :: episode(episode=1..52) <=> co.anilist://media/10236 :: episode(episode=1..52)
+
+#[discovered through "net.myanimelist"]
+net.anidb://anime/19052 :: episode(episode=1..) <=> co.anilist://media/185543 :: episode(episode=1..)
+
+#[discovered name tags dates]
+net.anidb://anime/11723 :: episode(episode=1) <=> co.anilist://media/21448 :: episode(episode=1)
+
+#[discovered identifier name tags dates size]
+net.anidb://anime/12270 :: episode(episode=1..13) <=> co.anilist://media/98092 :: episode(episode=1..13)
+
+#[discovered name tags dates]
+co.anilist://media/21448 <=> net.anidb://anime/11723 :: episode(episode=1)
+
+#[discovered identifier name tags dates]
+net.anidb://anime/8626 <=> co.anilist://media/169780
+
+#[discovered identifier name tags size]
+net.anidb://anime/5923 <=> co.anilist://media/10236
+
+#[discovered identifier name tags dates]
+net.anidb://anime/8626 :: episode(episode=1) <=> co.anilist://media/169780 :: episode(episode=1)

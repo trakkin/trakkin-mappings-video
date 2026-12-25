@@ -1,0 +1,41 @@
+#[discovered name tags dates titles size]
+net.anidb://anime/264 :: episode(episode=1..99) <=> com.thetvdb://series/144801 :: episode(episode=1..99, order=absolute, season=1)
+
+#[discovered name tags dates titles size]
+net.anidb://anime/264 :: episode(episode=1..99) <=> com.thetvdb://series/144801 :: episode(episode=1..99, order=official, season=1)
+
+#[discovered name tags size]
+net.anidb://anime/16848 :: episode(episode=1..12) <=> com.thetvdb://series/411004 :: episode(episode=1..12, order=official, season=1)
+
+#[discovered name tags size]
+net.anidb://anime/16848 :: episode(episode=1..12) <=> com.thetvdb://series/411004 :: episode(episode=1..12, order=absolute, season=1)
+
+#[discovered name tags dates titles size]
+net.anidb://anime/264 <=> com.thetvdb://series/144801
+
+#[discovered name tags relation dates size]
+net.anidb://anime/9747 <=> com.thetvdb://series/262110 :: season(order=official, season=2)
+
+#[discovered name tags dates size]
+net.anidb://anime/2739 :: episode(episode=1..26) <=> com.thetvdb://series/251299 :: episode(episode=1..26, order=official, season=1)
+
+#[discovered name tags dates size]
+net.anidb://anime/2739 <=> com.thetvdb://series/251299
+
+#[discovered name tags relation dates size]
+net.anidb://anime/9747 :: episode(episode=1..13) <=> com.thetvdb://series/262110 :: episode(episode=1..13, order=official, season=2)
+
+#[discovered name tags relation dates size]
+net.anidb://anime/9295 :: episode(episode=1..13) <=> com.thetvdb://series/262110 :: episode(episode=1..13, order=official, season=1)
+
+#[discovered name tags relation dates size]
+net.anidb://anime/9295 <=> com.thetvdb://series/262110 :: season(order=official, season=1)
+
+#[discovered name tags size]
+net.anidb://anime/16848 <=> com.thetvdb://series/411004
+
+#[discovered name tags relation dates size]
+net.anidb://anime/9747 :: episode(episode=1..13) <=> com.thetvdb://series/262110 :: episode(episode=14..26, order=absolute, season=1)
+
+#[discovered name tags relation dates size]
+net.anidb://anime/9295 :: episode(episode=1..13) <=> com.thetvdb://series/262110 :: episode(episode=1..13, order=absolute, season=1)

@@ -1,0 +1,35 @@
+#[discovered name tags relation dates titles size]
+net.anidb://anime/9517 :: episode(episode=1..12) <=> com.thetvdb://series/247836 :: episode(episode=1..12, order=official, season=3)
+
+#[discovered name tags relation dates titles size]
+net.anidb://anime/8882 :: episode(episode=1..13) <=> com.thetvdb://series/247836 :: episode(episode=1..13, order=official, season=2)
+
+#[discovered name tags relation dates titles size]
+net.anidb://anime/8882 <=> com.thetvdb://series/247836 :: season(order=official, season=2)
+
+#[discovered name tags relation dates titles size]
+net.anidb://anime/9517 :: episode(episode=1..12) <=> com.thetvdb://series/247836 :: episode(episode=27..38, order=absolute, season=1)
+
+#[discovered name tags relation dates titles size]
+net.anidb://anime/9517 <=> com.thetvdb://series/247836 :: season(order=official, season=3)
+
+#[discovered identifier name tags dates titles size]
+net.anidb://anime/17260 :: episode(episode=1..12) <=> com.thetvdb://series/418185 :: episode(episode=1..12, order=official, season=1)
+
+#[discovered name tags relation dates titles size]
+net.anidb://anime/8882 :: episode(episode=1..13) <=> com.thetvdb://series/247836 :: episode(episode=14..26, order=absolute, season=1)
+
+#[discovered identifier name tags dates titles size]
+net.anidb://anime/17260 <=> com.thetvdb://series/418185
+
+#[discovered identifier name tags relation dates titles size]
+net.anidb://anime/8206 :: episode(episode=1..13) <=> com.thetvdb://series/247836 :: episode(episode=1..13, order=official, season=1)
+
+#[discovered identifier name tags relation dates titles size]
+net.anidb://anime/8206 :: episode(episode=1..13) <=> com.thetvdb://series/247836 :: episode(episode=1..13, order=absolute, season=1)
+
+#[discovered identifier name tags dates titles size]
+net.anidb://anime/17260 :: episode(episode=1..12) <=> com.thetvdb://series/418185 :: episode(episode=1..12, order=absolute, season=1)
+
+#[discovered identifier name tags relation dates titles size]
+net.anidb://anime/8206 <=> com.thetvdb://series/247836 :: season(order=official, season=1)

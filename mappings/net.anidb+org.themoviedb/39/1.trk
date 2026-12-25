@@ -1,0 +1,11 @@
+#[discovered through "net.myanimelist"]
+net.anidb://anime/14170 <=> org.themoviedb://tv/121848 :: season(season=1)
+
+#[discovered identifier name tags dates size]
+net.anidb://anime/8434 <=> org.themoviedb://tv/97995
+
+#[discovered through "net.myanimelist"]
+net.anidb://anime/14170 :: episode(episode=1..52) <=> org.themoviedb://tv/121848 :: episode(episode=1..52, season=1)
+
+#[discovered identifier name tags dates size]
+net.anidb://anime/8434 :: episode(episode=1..2) <=> org.themoviedb://tv/97995 :: episode(episode=1..2, season=1)

@@ -1,0 +1,11 @@
+#[discovered name tags dates titles size]
+net.anidb://anime/11934 <=> com.thetvdb://series/309143
+
+#[discovered name tags dates titles size]
+net.anidb://anime/11934 :: episode(episode=1..100) <=> com.thetvdb://series/309143 :: episode(episode=1..100, order=absolute, season=1)
+
+#[discovered name tags dates titles size]
+net.anidb://anime/11934 :: episode(episode=51..100) <=> com.thetvdb://series/309143 :: episode(episode=1..50, order=official, season=2)
+
+#[discovered name tags dates titles size]
+net.anidb://anime/11934 :: episode(episode=1..50) <=> com.thetvdb://series/309143 :: episode(episode=1..50, order=official, season=1)

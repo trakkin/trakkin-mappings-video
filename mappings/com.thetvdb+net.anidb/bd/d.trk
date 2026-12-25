@@ -1,0 +1,35 @@
+#[discovered identifier name tags dates size]
+net.anidb://anime/19294 :: episode(episode=1..40) <=> com.thetvdb://series/462675 :: episode(episode=1..40, order=official, season=1)
+
+#[discovered identifier name tags relation dates size]
+net.anidb://anime/17988 <=> com.thetvdb://series/405494 :: season(order=official, season=2)
+
+#[discovered identifier name tags relation dates titles size]
+net.anidb://anime/16298 :: episode(episode=1..24) <=> com.thetvdb://series/405494 :: episode(episode=1..24, order=absolute, season=1)
+
+#[discovered identifier name tags dates size]
+net.anidb://anime/19294 <=> com.thetvdb://series/462675
+
+#[discovered identifier name tags relation dates size]
+net.anidb://anime/17988 :: episode(episode=1..24) <=> com.thetvdb://series/405494 :: episode(episode=25..48, order=absolute, season=1)
+
+#[discovered identifier name tags relation dates titles size]
+net.anidb://anime/16298 <=> com.thetvdb://series/405494 :: season(order=official, season=1)
+
+#[discovered identifier name tags dates titles size]
+net.anidb://anime/17815 :: episode(episode=1..12) <=> com.thetvdb://series/429536 :: episode(episode=1..12, order=official, season=1)
+
+#[discovered identifier name tags dates titles size]
+net.anidb://anime/17815 :: episode(episode=1..12) <=> com.thetvdb://series/429536 :: episode(episode=1..12, order=absolute, season=1)
+
+#[discovered identifier name tags relation dates titles size]
+net.anidb://anime/16298 :: episode(episode=1..24) <=> com.thetvdb://series/405494 :: episode(episode=1..24, order=official, season=1)
+
+#[discovered identifier name tags dates size]
+net.anidb://anime/19294 :: episode(episode=1..40) <=> com.thetvdb://series/462675 :: episode(episode=1..40, order=absolute, season=1)
+
+#[discovered identifier name tags relation dates size]
+net.anidb://anime/17988 :: episode(episode=1..24) <=> com.thetvdb://series/405494 :: episode(episode=1..24, order=official, season=2)
+
+#[discovered identifier name tags dates titles size]
+net.anidb://anime/17815 <=> com.thetvdb://series/429536

@@ -1,0 +1,17 @@
+#[discovered identifier name tags dates size]
+net.anidb://anime/11226 <=> co.anilist://media/21187
+
+#[discovered identifier name tags dates]
+net.anidb://anime/5065 <=> co.anilist://media/9239
+
+#[discovered identifier name tags dates]
+net.anidb://anime/5065 :: episode(episode=1) <=> co.anilist://media/9239 :: episode(episode=1)
+
+#[discovered identifier name tags dates]
+net.anidb://anime/18525 :: episode(episode=1..2) <=> co.anilist://media/175499 :: episode(episode=1..2)
+
+#[discovered identifier name tags dates size]
+net.anidb://anime/11226 :: episode(episode=1..12) <=> co.anilist://media/21187 :: episode(episode=1..12)
+
+#[discovered identifier name tags dates]
+net.anidb://anime/18525 <=> co.anilist://media/175499

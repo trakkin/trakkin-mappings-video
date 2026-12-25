@@ -1,0 +1,38 @@
+#[discovered name tags relation dates size]
+net.anidb://anime/1073 :: episode(episode=1..25) <=> com.thetvdb://series/338806 :: episode(episode=1..25, order=absolute, season=1)
+
+#[discovered name tags relation dates size]
+net.anidb://anime/1390 :: episode(episode=1..13) <=> com.thetvdb://series/338806 :: episode(episode=26..38, order=absolute, season=1)
+
+#[discovered name tags dates size]
+net.anidb://anime/12025 <=> com.thetvdb://series/309837
+
+#[discovered name tags dates size]
+net.anidb://anime/7001 :: episode(episode=1..4) <=> com.thetvdb://series/414732 :: episode(episode=1..4, order=absolute, season=1)
+
+#[discovered name tags dates size]
+net.anidb://anime/7001 :: episode(episode=1..4) <=> com.thetvdb://series/414732 :: episode(episode=1..4, order=official, season=1)
+
+#[discovered name tags dates size]
+net.anidb://anime/12025 :: episode(episode=1..12) <=> com.thetvdb://series/309837 :: episode(episode=1..12, order=official, season=1)
+
+#[discovered name tags relation dates titles]
+net.anidb://anime/1389 :: episode(episode=1..12) <=> com.thetvdb://series/338806 :: episode(episode=14..25, order=official, season=0)
+
+#[discovered name tags dates size]
+net.anidb://anime/7001 <=> com.thetvdb://series/414732
+
+#[discovered name tags relation dates size]
+net.anidb://anime/1073 :: episode(episode=1..25) <=> com.thetvdb://series/338806 :: episode(episode=1..25, order=official, season=1)
+
+#[discovered name tags relation dates size]
+net.anidb://anime/1390 :: episode(episode=1..13) <=> com.thetvdb://series/338806 :: episode(episode=1..13, order=official, season=2)
+
+#[discovered name tags relation dates size]
+net.anidb://anime/1073 <=> com.thetvdb://series/338806 :: season(order=official, season=1)
+
+#[discovered name tags relation dates size]
+net.anidb://anime/1390 <=> com.thetvdb://series/338806 :: season(order=official, season=2)
+
+#[discovered name tags dates size]
+net.anidb://anime/12025 :: episode(episode=1..12) <=> com.thetvdb://series/309837 :: episode(episode=1..12, order=absolute, season=1)

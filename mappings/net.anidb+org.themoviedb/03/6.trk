@@ -1,0 +1,11 @@
+#[discovered name tags dates]
+net.anidb://anime/18958 <=> org.themoviedb://movie/1695893
+
+#[discovered identifier name tags dates titles size]
+net.anidb://anime/18854 :: episode(episode=1..26) <=> org.themoviedb://tv/270603 :: episode(episode=1..26, season=1)
+
+#[discovered through "co.anilist" through "net.myanimelist" through "com.thetvdb"]
+org.themoviedb://movie/467169 <=> net.anidb://anime/12988 :: episode(episode=1)
+
+#[discovered identifier name tags dates titles size]
+net.anidb://anime/18854 <=> org.themoviedb://tv/270603

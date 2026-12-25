@@ -1,0 +1,47 @@
+#[discovered name tags dates size]
+net.anidb://anime/329 <=> com.thetvdb://series/185371
+
+#[discovered identifier name tags relation dates titles size]
+net.anidb://anime/18793 :: episode(episode=1..12) <=> com.thetvdb://series/452710 :: episode(episode=1..12, order=absolute, season=1)
+
+#[discovered identifier name tags relation dates titles size]
+net.anidb://anime/18793 :: episode(episode=1..12) <=> com.thetvdb://series/452710 :: episode(episode=1..12, order=official, season=1)
+
+#[discovered name tags relation dates titles size]
+net.anidb://anime/19400 :: episode(episode=1..12) <=> com.thetvdb://series/452710 :: episode(episode=1..12, order=official, season=2)
+
+#[discovered name tags relation dates]
+net.anidb://anime/13857 :: episode(episode=1) <=> com.thetvdb://series/273153 :: episode(episode=1, order=official, season=0)
+
+#[discovered name tags relation dates]
+net.anidb://anime/8772 :: episode(episode=6) <=> com.thetvdb://series/273153 :: episode(episode=2, order=official, season=1)
+
+#[discovered name tags dates size]
+net.anidb://anime/329 :: episode(episode=1..52) <=> com.thetvdb://series/185371 :: episode(episode=1..52, order=official, season=1)
+
+#[discovered name tags size]
+net.anidb://anime/131 <=> com.thetvdb://series/78262
+
+#[discovered name tags relation dates titles size]
+net.anidb://anime/19400 :: episode(episode=1..12) <=> com.thetvdb://series/452710 :: episode(episode=13..24, order=absolute, season=1)
+
+#[discovered name tags size]
+net.anidb://anime/131 :: episode(episode=1..24) <=> com.thetvdb://series/78262 :: episode(episode=1..24, order=official, season=1)
+
+#[discovered name tags relation dates]
+net.anidb://anime/8772 :: episode(episode=1) <=> com.thetvdb://series/273153 :: episode(episode=1, order=official, season=1)
+
+#[discovered name tags relation dates]
+net.anidb://anime/13857 <=> com.thetvdb://series/273153 :: episode(episode=1, order=official, season=0)
+
+#[discovered name tags relation dates titles size]
+net.anidb://anime/19400 <=> com.thetvdb://series/452710 :: season(order=official, season=2)
+
+#[discovered name tags dates size]
+net.anidb://anime/329 :: episode(episode=1..52) <=> com.thetvdb://series/185371 :: episode(episode=1..52, order=absolute, season=1)
+
+#[discovered identifier name tags relation dates titles size]
+net.anidb://anime/18793 <=> com.thetvdb://series/452710 :: season(order=official, season=1)
+
+#[discovered name tags size]
+net.anidb://anime/131 :: episode(episode=1..24) <=> com.thetvdb://series/78262 :: episode(episode=1..24, order=absolute, season=1)

@@ -1,0 +1,14 @@
+#[discovered identifier name tags dates titles]
+net.anidb://anime/517 :: episode(episode=1..9) <=> com.thetvdb://series/80468 :: episode(episode=1..9, order=absolute, season=1)
+
+#[discovered identifier name tags dates titles]
+net.anidb://anime/517 :: episode(episode=2..9) <=> com.thetvdb://series/80468 :: episode(episode=1..8, order=official, season=1)
+
+#[discovered identifier name tags dates titles]
+net.anidb://anime/517 :: episode(episode=1..9) <=> com.thetvdb://series/80468 :: episode(episode=1..9, order=dvd, season=1)
+
+#[discovered identifier name tags dates titles]
+net.anidb://anime/517 <=> com.thetvdb://series/80468
+
+#[discovered identifier name tags dates titles]
+net.anidb://anime/517 :: episode(episode=1) <=> com.thetvdb://series/80468 :: episode(episode=9, order=official, season=1)

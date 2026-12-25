@@ -1,0 +1,14 @@
+#[discovered identifier name tags dates titles size]
+net.anidb://anime/449 :: episode(episode=1..26) <=> com.thetvdb://series/79060 :: episode(episode=1..26, order=absolute, season=1)
+
+#[discovered identifier name tags dates titles size]
+net.anidb://anime/449 <=> com.thetvdb://series/79060
+
+#[discovered identifier name tags dates titles size]
+net.anidb://anime/449 :: episode(episode=1..26) <=> com.thetvdb://series/79060 :: episode(episode=1..26, order=official, season=1)
+
+#[discovered identifier name tags dates titles size]
+net.anidb://anime/449 :: episode(episode=1..26) <=> com.thetvdb://series/79060 :: episode(episode=1..26, order=dvd, season=1)
+
+#[discovered identifier name tags dates titles size]
+net.anidb://anime/449 <=> com.thetvdb://series/79060 :: season(order=dvd, season=1)

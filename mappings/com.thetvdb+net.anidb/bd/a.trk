@@ -1,0 +1,26 @@
+#[discovered name tags relation titles size]
+net.anidb://anime/3081 :: episode(episode=8) <=> com.thetvdb://series/80604 :: episode(episode=7, order=official, season=1)
+
+#[discovered name tags relation dates size]
+net.anidb://anime/3082 :: episode(episode=1..26) <=> com.thetvdb://series/80604 :: episode(episode=27..52, order=absolute, season=1)
+
+#[discovered name tags relation titles size]
+net.anidb://anime/3081 :: episode(episode=9..26) <=> com.thetvdb://series/80604 :: episode(episode=9..26, order=official, season=1)
+
+#[discovered name tags relation titles size]
+net.anidb://anime/3081 :: episode(episode=7) <=> com.thetvdb://series/80604 :: episode(episode=8, order=official, season=1)
+
+#[discovered name tags relation dates size]
+net.anidb://anime/3082 :: episode(episode=1..26) <=> com.thetvdb://series/80604 :: episode(episode=1..26, order=official, season=2)
+
+#[discovered name tags relation titles size]
+net.anidb://anime/3081 :: episode(episode=1..26) <=> com.thetvdb://series/80604 :: episode(episode=1..26, order=absolute, season=1)
+
+#[discovered name tags relation titles size]
+net.anidb://anime/3081 <=> com.thetvdb://series/80604 :: season(order=official, season=1)
+
+#[discovered name tags relation dates size]
+net.anidb://anime/3082 <=> com.thetvdb://series/80604 :: season(order=official, season=2)
+
+#[discovered name tags relation titles size]
+net.anidb://anime/3081 :: episode(episode=1..6) <=> com.thetvdb://series/80604 :: episode(episode=1..6, order=official, season=1)

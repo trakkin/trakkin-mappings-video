@@ -1,0 +1,11 @@
+#[discovered name tags dates titles size]
+net.anidb://anime/8624 <=> com.thetvdb://series/285209
+
+#[discovered name tags dates titles size]
+net.anidb://anime/8624 :: episode(episode=1..20) <=> com.thetvdb://series/285209 :: episode(episode=1..20, order=dvd, season=1)
+
+#[discovered name tags dates titles size]
+net.anidb://anime/8624 :: episode(episode=1..20) <=> com.thetvdb://series/285209 :: episode(episode=1..20, order=absolute, season=1)
+
+#[discovered name tags dates titles size]
+net.anidb://anime/8624 :: episode(episode=1..20) <=> com.thetvdb://series/285209 :: episode(episode=1..20, order=official, season=1)

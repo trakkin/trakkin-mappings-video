@@ -1,0 +1,38 @@
+#[discovered name tags relation dates titles size]
+net.anidb://anime/9809 :: episode(episode=1..21) <=> com.thetvdb://series/275583 :: episode(episode=2..22, order=dvd, season=1)
+
+#[discovered name tags relation dates titles size]
+net.anidb://anime/9809 :: episode(episode=1..21) <=> com.thetvdb://series/275583 :: episode(episode=1..21, order=official, season=1)
+
+#[discovered name tags relation dates titles]
+net.anidb://anime/10386 <=> com.thetvdb://series/275583 :: episode(episode=1, order=official, season=0)
+
+#[discovered name tags relation dates titles]
+net.anidb://anime/10386 :: episode(episode=1) <=> com.thetvdb://series/275583 :: episode(episode=22, order=absolute, season=1)
+
+#[discovered name tags relation dates titles]
+net.anidb://anime/10386 :: episode(episode=1) <=> com.thetvdb://series/275583 :: episode(episode=1, order=official, season=0)
+
+#[discovered name tags relation dates titles size]
+net.anidb://anime/9809 :: episode(episode=1..21) <=> com.thetvdb://series/275583 :: episode(episode=1..21, order=absolute, season=1)
+
+#[discovered name tags relation dates titles]
+net.anidb://anime/10386 <=> com.thetvdb://series/275583 :: episode(episode=22, order=absolute, season=1)
+
+#[discovered name tags relation dates titles]
+net.anidb://anime/10386 <=> com.thetvdb://series/275583 :: episode(episode=1, order=dvd, season=1)
+
+#[discovered name tags relation dates titles]
+net.anidb://anime/10386 :: episode(episode=1) <=> com.thetvdb://series/275583 :: episode(episode=1, order=dvd, season=1)
+
+#[discovered name tags dates]
+net.anidb://anime/19747 :: episode(episode=1..2) <=> com.thetvdb://series/475992 :: episode(episode=1..2, order=absolute, season=1)
+
+#[discovered name tags relation dates titles size]
+net.anidb://anime/9809 <=> com.thetvdb://series/275583
+
+#[discovered name tags dates]
+net.anidb://anime/19747 <=> com.thetvdb://series/475992
+
+#[discovered name tags dates]
+net.anidb://anime/19747 :: episode(episode=1..2) <=> com.thetvdb://series/475992 :: episode(episode=1..2, order=official, season=1)

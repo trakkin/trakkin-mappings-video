@@ -1,0 +1,11 @@
+#[discovered identifier name tags dates size]
+net.anidb://anime/1330 <=> co.anilist://media/242
+
+#[discovered identifier name tags dates]
+net.anidb://anime/1462 <=> co.anilist://media/3625
+
+#[discovered identifier name tags dates]
+net.anidb://anime/1462 :: episode(episode=1) <=> co.anilist://media/3625 :: episode(episode=1)
+
+#[discovered identifier name tags dates size]
+net.anidb://anime/1330 :: episode(episode=1..13) <=> co.anilist://media/242 :: episode(episode=1..13)

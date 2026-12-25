@@ -1,0 +1,11 @@
+#[discovered name tags relation size]
+net.anidb://anime/5249 :: episode(episode=2..26) <=> org.themoviedb://tv/45003 :: episode(episode=2..26, season=1)
+
+#[discovered name tags relation dates size]
+net.anidb://anime/12960 :: episode(episode=1..40) <=> org.themoviedb://tv/108184 :: episode(episode=1..40, season=3)
+
+#[discovered name tags relation dates size]
+net.anidb://anime/12960 <=> org.themoviedb://tv/108184 :: season(season=3)
+
+#[discovered name tags dates]
+net.anidb://anime/7760 <=> org.themoviedb://movie/662851

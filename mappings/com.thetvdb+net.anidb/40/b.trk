@@ -1,0 +1,35 @@
+#[discovered name tags relation dates size]
+net.anidb://anime/4548 :: episode(episode=1..4) <=> com.thetvdb://series/80328 :: episode(episode=1..4, order=absolute, season=1)
+
+#[discovered name tags relation dates size]
+net.anidb://anime/4548 :: episode(episode=1..4) <=> com.thetvdb://series/80328 :: episode(episode=1..4, order=official, season=1)
+
+#[discovered identifier name tags dates titles size]
+net.anidb://anime/12019 :: episode(episode=1..12) <=> com.thetvdb://series/309493 :: episode(episode=1..12, order=official, season=1)
+
+#[discovered identifier name tags relation dates]
+net.anidb://anime/8521 :: episode(episode=1) <=> com.thetvdb://series/80328 :: episode(episode=7, order=official, season=0)
+
+#[discovered identifier name tags relation dates]
+net.anidb://anime/8521 :: episode(episode=2..3) <=> com.thetvdb://series/80328 :: episode(episode=10..11, order=absolute, season=1)
+
+#[discovered identifier name tags relation dates]
+net.anidb://anime/8521 :: episode(episode=2..3) <=> com.thetvdb://series/80328 :: episode(episode=2..3, order=official, season=3)
+
+#[discovered identifier name tags relation dates size]
+net.anidb://anime/6814 :: episode(episode=1..4) <=> com.thetvdb://series/80328 :: episode(episode=5..8, order=absolute, season=1)
+
+#[discovered identifier name tags relation dates size]
+net.anidb://anime/6814 :: episode(episode=1..4) <=> com.thetvdb://series/80328 :: episode(episode=1..4, order=official, season=2)
+
+#[discovered identifier name tags dates titles size]
+net.anidb://anime/12019 <=> com.thetvdb://series/309493
+
+#[discovered identifier name tags relation dates size]
+net.anidb://anime/6814 <=> com.thetvdb://series/80328 :: season(order=official, season=2)
+
+#[discovered identifier name tags dates titles size]
+net.anidb://anime/12019 :: episode(episode=1..12) <=> com.thetvdb://series/309493 :: episode(episode=1..12, order=absolute, season=1)
+
+#[discovered name tags relation dates size]
+net.anidb://anime/4548 <=> com.thetvdb://series/80328 :: season(order=official, season=1)

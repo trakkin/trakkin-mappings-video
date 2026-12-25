@@ -1,0 +1,38 @@
+#[discovered name tags relation titles size]
+net.anidb://anime/3069 :: episode(episode=1..4) <=> com.thetvdb://series/112651 :: episode(episode=1..4, order=official, season=2)
+
+#[discovered name tags relation titles size]
+net.anidb://anime/783 :: episode(episode=1..6) <=> com.thetvdb://series/112651 :: episode(episode=1..6, order=absolute, season=1)
+
+#[discovered identifier name tags dates]
+net.anidb://anime/14568 <=> com.thetvdb://movie/349244
+
+#[discovered name tags dates titles size]
+net.anidb://anime/12046 :: episode(episode=1..10) <=> com.thetvdb://series/337018 :: episode(episode=1..10, order=official, season=1)
+
+#[discovered name tags dates titles size]
+net.anidb://anime/12046 :: episode(episode=11..13) <=> com.thetvdb://series/337018 :: episode(episode=1..3, order=dvd, season=2)
+
+#[discovered name tags dates titles size]
+net.anidb://anime/12046 :: episode(episode=11..13) <=> com.thetvdb://series/337018 :: episode(episode=1..3, order=official, season=2)
+
+#[discovered name tags relation titles size]
+net.anidb://anime/783 :: episode(episode=1..6) <=> com.thetvdb://series/112651 :: episode(episode=1..6, order=official, season=1)
+
+#[discovered name tags relation titles size]
+net.anidb://anime/3069 <=> com.thetvdb://series/112651 :: season(order=official, season=2)
+
+#[discovered name tags relation titles size]
+net.anidb://anime/783 <=> com.thetvdb://series/112651 :: season(order=official, season=1)
+
+#[discovered name tags relation titles size]
+net.anidb://anime/3069 :: episode(episode=1..4) <=> com.thetvdb://series/112651 :: episode(episode=7..10, order=absolute, season=1)
+
+#[discovered name tags dates titles size]
+net.anidb://anime/12046 :: episode(episode=1..13) <=> com.thetvdb://series/337018 :: episode(episode=1..13, order=absolute, season=1)
+
+#[discovered name tags dates titles size]
+net.anidb://anime/12046 :: episode(episode=1..10) <=> com.thetvdb://series/337018 :: episode(episode=1..10, order=dvd, season=1)
+
+#[discovered name tags dates titles size]
+net.anidb://anime/12046 <=> com.thetvdb://series/337018

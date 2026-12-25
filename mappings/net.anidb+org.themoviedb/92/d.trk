@@ -1,0 +1,11 @@
+#[discovered through "co.anilist" through "net.myanimelist" through "com.thetvdb"]
+net.anidb://anime/9434 <=> org.themoviedb://tv/126583
+
+#[discovered name tags dates titles size]
+net.anidb://anime/2639 <=> org.themoviedb://tv/282650
+
+#[discovered name tags dates titles size]
+net.anidb://anime/2639 :: episode(episode=1..2) <=> org.themoviedb://tv/282650 :: episode(episode=1..2, season=1)
+
+#[discovered through "co.anilist" through "net.myanimelist" through "com.thetvdb"]
+net.anidb://anime/9434 :: episode(episode=1..2) <=> org.themoviedb://tv/126583 :: episode(episode=1..2, season=1)

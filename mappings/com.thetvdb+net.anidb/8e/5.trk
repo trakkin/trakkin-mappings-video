@@ -1,0 +1,11 @@
+#[discovered identifier name tags dates size]
+net.anidb://anime/5133 :: episode(episode=1..52) <=> com.thetvdb://series/155161 :: episode(episode=1..52, order=official, season=1)
+
+#[discovered through "co.anilist" through "net.myanimelist" through "org.themoviedb"]
+net.anidb://anime/16662 <=> com.thetvdb://series/343739
+
+#[discovered identifier name tags dates size]
+net.anidb://anime/5133 <=> com.thetvdb://series/155161
+
+#[discovered through "co.anilist" through "net.myanimelist" through "org.themoviedb"]
+net.anidb://anime/16662 :: episode(episode=1..13) <=> com.thetvdb://series/343739 :: episode(episode=1..13, order=official, season=1)

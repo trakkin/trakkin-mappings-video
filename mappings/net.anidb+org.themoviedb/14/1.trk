@@ -1,0 +1,8 @@
+#[discovered name tags]
+net.anidb://anime/12773 <=> org.themoviedb://movie/1254737
+
+#[discovered name tags relation titles size]
+net.anidb://anime/12658 <=> org.themoviedb://tv/68173 :: season(season=2)
+
+#[discovered name tags relation titles size]
+net.anidb://anime/12658 :: episode(episode=1..12) <=> org.themoviedb://tv/68173 :: episode(episode=1..12, season=2)

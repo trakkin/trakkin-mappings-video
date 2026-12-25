@@ -1,0 +1,20 @@
+#[discovered name tags relation dates titles]
+net.anidb://anime/1952 :: episode(episode=1) <=> com.thetvdb://series/87251 :: episode(episode=1, order=official, season=1)
+
+#[discovered name tags relation dates titles]
+net.anidb://anime/1952 <=> com.thetvdb://series/87251 :: episode(episode=1, order=absolute, season=1)
+
+#[discovered name tags relation dates titles]
+net.anidb://anime/1952 <=> com.thetvdb://series/87251 :: episode(episode=1, order=official, season=1)
+
+#[discovered through "co.anilist" through "net.myanimelist" through "org.themoviedb"]
+net.anidb://anime/12518 <=> com.thetvdb://movie/196934
+
+#[discovered name tags relation dates titles]
+net.anidb://anime/1952 :: episode(episode=1) <=> com.thetvdb://series/87251 :: episode(episode=1, order=absolute, season=1)
+
+#[discovered name tags relation dates titles]
+net.anidb://anime/1952 :: episode(episode=1) <=> com.thetvdb://series/87251 :: episode(episode=2, order=dvd, season=1)
+
+#[discovered name tags relation dates titles]
+net.anidb://anime/1952 <=> com.thetvdb://series/87251 :: episode(episode=2, order=dvd, season=1)

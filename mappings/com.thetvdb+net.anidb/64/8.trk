@@ -1,0 +1,5 @@
+#[discovered name tags relation dates titles size]
+net.anidb://anime/1935 <=> com.thetvdb://series/283681
+
+#[discovered name tags relation dates titles size]
+net.anidb://anime/1935 :: episode(episode=1..50) <=> com.thetvdb://series/283681 :: episode(episode=1..50, order=official, season=1)

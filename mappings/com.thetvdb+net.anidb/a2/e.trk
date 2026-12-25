@@ -1,0 +1,35 @@
+#[discovered name tags relation dates titles size]
+net.anidb://anime/17586 :: episode(episode=1..24) <=> com.thetvdb://series/423030 :: episode(episode=1..24, order=official, season=1)
+
+#[discovered name tags relation dates titles size]
+net.anidb://anime/17586 <=> com.thetvdb://series/423030 :: season(order=official, season=1)
+
+#[discovered name tags relation dates titles size]
+net.anidb://anime/13945 <=> com.thetvdb://series/359274 :: season(order=official, season=1)
+
+#[discovered name tags relation dates titles]
+net.anidb://anime/18789 :: episode(episode=1) <=> com.thetvdb://series/423030 :: episode(episode=1, order=official, season=0)
+
+#[discovered name tags relation dates titles]
+net.anidb://anime/18789 <=> com.thetvdb://series/423030 :: episode(episode=1, order=official, season=0)
+
+#[discovered identifier name tags relation dates titles size]
+net.anidb://anime/16426 :: episode(episode=1..24) <=> com.thetvdb://series/359274 :: episode(episode=25..48, order=absolute, season=1)
+
+#[discovered name tags relation dates titles size]
+net.anidb://anime/17586 :: episode(episode=1..24) <=> com.thetvdb://series/423030 :: episode(episode=1..24, order=absolute, season=1)
+
+#[discovered identifier name tags relation dates titles size]
+net.anidb://anime/16426 :: episode(episode=1..24) <=> com.thetvdb://series/359274 :: episode(episode=1..24, order=official, season=2)
+
+#[discovered identifier name tags relation dates titles size]
+net.anidb://anime/16426 <=> com.thetvdb://series/359274 :: season(order=official, season=2)
+
+#[discovered name tags relation dates titles size]
+net.anidb://anime/13945 :: episode(episode=1..24) <=> com.thetvdb://series/359274 :: episode(episode=1..24, order=official, season=1)
+
+#[discovered name tags relation dates titles size]
+net.anidb://anime/13945 :: episode(episode=1..24) <=> com.thetvdb://series/359274 :: episode(episode=1..24, order=absolute, season=1)
+
+#[discovered name tags relation dates titles size]
+net.anidb://anime/17586 <=> com.thetvdb://series/423030

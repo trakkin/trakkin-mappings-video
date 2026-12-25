@@ -1,0 +1,26 @@
+#[discovered identifier name tags dates titles size]
+net.anidb://anime/1920 <=> com.thetvdb://series/251288 :: season(order=official, season=1)
+
+#[discovered tags relation dates titles size]
+net.anidb://anime/1922 :: episode(episode=1..22) <=> com.thetvdb://series/251288 :: episode(episode=31..52, order=absolute, season=1)
+
+#[discovered name tags dates titles size]
+net.anidb://anime/4403 :: episode(episode=1..26) <=> com.thetvdb://series/80044 :: episode(episode=1..26, order=absolute, season=1)
+
+#[discovered name tags dates titles size]
+net.anidb://anime/4403 <=> com.thetvdb://series/80044
+
+#[discovered identifier name tags dates titles size]
+net.anidb://anime/1920 :: episode(episode=1..30) <=> com.thetvdb://series/251288 :: episode(episode=1..30, order=absolute, season=1)
+
+#[discovered name tags dates titles size]
+net.anidb://anime/4403 :: episode(episode=1..26) <=> com.thetvdb://series/80044 :: episode(episode=1..26, order=official, season=1)
+
+#[discovered identifier name tags dates titles size]
+net.anidb://anime/1920 :: episode(episode=1..30) <=> com.thetvdb://series/251288 :: episode(episode=1..30, order=official, season=1)
+
+#[discovered tags relation dates titles size]
+net.anidb://anime/1922 :: episode(episode=1..22) <=> com.thetvdb://series/251288 :: episode(episode=1..22, order=official, season=2)
+
+#[discovered tags relation dates titles size]
+net.anidb://anime/1922 <=> com.thetvdb://series/251288 :: season(order=official, season=2)

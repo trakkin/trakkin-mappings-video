@@ -1,0 +1,8 @@
+#[discovered tags relation dates size]
+net.anidb://anime/5517 :: episode(episode=1..52) <=> org.themoviedb://tv/118453 :: episode(episode=1..52, season=2)
+
+#[discovered tags relation dates size]
+net.anidb://anime/5517 <=> org.themoviedb://tv/118453 :: season(season=2)
+
+#[discovered identifier name tags dates]
+net.anidb://anime/7478 <=> org.themoviedb://movie/93013

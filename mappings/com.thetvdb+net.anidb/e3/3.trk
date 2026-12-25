@@ -1,0 +1,38 @@
+#[discovered identifier name tags dates]
+net.anidb://anime/777 <=> com.thetvdb://movie/15937
+
+#[discovered name tags relation dates]
+net.anidb://anime/9454 :: episode(episode=1) <=> com.thetvdb://series/267754 :: episode(episode=2, order=absolute, season=1)
+
+#[discovered identifier name tags relation dates size]
+net.anidb://anime/9456 :: episode(episode=1..2) <=> com.thetvdb://series/267754 :: episode(episode=1..2, order=official, season=1)
+
+#[discovered through "co.anilist" through "net.myanimelist" through "org.themoviedb"]
+net.anidb://anime/13816 <=> com.thetvdb://series/326689
+
+#[discovered identifier name tags relation dates size]
+net.anidb://anime/9456 <=> com.thetvdb://series/267754
+
+#[discovered through "co.anilist" through "net.myanimelist" through "org.themoviedb"]
+net.anidb://anime/13816 :: episode(episode=1..52) <=> com.thetvdb://series/326689 :: episode(episode=1..52, order=official, season=1)
+
+#[discovered name tags relation dates]
+net.anidb://anime/9454 :: episode(episode=1) <=> com.thetvdb://series/267754 :: episode(episode=3, order=dvd, season=0)
+
+#[discovered identifier name tags relation dates size]
+net.anidb://anime/9456 :: episode(episode=1) <=> com.thetvdb://series/267754 :: episode(episode=1, order=absolute, season=1)
+
+#[discovered name tags relation dates]
+net.anidb://anime/9454 <=> com.thetvdb://series/267754 :: episode(episode=3, order=dvd, season=0)
+
+#[discovered name tags relation dates]
+net.anidb://anime/9454 <=> com.thetvdb://series/267754 :: episode(episode=1, order=official, season=0)
+
+#[discovered name tags relation dates]
+net.anidb://anime/9454 :: episode(episode=1) <=> com.thetvdb://series/267754 :: episode(episode=1, order=official, season=0)
+
+#[discovered name tags relation dates]
+net.anidb://anime/9454 <=> com.thetvdb://series/267754 :: episode(episode=2, order=absolute, season=1)
+
+#[discovered identifier name tags relation dates size]
+net.anidb://anime/9456 :: episode(episode=2) <=> com.thetvdb://series/267754 :: episode(episode=3, order=absolute, season=1)

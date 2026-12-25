@@ -1,0 +1,11 @@
+#[discovered identifier name tags titles size]
+net.anidb://anime/19327 <=> com.thetvdb://series/463578
+
+#[discovered identifier name tags titles size]
+net.anidb://anime/19327 :: episode(episode=1..12) <=> com.thetvdb://series/463578 :: episode(episode=1..12, order=absolute, season=1)
+
+#[discovered through "net.myanimelist" through "org.themoviedb"]
+com.thetvdb://movie/376175 <=> net.anidb://anime/17705 :: episode(episode=1)
+
+#[discovered identifier name tags titles size]
+net.anidb://anime/19327 :: episode(episode=1..12) <=> com.thetvdb://series/463578 :: episode(episode=1..12, order=official, season=1)

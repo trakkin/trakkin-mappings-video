@@ -1,0 +1,26 @@
+#[discovered name tags dates titles size]
+net.anidb://anime/6677 <=> com.thetvdb://series/121391
+
+#[discovered name tags dates titles size]
+net.anidb://anime/4180 <=> com.thetvdb://series/462255
+
+#[discovered name tags dates titles size]
+net.anidb://anime/4180 :: episode(episode=1..3) <=> com.thetvdb://series/462255 :: episode(episode=1..3, order=official, season=1)
+
+#[discovered name tags dates titles size]
+net.anidb://anime/4180 :: episode(episode=1..3) <=> com.thetvdb://series/462255 :: episode(episode=1..3, order=absolute, season=1)
+
+#[discovered name tags dates titles size]
+net.anidb://anime/6677 :: episode(episode=1..11) <=> com.thetvdb://series/121391 :: episode(episode=1..11, order=official, season=1)
+
+#[discovered name tags dates size]
+net.anidb://anime/157 :: episode(episode=1..24) <=> com.thetvdb://series/82026 :: episode(episode=1..24, order=absolute, season=1)
+
+#[discovered name tags dates size]
+net.anidb://anime/157 :: episode(episode=1..24) <=> com.thetvdb://series/82026 :: episode(episode=1..24, order=official, season=1)
+
+#[discovered name tags dates size]
+net.anidb://anime/157 <=> com.thetvdb://series/82026
+
+#[discovered name tags dates titles size]
+net.anidb://anime/6677 :: episode(episode=1..11) <=> com.thetvdb://series/121391 :: episode(episode=1..11, order=absolute, season=1)

@@ -1,0 +1,44 @@
+#[discovered identifier name tags dates]
+net.anidb://anime/485 <=> org.themoviedb://movie/15227
+
+#[discovered identifier name tags relation dates titles size]
+net.anidb://anime/5559 :: episode(episode=1..13) <=> org.themoviedb://tv/37538 :: episode(episode=1..13, season=2)
+
+#[discovered identifier name tags relation dates titles size]
+net.anidb://anime/18305 :: episode(episode=1..12) <=> org.themoviedb://tv/241138 :: episode(episode=1..12, season=1)
+
+#[discovered name tags relation dates titles size]
+net.anidb://anime/8391 <=> org.themoviedb://tv/34109 :: season(season=4)
+
+#[discovered name tags relation dates titles size]
+net.anidb://anime/8391 :: episode(episode=1..46) <=> org.themoviedb://tv/34109 :: episode(episode=1..46, season=4)
+
+#[discovered name tags dates titles size]
+net.anidb://anime/17802 :: episode(episode=1..13) <=> org.themoviedb://tv/217512 :: episode(episode=1..13, season=1)
+
+#[discovered name tags dates size]
+net.anidb://anime/9590 :: episode(episode=1..12) <=> org.themoviedb://tv/77260 :: episode(episode=1..12, season=1)
+
+#[discovered name tags relation dates titles]
+net.anidb://anime/485 <=> org.themoviedb://tv/31709 :: episode(episode=5, season=0)
+
+#[discovered name tags dates size]
+net.anidb://anime/1932 <=> org.themoviedb://tv/206561
+
+#[discovered identifier name tags relation dates titles size]
+net.anidb://anime/18305 <=> org.themoviedb://tv/241138 :: season(season=1)
+
+#[discovered name tags dates titles size]
+net.anidb://anime/17802 <=> org.themoviedb://tv/217512
+
+#[discovered identifier name tags relation dates titles size]
+net.anidb://anime/5559 <=> org.themoviedb://tv/37538 :: season(season=2)
+
+#[discovered name tags relation dates titles]
+net.anidb://anime/485 :: episode(episode=1) <=> org.themoviedb://tv/31709 :: episode(episode=5, season=0)
+
+#[discovered name tags dates size]
+net.anidb://anime/9590 <=> org.themoviedb://tv/77260
+
+#[discovered name tags dates size]
+net.anidb://anime/1932 :: episode(episode=1..19) <=> org.themoviedb://tv/206561 :: episode(episode=1..19, season=1)

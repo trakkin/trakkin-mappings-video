@@ -1,0 +1,35 @@
+#[discovered name tags dates titles size]
+net.anidb://anime/13869 :: episode(episode=1..11) <=> com.thetvdb://series/357047 :: episode(episode=1..11, order=absolute, season=1)
+
+#[discovered name tags relation dates titles size]
+net.anidb://anime/8150 :: episode(episode=1..25) <=> com.thetvdb://series/193811 :: episode(episode=1..25, order=official, season=2)
+
+#[discovered identifier name tags relation dates titles size]
+net.anidb://anime/7251 :: episode(episode=1..25) <=> com.thetvdb://series/193811 :: episode(episode=1..25, order=official, season=1)
+
+#[discovered name tags dates titles size]
+net.anidb://anime/13869 :: episode(episode=1..11) <=> com.thetvdb://series/357047 :: episode(episode=1..11, order=official, season=1)
+
+#[discovered identifier name tags relation dates titles size]
+net.anidb://anime/7251 <=> com.thetvdb://series/193811 :: season(order=official, season=1)
+
+#[discovered name tags relation dates titles size]
+net.anidb://anime/8150 :: episode(episode=1..25) <=> com.thetvdb://series/193811 :: episode(episode=26..50, order=absolute, season=1)
+
+#[discovered identifier name tags relation dates titles size]
+net.anidb://anime/7251 :: episode(episode=1..25) <=> com.thetvdb://series/193811 :: episode(episode=1..25, order=absolute, season=1)
+
+#[discovered name tags relation dates titles size]
+net.anidb://anime/8836 :: episode(episode=1..25) <=> com.thetvdb://series/193811 :: episode(episode=1..25, order=official, season=3)
+
+#[discovered name tags relation dates titles size]
+net.anidb://anime/8836 :: episode(episode=1..25) <=> com.thetvdb://series/193811 :: episode(episode=51..75, order=absolute, season=1)
+
+#[discovered name tags relation dates titles size]
+net.anidb://anime/8150 <=> com.thetvdb://series/193811 :: season(order=official, season=2)
+
+#[discovered name tags relation dates titles size]
+net.anidb://anime/8836 <=> com.thetvdb://series/193811 :: season(order=official, season=3)
+
+#[discovered name tags dates titles size]
+net.anidb://anime/13869 <=> com.thetvdb://series/357047

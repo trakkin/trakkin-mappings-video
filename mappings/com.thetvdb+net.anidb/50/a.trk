@@ -1,0 +1,35 @@
+#[discovered name tags dates titles size]
+net.anidb://anime/2008 :: episode(episode=1..2) <=> com.thetvdb://series/234951 :: episode(episode=1..2, order=official, season=1)
+
+#[discovered identifier name tags dates size]
+net.anidb://anime/19107 :: episode(episode=1..12) <=> com.thetvdb://series/458960 :: episode(episode=1..12, order=absolute, season=1)
+
+#[discovered name tags dates titles size]
+net.anidb://anime/2008 <=> com.thetvdb://series/234951
+
+#[discovered identifier name tags relation dates size]
+net.anidb://anime/20124 <=> com.thetvdb://series/451380 :: season(order=official, season=2)
+
+#[discovered identifier name tags relation dates titles size]
+net.anidb://anime/18801 :: episode(episode=1..15) <=> com.thetvdb://series/451380 :: episode(episode=1..15, order=absolute, season=1)
+
+#[discovered name tags dates titles size]
+net.anidb://anime/2008 :: episode(episode=1..2) <=> com.thetvdb://series/234951 :: episode(episode=1..2, order=absolute, season=1)
+
+#[discovered identifier name tags relation dates size]
+net.anidb://anime/20124 :: episode(episode=1..15) <=> com.thetvdb://series/451380 :: episode(episode=1..15, order=official, season=2)
+
+#[discovered identifier name tags relation dates titles size]
+net.anidb://anime/18801 :: episode(episode=1..15) <=> com.thetvdb://series/451380 :: episode(episode=1..15, order=official, season=1)
+
+#[discovered identifier name tags relation dates size]
+net.anidb://anime/20124 :: episode(episode=1..15) <=> com.thetvdb://series/451380 :: episode(episode=16..30, order=absolute, season=1)
+
+#[discovered identifier name tags dates size]
+net.anidb://anime/19107 <=> com.thetvdb://series/458960
+
+#[discovered identifier name tags relation dates titles size]
+net.anidb://anime/18801 <=> com.thetvdb://series/451380 :: season(order=official, season=1)
+
+#[discovered identifier name tags dates size]
+net.anidb://anime/19107 :: episode(episode=1..12) <=> com.thetvdb://series/458960 :: episode(episode=1..12, order=official, season=1)

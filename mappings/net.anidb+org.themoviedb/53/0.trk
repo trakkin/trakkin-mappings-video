@@ -1,0 +1,14 @@
+#[discovered name tags relation dates titles size]
+net.anidb://anime/2000 :: episode(episode=1..136) <=> org.themoviedb://tv/34800 :: episode(episode=1..136, season=1)
+
+#[discovered through "co.anilist" through "net.myanimelist"]
+org.themoviedb://movie/1692408 <=> net.anidb://anime/20046 :: episode(episode=1)
+
+#[discovered name tags relation dates titles size]
+net.anidb://anime/2000 <=> org.themoviedb://tv/34800
+
+#[discovered identifier name tags dates size]
+net.anidb://anime/16795 :: episode(episode=1..10) <=> org.themoviedb://tv/134581 :: episode(episode=1..10, season=1)
+
+#[discovered identifier name tags dates size]
+net.anidb://anime/16795 <=> org.themoviedb://tv/134581

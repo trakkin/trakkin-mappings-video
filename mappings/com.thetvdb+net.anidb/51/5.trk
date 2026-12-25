@@ -1,0 +1,8 @@
+#[discovered identifier name tags dates titles size]
+net.anidb://anime/539 <=> com.thetvdb://series/257858
+
+#[discovered identifier name tags dates titles size]
+net.anidb://anime/539 :: episode(episode=1..43) <=> com.thetvdb://series/257858 :: episode(episode=1..43, order=absolute, season=1)
+
+#[discovered identifier name tags dates titles size]
+net.anidb://anime/539 :: episode(episode=1..43) <=> com.thetvdb://series/257858 :: episode(episode=1..43, order=official, season=1)

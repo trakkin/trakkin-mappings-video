@@ -1,0 +1,26 @@
+#[discovered identifier name tags relation size]
+net.anidb://anime/20289 <=> com.thetvdb://series/482133 :: season(order=official, season=2)
+
+#[discovered identifier name tags relation size]
+net.anidb://anime/20289 :: episode(episode=1..40) <=> com.thetvdb://series/482133 :: episode(episode=1..40, order=official, season=2)
+
+#[discovered name tags dates size]
+net.anidb://anime/8740 :: episode(episode=1..17) <=> com.thetvdb://series/70820 :: episode(episode=1..17, order=dvd, season=1)
+
+#[discovered through "co.anilist" through "net.myanimelist" through "org.themoviedb"]
+net.anidb://anime/11589 <=> com.thetvdb://movie/117889
+
+#[discovered name tags dates size]
+net.anidb://anime/8740 <=> com.thetvdb://series/70820
+
+#[discovered name tags dates size]
+net.anidb://anime/8740 :: episode(episode=1..25) <=> com.thetvdb://series/70820 :: episode(episode=1..25, order=official, season=1)
+
+#[discovered identifier name tags relation dates size]
+net.anidb://anime/19940 :: episode(episode=1..40) <=> com.thetvdb://series/482133 :: episode(episode=1..40, order=official, season=1)
+
+#[discovered identifier name tags relation dates size]
+net.anidb://anime/19940 <=> com.thetvdb://series/482133 :: season(order=official, season=1)
+
+#[discovered name tags dates size]
+net.anidb://anime/8740 :: episode(episode=19..25) <=> com.thetvdb://series/70820 :: episode(episode=18..24, order=dvd, season=1)

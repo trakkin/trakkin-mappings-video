@@ -1,0 +1,17 @@
+#[discovered through "co.anilist" through "org.themoviedb" through "com.thetvdb"]
+net.anidb://anime/11273 :: episode(episode=1) <=> net.myanimelist://anime/33558 :: episode(episode=1)
+
+#[discovered identifier name tags dates]
+net.anidb://anime/17568 <=> net.myanimelist://anime/53320
+
+#[discovered through "co.anilist" through "org.themoviedb" through "com.thetvdb"]
+net.myanimelist://anime/33558 <=> net.anidb://anime/11273 :: episode(episode=1)
+
+#[discovered name tags dates titles]
+net.anidb://anime/11273 <=> net.myanimelist://anime/30911
+
+#[discovered name tags dates titles]
+net.anidb://anime/11273 :: episode(episode=2..13) <=> net.myanimelist://anime/30911 :: episode(episode=1..12)
+
+#[discovered identifier name tags dates]
+net.anidb://anime/17568 :: episode(episode=1..26) <=> net.myanimelist://anime/53320 :: episode(episode=1..26)

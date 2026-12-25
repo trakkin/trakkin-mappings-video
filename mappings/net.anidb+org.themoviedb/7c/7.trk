@@ -1,0 +1,44 @@
+#[discovered name tags dates size]
+net.anidb://anime/605 :: episode(episode=1..2) <=> org.themoviedb://tv/120546 :: episode(episode=1..2, season=1)
+
+#[discovered through "co.anilist" through "net.myanimelist" through "com.thetvdb"]
+net.anidb://anime/872 <=> org.themoviedb://tv/324301 :: episode(episode=465, season=12)
+
+#[discovered through "co.anilist" through "net.myanimelist" through "com.thetvdb"]
+net.anidb://anime/872 :: episode(episode=1) <=> org.themoviedb://tv/324301 :: episode(episode=465, season=12)
+
+#[discovered name tags dates titles size]
+net.anidb://anime/15468 :: episode(episode=1..12) <=> org.themoviedb://tv/110371 :: episode(episode=1..12, season=1)
+
+#[discovered identifier name tags dates]
+net.anidb://anime/872 <=> org.themoviedb://movie/103124
+
+#[discovered name tags dates titles size]
+net.anidb://anime/15468 <=> org.themoviedb://tv/110371
+
+#[discovered name tags dates titles size]
+net.anidb://anime/12660 <=> org.themoviedb://tv/72528
+
+#[discovered identifier name tags dates titles size]
+net.anidb://anime/14192 :: episode(episode=1..12) <=> org.themoviedb://tv/88809 :: episode(episode=1..12, season=1)
+
+#[discovered name tags dates titles size]
+net.anidb://anime/12660 :: episode(episode=1..13) <=> org.themoviedb://tv/72528 :: episode(episode=1..13, season=1)
+
+#[discovered name tags size]
+net.anidb://anime/353 :: episode(episode=1..25) <=> org.themoviedb://tv/42731 :: episode(episode=1..25, season=1)
+
+#[discovered name tags dates size]
+net.anidb://anime/605 <=> org.themoviedb://tv/120546
+
+#[discovered name tags relation dates titles size]
+net.anidb://anime/3168 <=> org.themoviedb://tv/42786 :: season(season=1)
+
+#[discovered identifier name tags dates titles size]
+net.anidb://anime/14192 <=> org.themoviedb://tv/88809
+
+#[discovered name tags relation dates titles size]
+net.anidb://anime/3168 :: episode(episode=1..12) <=> org.themoviedb://tv/42786 :: episode(episode=1..12, season=1)
+
+#[discovered name tags size]
+net.anidb://anime/353 <=> org.themoviedb://tv/42731

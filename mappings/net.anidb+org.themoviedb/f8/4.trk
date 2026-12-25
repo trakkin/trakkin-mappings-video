@@ -1,0 +1,5 @@
+#[discovered name tags relation dates size]
+net.anidb://anime/14120 <=> org.themoviedb://tv/105996 :: season(season=4)
+
+#[discovered name tags relation dates size]
+net.anidb://anime/14120 :: episode(episode=1..13) <=> org.themoviedb://tv/105996 :: episode(episode=1..13, season=4)

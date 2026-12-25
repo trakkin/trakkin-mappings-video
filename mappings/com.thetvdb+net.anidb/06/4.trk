@@ -1,0 +1,41 @@
+#[discovered name tags dates titles size]
+net.anidb://anime/10389 :: episode(episode=1..51) <=> com.thetvdb://series/280612 :: episode(episode=1..51, order=absolute, season=1)
+
+#[discovered name tags dates titles size]
+net.anidb://anime/10389 :: episode(episode=1..51) <=> com.thetvdb://series/280612 :: episode(episode=1..51, order=official, season=1)
+
+#[discovered name tags relation dates size]
+net.anidb://anime/6777 :: episode(episode=1..26) <=> com.thetvdb://series/93281 :: episode(episode=1..26, order=official, season=2)
+
+#[discovered name tags relation dates size]
+net.anidb://anime/6777 <=> com.thetvdb://series/93281 :: season(order=official, season=2)
+
+#[discovered name tags dates titles size]
+net.anidb://anime/10766 :: episode(episode=1..25) <=> com.thetvdb://series/284402 :: episode(episode=1..25, order=absolute, season=1)
+
+#[discovered name tags dates titles size]
+net.anidb://anime/10389 <=> com.thetvdb://series/280612
+
+#[discovered name tags relation dates size]
+net.anidb://anime/6049 <=> com.thetvdb://series/93281 :: season(order=official, season=1)
+
+#[discovered name tags dates]
+net.anidb://anime/3614 <=> com.thetvdb://movie/326259
+
+#[discovered name tags relation dates size]
+net.anidb://anime/6049 :: episode(episode=1..26) <=> com.thetvdb://series/93281 :: episode(episode=1..26, order=absolute, season=1)
+
+#[discovered identifier name tags dates]
+net.anidb://anime/2221 <=> com.thetvdb://movie/97294
+
+#[discovered name tags relation dates size]
+net.anidb://anime/6777 :: episode(episode=1..26) <=> com.thetvdb://series/93281 :: episode(episode=27..52, order=absolute, season=1)
+
+#[discovered name tags relation dates size]
+net.anidb://anime/6049 :: episode(episode=1..26) <=> com.thetvdb://series/93281 :: episode(episode=1..26, order=official, season=1)
+
+#[discovered name tags dates titles size]
+net.anidb://anime/10766 <=> com.thetvdb://series/284402
+
+#[discovered name tags dates titles size]
+net.anidb://anime/10766 :: episode(episode=1..25) <=> com.thetvdb://series/284402 :: episode(episode=1..25, order=official, season=1)

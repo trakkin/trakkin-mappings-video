@@ -1,0 +1,29 @@
+#[discovered name tags relation dates titles size]
+net.anidb://anime/8160 <=> org.themoviedb://tv/45845 :: season(season=1)
+
+#[discovered identifier name tags dates titles size]
+net.anidb://anime/40 <=> org.themoviedb://tv/24710
+
+#[discovered name tags relation dates titles size]
+net.anidb://anime/10795 :: episode(episode=1..12) <=> org.themoviedb://tv/19836 :: episode(episode=1..12, season=4)
+
+#[discovered identifier name tags dates titles size]
+net.anidb://anime/40 :: episode(episode=1..39) <=> org.themoviedb://tv/24710 :: episode(episode=1..39, season=1)
+
+#[discovered name tags dates titles]
+net.anidb://anime/1947 <=> org.themoviedb://tv/22719
+
+#[discovered name tags relation dates titles size]
+net.anidb://anime/8160 :: episode(episode=1..13) <=> org.themoviedb://tv/45845 :: episode(episode=1..13, season=1)
+
+#[discovered name tags relation dates titles size]
+net.anidb://anime/10795 <=> org.themoviedb://tv/19836 :: season(season=4)
+
+#[discovered identifier name tags dates]
+net.anidb://anime/3103 <=> org.themoviedb://movie/73792
+
+#[discovered identifier name tags dates]
+net.anidb://anime/8425 <=> org.themoviedb://movie/127189
+
+#[discovered name tags dates titles]
+net.anidb://anime/1947 :: episode(episode=1..51) <=> org.themoviedb://tv/22719 :: episode(episode=1..51, season=1)

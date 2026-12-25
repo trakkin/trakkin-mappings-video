@@ -1,0 +1,38 @@
+#[discovered identifier name tags relation dates titles size]
+net.anidb://anime/8 :: episode(episode=1..13) <=> com.thetvdb://series/83584 :: episode(episode=1..13, order=official, season=1)
+
+#[discovered identifier name tags relation dates titles size]
+net.anidb://anime/8 :: episode(episode=1..13) <=> com.thetvdb://series/83584 :: episode(episode=1..13, order=absolute, season=1)
+
+#[discovered name tags relation titles]
+net.anidb://anime/2456 :: episode(episode=1) <=> com.thetvdb://series/83584 :: episode(episode=14, order=absolute, season=1)
+
+#[discovered name tags relation titles]
+net.anidb://anime/2456 <=> com.thetvdb://series/83584 :: episode(episode=1, order=official, season=0)
+
+#[discovered identifier name tags relation dates titles size]
+net.anidb://anime/8 <=> com.thetvdb://series/83584
+
+#[discovered name tags relation titles]
+net.anidb://anime/2456 <=> com.thetvdb://series/83584 :: episode(episode=14, order=absolute, season=1)
+
+#[discovered name tags dates titles size]
+net.anidb://anime/2297 :: episode(episode=1..51) <=> com.thetvdb://series/133811 :: episode(episode=1..51, order=absolute, season=1)
+
+#[discovered name tags relation titles]
+net.anidb://anime/2456 :: episode(episode=1) <=> com.thetvdb://series/83584 :: episode(episode=1, order=official, season=0)
+
+#[discovered name tags dates titles size]
+net.anidb://anime/2297 <=> com.thetvdb://series/133811
+
+#[discovered identifier name tags dates titles size]
+net.anidb://anime/16599 :: episode(episode=1..8) <=> com.thetvdb://series/409490 :: episode(episode=1..8, order=absolute, season=1)
+
+#[discovered identifier name tags dates titles size]
+net.anidb://anime/16599 <=> com.thetvdb://series/409490
+
+#[discovered name tags dates titles size]
+net.anidb://anime/2297 :: episode(episode=1..51) <=> com.thetvdb://series/133811 :: episode(episode=1..51, order=official, season=1)
+
+#[discovered identifier name tags dates titles size]
+net.anidb://anime/16599 :: episode(episode=1..8) <=> com.thetvdb://series/409490 :: episode(episode=1..8, order=official, season=1)

@@ -1,0 +1,11 @@
+#[discovered identifier name tags relation titles size]
+net.anidb://anime/15452 <=> com.thetvdb://series/355810 :: season(order=official, season=1)
+
+#[discovered identifier name tags relation titles size]
+net.anidb://anime/15370 <=> com.thetvdb://series/355810 :: season(order=official, season=2)
+
+#[discovered identifier name tags relation titles size]
+net.anidb://anime/15452 :: episode(episode=1..13) <=> com.thetvdb://series/355810 :: episode(episode=1..13, order=official, season=1)
+
+#[discovered identifier name tags relation titles size]
+net.anidb://anime/15370 :: episode(episode=1..13) <=> com.thetvdb://series/355810 :: episode(episode=1..13, order=official, season=2)

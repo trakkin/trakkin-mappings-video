@@ -1,0 +1,5 @@
+#[discovered name tags relation dates titles]
+net.anidb://anime/17947 :: episode(episode=1..16) <=> org.themoviedb://tv/65942 :: episode(episode=51..66, season=1)
+
+#[discovered through "net.myanimelist" through "com.thetvdb"]
+org.themoviedb://movie/1654328 <=> net.anidb://anime/17705 :: episode(episode=1)

@@ -1,0 +1,44 @@
+#[discovered name tags relation dates titles size]
+net.anidb://anime/8299 <=> com.thetvdb://series/79886 :: season(order=official, season=2)
+
+#[discovered name tags relation dates titles size]
+net.anidb://anime/8299 :: episode(episode=1..26) <=> com.thetvdb://series/79886 :: episode(episode=27..52, order=absolute, season=1)
+
+#[discovered tags relation dates]
+net.anidb://anime/5390 :: episode(episode=1) <=> com.thetvdb://series/79886 :: episode(episode=4, order=official, season=0)
+
+#[discovered name tags relation dates titles size]
+net.anidb://anime/8299 :: episode(episode=1..26) <=> com.thetvdb://series/79886 :: episode(episode=1..26, order=official, season=2)
+
+#[discovered name tags relation dates titles size]
+net.anidb://anime/11150 :: episode(episode=1..26) <=> com.thetvdb://series/79886 :: episode(episode=53..78, order=absolute, season=1)
+
+#[discovered name tags relation dates titles size]
+net.anidb://anime/11150 <=> com.thetvdb://series/79886 :: season(order=official, season=3)
+
+#[discovered name tags relation dates titles size]
+net.anidb://anime/11150 :: episode(episode=1..26) <=> com.thetvdb://series/79886 :: episode(episode=1..26, order=official, season=3)
+
+#[discovered name tags relation dates titles]
+net.anidb://anime/11151 <=> com.thetvdb://series/79886 :: episode(episode=1, order=official, season=0)
+
+#[discovered name tags dates]
+net.anidb://anime/14732 <=> com.thetvdb://movie/134989
+
+#[discovered name tags relation dates titles]
+net.anidb://anime/4600 :: episode(episode=1..2) <=> com.thetvdb://series/79886 :: episode(episode=2..3, order=official, season=0)
+
+#[discovered name tags relation dates titles]
+net.anidb://anime/11151 :: episode(episode=1) <=> com.thetvdb://series/79886 :: episode(episode=1, order=official, season=0)
+
+#[discovered name tags relation dates titles size]
+net.anidb://anime/2830 :: episode(episode=1..26) <=> com.thetvdb://series/79886 :: episode(episode=1..26, order=absolute, season=1)
+
+#[discovered name tags relation dates titles size]
+net.anidb://anime/2830 <=> com.thetvdb://series/79886 :: season(order=official, season=1)
+
+#[discovered tags relation dates]
+net.anidb://anime/5390 <=> com.thetvdb://series/79886 :: episode(episode=4, order=official, season=0)
+
+#[discovered name tags relation dates titles size]
+net.anidb://anime/2830 :: episode(episode=1..26) <=> com.thetvdb://series/79886 :: episode(episode=1..26, order=official, season=1)

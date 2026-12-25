@@ -1,0 +1,38 @@
+#[discovered name tags dates titles]
+net.anidb://anime/5996 <=> com.thetvdb://series/251006 :: episode(episode=1, order=official, season=0)
+
+#[discovered name tags dates titles]
+net.anidb://anime/5996 :: episode(episode=1) <=> com.thetvdb://series/251006 :: episode(episode=1, order=official, season=0)
+
+#[discovered identifier name tags dates titles size]
+net.anidb://anime/18816 :: episode(episode=1..25) <=> com.thetvdb://series/453127 :: episode(episode=1..25, order=official, season=1)
+
+#[discovered name tags relation dates titles size]
+net.anidb://anime/116 <=> com.thetvdb://series/80787 :: season(order=official, season=1)
+
+#[discovered identifier name tags dates titles size]
+net.anidb://anime/18816 <=> com.thetvdb://series/453127
+
+#[discovered name tags relation dates titles size]
+net.anidb://anime/3068 :: episode(episode=1..13) <=> com.thetvdb://series/80787 :: episode(episode=1..13, order=official, season=2)
+
+#[discovered identifier name tags dates titles size]
+net.anidb://anime/18816 :: episode(episode=1..25) <=> com.thetvdb://series/453127 :: episode(episode=1..25, order=absolute, season=1)
+
+#[discovered name tags relation dates titles size]
+net.anidb://anime/116 :: episode(episode=1..13) <=> com.thetvdb://series/80787 :: episode(episode=1..13, order=official, season=1)
+
+#[discovered name tags relation dates titles size]
+net.anidb://anime/3068 <=> com.thetvdb://series/80787 :: season(order=official, season=2)
+
+#[discovered name tags relation dates titles]
+net.anidb://anime/1225 :: episode(episode=1..4) <=> com.thetvdb://series/80787 :: episode(episode=5..8, order=official, season=0)
+
+#[discovered identifier name tags dates titles size]
+net.anidb://anime/18816 <=> com.thetvdb://series/453127 :: season(order=official, season=1)
+
+#[discovered name tags relation dates titles size]
+net.anidb://anime/116 :: episode(episode=1..13) <=> com.thetvdb://series/80787 :: episode(episode=1..13, order=absolute, season=1)
+
+#[discovered name tags relation dates titles size]
+net.anidb://anime/3068 :: episode(episode=1..13) <=> com.thetvdb://series/80787 :: episode(episode=14..26, order=absolute, season=1)

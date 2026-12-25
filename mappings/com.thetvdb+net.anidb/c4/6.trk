@@ -1,0 +1,35 @@
+#[discovered name tags relation dates titles]
+net.anidb://anime/20111 :: episode(episode=1) <=> com.thetvdb://series/415509 :: episode(episode=1, order=official, season=0)
+
+#[discovered name tags relation dates titles]
+net.anidb://anime/16943 :: episode(episode=204..205) <=> com.thetvdb://series/415509 :: episode(episode=204..205, order=absolute, season=1)
+
+#[discovered name tags relation dates titles]
+net.anidb://anime/16943 :: episode(episode=202) <=> com.thetvdb://series/415509 :: episode(episode=203, order=absolute, season=1)
+
+#[discovered name tags relation dates titles]
+net.anidb://anime/16943 <=> com.thetvdb://series/415509
+
+#[discovered through "co.anilist" through "net.myanimelist" through "org.themoviedb"]
+net.anidb://anime/18734 <=> com.thetvdb://movie/358035
+
+#[discovered name tags relation dates titles]
+net.anidb://anime/16943 :: episode(episode=206..212) <=> com.thetvdb://series/415509 :: episode(episode=195..201, order=absolute, season=1)
+
+#[discovered name tags relation dates titles]
+net.anidb://anime/16943 :: episode(episode=203) <=> com.thetvdb://series/415509 :: episode(episode=202, order=absolute, season=1)
+
+#[discovered name tags relation dates titles]
+net.anidb://anime/16943 :: episode(episode=1..194) <=> com.thetvdb://series/415509 :: episode(episode=1..194, order=absolute, season=1)
+
+#[discovered name tags relation dates titles]
+net.anidb://anime/16943 :: episode(episode=1..382) <=> com.thetvdb://series/415509 :: episode(episode=1..382, order=official, season=1)
+
+#[discovered name tags relation dates titles]
+net.anidb://anime/16943 :: episode(episode=213..382) <=> com.thetvdb://series/415509 :: episode(episode=213..382, order=absolute, season=1)
+
+#[discovered name tags relation dates titles]
+net.anidb://anime/16943 :: episode(episode=195..201) <=> com.thetvdb://series/415509 :: episode(episode=206..212, order=absolute, season=1)
+
+#[discovered name tags relation dates titles]
+net.anidb://anime/20111 <=> com.thetvdb://series/415509 :: episode(episode=1, order=official, season=0)

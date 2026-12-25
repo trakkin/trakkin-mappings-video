@@ -1,0 +1,47 @@
+#[discovered tags relation dates]
+net.anidb://anime/1545 <=> org.themoviedb://tv/45471 :: episode(episode=2, season=1)
+
+#[discovered name tags relation dates titles]
+net.anidb://anime/2040 <=> org.themoviedb://tv/43715 :: episode(episode=1, season=0)
+
+#[discovered name tags relation dates titles]
+net.anidb://anime/2040 :: episode(episode=1) <=> org.themoviedb://tv/43715 :: episode(episode=1, season=0)
+
+#[discovered tags relation dates]
+net.anidb://anime/1545 :: episode(episode=1) <=> org.themoviedb://tv/45471 :: episode(episode=2, season=1)
+
+#[discovered name tags relation dates titles size]
+net.anidb://anime/12111 <=> org.themoviedb://tv/65292 :: season(season=2)
+
+#[discovered name tags dates titles size]
+net.anidb://anime/1060 <=> org.themoviedb://tv/37578
+
+#[discovered name tags dates titles size]
+net.anidb://anime/1060 :: episode(episode=1..52) <=> org.themoviedb://tv/37578 :: episode(episode=1..52, season=1)
+
+#[discovered identifier name tags dates]
+net.anidb://anime/11207 <=> org.themoviedb://movie/1095162
+
+#[discovered name tags relation dates titles size]
+net.anidb://anime/13939 :: episode(episode=1..13) <=> org.themoviedb://tv/67075 :: episode(episode=1..13, season=2)
+
+#[discovered name tags relation dates titles size]
+net.anidb://anime/12111 :: episode(episode=1..13) <=> org.themoviedb://tv/65292 :: episode(episode=1..13, season=2)
+
+#[discovered name tags dates]
+net.anidb://anime/2040 <=> org.themoviedb://movie/1094661
+
+#[discovered name tags relation dates titles size]
+net.anidb://anime/13939 <=> org.themoviedb://tv/67075 :: season(season=2)
+
+#[discovered name tags relation dates titles]
+net.anidb://anime/11941 :: episode(episode=1) <=> org.themoviedb://tv/62745 :: episode(episode=1, season=0)
+
+#[discovered through "co.anilist" through "net.myanimelist" through "com.thetvdb"]
+net.anidb://anime/3374 <=> org.themoviedb://movie/1291805
+
+#[discovered identifier name tags dates]
+net.anidb://anime/1545 <=> org.themoviedb://movie/160778
+
+#[discovered name tags relation dates titles]
+net.anidb://anime/11941 <=> org.themoviedb://tv/62745 :: episode(episode=1, season=0)

@@ -1,0 +1,38 @@
+#[discovered name tags relation dates titles]
+net.anidb://anime/11395 :: episode(episode=1) <=> com.thetvdb://series/306269 :: episode(episode=1, order=official, season=0)
+
+#[discovered name tags relation dates titles size]
+net.anidb://anime/9158 <=> com.thetvdb://series/259655
+
+#[discovered name tags relation dates size]
+net.anidb://anime/11606 :: episode(episode=1..22) <=> com.thetvdb://series/306269 :: episode(episode=1..22, order=official, season=1)
+
+#[discovered tags relation dates]
+net.anidb://anime/9503 :: episode(episode=1..2) <=> com.thetvdb://series/259655 :: episode(episode=1..2, order=official, season=0)
+
+#[discovered name tags relation dates size]
+net.anidb://anime/11606 :: episode(episode=1..22) <=> com.thetvdb://series/306269 :: episode(episode=1..22, order=absolute, season=1)
+
+#[discovered name tags relation dates titles]
+net.anidb://anime/11395 <=> com.thetvdb://series/306269 :: episode(episode=1, order=official, season=0)
+
+#[discovered name tags relation dates titles size]
+net.anidb://anime/9158 :: episode(episode=1..26) <=> com.thetvdb://series/259655 :: episode(episode=1..26, order=official, season=1)
+
+#[discovered name tags relation dates size]
+net.anidb://anime/11606 <=> com.thetvdb://series/306269 :: season(order=official, season=1)
+
+#[discovered name tags relation dates titles size]
+net.anidb://anime/9158 :: episode(episode=1..26) <=> com.thetvdb://series/259655 :: episode(episode=1..26, order=absolute, season=1)
+
+#[discovered name tags dates]
+net.anidb://anime/2649 <=> com.thetvdb://movie/142893
+
+#[discovered name tags relation dates size]
+net.anidb://anime/12994 :: episode(episode=1..22) <=> com.thetvdb://series/306269 :: episode(episode=1..22, order=official, season=2)
+
+#[discovered name tags relation dates size]
+net.anidb://anime/12994 :: episode(episode=1..22) <=> com.thetvdb://series/306269 :: episode(episode=23..44, order=absolute, season=1)
+
+#[discovered name tags relation dates size]
+net.anidb://anime/12994 <=> com.thetvdb://series/306269 :: season(order=official, season=2)

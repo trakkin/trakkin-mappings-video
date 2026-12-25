@@ -1,0 +1,20 @@
+#[discovered tags relation dates titles]
+net.anidb://anime/2034 <=> com.thetvdb://series/265533 :: episode(episode=1, order=absolute, season=1)
+
+#[discovered tags relation dates titles]
+net.anidb://anime/2034 :: episode(episode=1) <=> com.thetvdb://series/265533 :: episode(episode=1, order=official, season=0)
+
+#[discovered name tags relation dates titles size]
+net.anidb://anime/3996 <=> com.thetvdb://series/265533
+
+#[discovered name tags relation dates titles size]
+net.anidb://anime/3996 :: episode(episode=1..6) <=> com.thetvdb://series/265533 :: episode(episode=2..7, order=absolute, season=1)
+
+#[discovered tags relation dates titles]
+net.anidb://anime/2034 :: episode(episode=1) <=> com.thetvdb://series/265533 :: episode(episode=1, order=absolute, season=1)
+
+#[discovered tags relation dates titles]
+net.anidb://anime/2034 <=> com.thetvdb://series/265533 :: episode(episode=1, order=official, season=0)
+
+#[discovered name tags relation dates titles size]
+net.anidb://anime/3996 :: episode(episode=1..6) <=> com.thetvdb://series/265533 :: episode(episode=1..6, order=official, season=1)
