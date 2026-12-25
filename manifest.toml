@@ -20,6 +20,12 @@ description = "MyAnimeList anime."
 [namespaces."net.myanimelist".references]
 'anime/[0-9]+' = { episode = ["episode"] }
 
+[namespaces."net.anidb"]
+description = "AniDB anime."
+
+[namespaces."net.anidb".references]
+'anime/[0-9]+' = { episode = ["episode"], special = ["special"] }
+
 [namespaces."org.themoviedb"]
 description = "TheMovieDB movies, TV shows, seasons, episode groups, and episodes."
 
