@@ -6,3 +6,6 @@ net.anidb://anime/1950 :: episode(episode=1..12) <=> org.themoviedb://tv/37514 :
 
 #[discovered identifier name tags relation dates]
 net.anidb://anime/14219 <=> org.themoviedb://tv/62327 :: episode(episode=4, season=0)
+
+#[discovered through "co.anilist" through "net.myanimelist" through "com.thetvdb"]
+net.anidb://anime/16246 :: episode(episode=1) <=> org.themoviedb://tv/346997 :: episode(episode=1, season=1)

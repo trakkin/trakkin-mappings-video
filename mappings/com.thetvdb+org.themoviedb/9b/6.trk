@@ -328,6 +328,9 @@ org.themoviedb://movie/10228 <=> com.thetvdb://series/76703 :: episode(episode=1
 #[discovered identifier name tags dates titles]
 org.themoviedb://tv/60572 :: season(season=19) <=> com.thetvdb://series/76703 :: season(order=dvd, season=19)
 
+#[discovered identifier dates]
+org.themoviedb://tv/340391 :: episode(episode=1..2, season=1) <=> com.thetvdb://series/484526 :: episode(episode=1..2, order=official, season=1)
+
 #[discovered identifier name dates]
 org.themoviedb://movie/47445 <=> com.thetvdb://movie/99773
 
@@ -375,9 +378,6 @@ org.themoviedb://tv/214537 :: season(season=1) <=> com.thetvdb://series/382584 :
 
 #[discovered identifier name dates]
 org.themoviedb://movie/311415 <=> com.thetvdb://movie/322143
-
-#[discovered identifier dates]
-org.themoviedb://tv/340391 :: episode(episode=1, season=1) <=> com.thetvdb://series/484526 :: episode(episode=1, order=official, season=1)
 
 #[discovered through "net.anidb" through "co.anilist" through "net.myanimelist"]
 org.themoviedb://movie/665585 <=> com.thetvdb://series/76703 :: episode(episode=61, order=dvd, season=0)
@@ -1353,6 +1353,9 @@ org.themoviedb://tv/60572 :: episode(episode=22..49, season=21) <=> com.thetvdb:
 
 #[discovered identifier name tags dates titles]
 org.themoviedb://tv/60572 :: season(season=21) <=> com.thetvdb://series/76703 :: season(order=dvd, season=21)
+
+#[discovered identifier dates]
+org.themoviedb://tv/340391 :: season(season=1) <=> com.thetvdb://series/484526 :: season(order=official, season=1)
 
 #[discovered through "net.anidb" through "co.anilist" through "net.myanimelist"]
 org.themoviedb://movie/211814 <=> com.thetvdb://series/76703 :: episode(episode=26, order=official, season=0)
