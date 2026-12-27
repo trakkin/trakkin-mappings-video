@@ -418,6 +418,9 @@ org.themoviedb://tv/82549 :: season(season=5) <=> com.thetvdb://series/353285 ::
 #[discovered identifier name dates]
 org.themoviedb://movie/1176529 <=> com.thetvdb://movie/366556
 
+#[discovered identifier name dates titles]
+org.themoviedb://tv/82549 :: episode(episode=1..6, season=9) <=> com.thetvdb://series/353285 :: episode(episode=1..6, order=official, season=9)
+
 #[discovered identifier name dates]
 org.themoviedb://movie/245953 <=> com.thetvdb://movie/235474
 

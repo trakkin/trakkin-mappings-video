@@ -70,9 +70,6 @@ org.themoviedb://movie/437345 <=> com.thetvdb://movie/228923
 #[discovered identifier name dates size]
 org.themoviedb://tv/56436 <=> com.thetvdb://series/376536
 
-#[discovered name dates titles]
-org.themoviedb://tv/346916 :: episode(episode=1, season=1) <=> com.thetvdb://series/485236 :: episode(episode=1, order=official, season=1)
-
 #[discovered identifier name dates titles size]
 org.themoviedb://tv/30064 :: episode(episode=1..28, season=1) <=> com.thetvdb://series/84924 :: episode(episode=1..28, order=official, season=1)
 
@@ -262,6 +259,9 @@ org.themoviedb://tv/114079 :: season(season=1) <=> com.thetvdb://series/393217 :
 #[discovered identifier name dates titles size]
 org.themoviedb://tv/30064 :: episode(episode=1..8, season=4) <=> com.thetvdb://series/84924 :: episode(episode=1..8, order=official, season=4)
 
+#[discovered name dates titles size]
+org.themoviedb://tv/346916 :: season(season=1) <=> com.thetvdb://series/485236 :: season(order=official, season=1)
+
 #[discovered identifier name dates titles size]
 org.themoviedb://tv/30064 :: episode(episode=27, season=1) <=> com.thetvdb://series/84924 :: episode(episode=2, order=dvd, season=1)
 
@@ -333,6 +333,9 @@ org.themoviedb://tv/114079 <=> com.thetvdb://series/393217
 
 #[discovered identifier name]
 org.themoviedb://tv/67296 :: season(season=1) <=> com.thetvdb://series/346354 :: season(order=official, season=1)
+
+#[discovered name dates titles size]
+org.themoviedb://tv/346916 :: episode(episode=1..6, season=1) <=> com.thetvdb://series/485236 :: episode(episode=1..6, order=official, season=1)
 
 #[discovered identifier name dates titles]
 org.themoviedb://tv/337273 :: season(season=1) <=> com.thetvdb://series/78377 :: season(order=official, season=1)
@@ -460,7 +463,7 @@ org.themoviedb://movie/424305 <=> com.thetvdb://movie/200620
 #[discovered identifier name]
 org.themoviedb://movie/573631 <=> com.thetvdb://movie/51999
 
-#[discovered name dates titles]
+#[discovered name dates titles size]
 org.themoviedb://tv/346916 <=> com.thetvdb://series/485236
 
 #[discovered identifier name dates]

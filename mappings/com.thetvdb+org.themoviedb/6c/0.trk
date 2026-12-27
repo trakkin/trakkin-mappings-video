@@ -133,7 +133,7 @@ org.themoviedb://tv/58083 <=> com.thetvdb://series/81307
 #[discovered identifier name dates titles size]
 org.themoviedb://tv/157512 <=> com.thetvdb://series/416717
 
-#[discovered identifier name dates titles]
+#[discovered identifier name dates titles size]
 org.themoviedb://tv/44852 <=> com.thetvdb://series/263237
 
 #[discovered identifier size]
@@ -240,9 +240,6 @@ org.themoviedb://tv/58083 :: season(season=2) <=> com.thetvdb://series/81307 :: 
 
 #[discovered identifier name dates titles]
 org.themoviedb://tv/263361 :: season(season=1) <=> com.thetvdb://series/430639 :: season(order=official, season=1)
-
-#[discovered identifier name dates titles]
-org.themoviedb://tv/44852 :: episode(episode=1..6, season=1) <=> com.thetvdb://series/263237 :: episode(episode=1..6, order=official, season=1)
 
 #[discovered identifier name dates titles size]
 org.themoviedb://tv/26255 :: season(season=2) <=> com.thetvdb://series/310249 :: season(order=official, season=2)
@@ -610,6 +607,9 @@ org.themoviedb://movie/813726 <=> com.thetvdb://movie/345312
 #[discovered identifier name]
 org.themoviedb://tv/25843 :: episode(episode=1..4, season=1) <=> com.thetvdb://series/274417 :: episode(episode=1..4, order=absolute, season=1)
 
+#[discovered identifier name dates titles size]
+org.themoviedb://tv/44852 :: episode(episode=1..8, season=1) <=> com.thetvdb://series/263237 :: episode(episode=1..8, order=official, season=1)
+
 #[discovered identifier dates]
 org.themoviedb://tv/128773 :: episode(episode=32..39, season=6) <=> com.thetvdb://series/394491 :: episode(episode=26..33, order=official, season=6)
 
@@ -741,6 +741,9 @@ org.themoviedb://movie/263633 <=> com.thetvdb://movie/94620
 
 #[discovered identifier name dates]
 org.themoviedb://movie/285360 <=> com.thetvdb://movie/98883
+
+#[discovered identifier name dates titles size]
+org.themoviedb://tv/44852 :: season(season=1) <=> com.thetvdb://series/263237 :: season(order=official, season=1)
 
 #[discovered identifier name tags dates size]
 org.themoviedb://tv/69291 :: episode(episode=8..30, season=0) <=> com.thetvdb://series/318893 :: episode(episode=8..30, order=official, season=0)
