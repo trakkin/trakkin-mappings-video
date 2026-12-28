@@ -4,6 +4,9 @@ net.anidb://anime/17870 <=> com.thetvdb://series/431162 :: season(order=official
 #[discovered identifier name tags relation dates size]
 net.anidb://anime/18364 <=> com.thetvdb://series/392226 :: season(order=official, season=3)
 
+#[discovered identifier name tags relation dates size]
+net.anidb://anime/18365 :: episode(episode=124..175) <=> com.thetvdb://series/392226 :: episode(episode=1..52, order=official, season=5)
+
 #[discovered identifier name tags dates titles size]
 net.anidb://anime/10069 :: episode(episode=1..11) <=> com.thetvdb://series/279396 :: episode(episode=1..11, order=absolute, season=1)
 
@@ -53,7 +56,7 @@ net.anidb://anime/18562 :: episode(episode=1..24) <=> com.thetvdb://series/43116
 net.anidb://anime/19444 :: episode(episode=1..12) <=> com.thetvdb://series/431162 :: episode(episode=49..60, order=absolute, season=1)
 
 #[discovered identifier name tags relation dates size]
-net.anidb://anime/18365 :: episode(episode=1..171) <=> com.thetvdb://series/392226 :: episode(episode=86..256, order=absolute, season=1)
+net.anidb://anime/18365 :: episode(episode=1..175) <=> com.thetvdb://series/392226 :: episode(episode=86..260, order=absolute, season=1)
 
 #[discovered name tags relation dates size]
 net.anidb://anime/15867 :: episode(episode=1..26) <=> com.thetvdb://series/392226 :: episode(episode=1..26, order=absolute, season=1)
@@ -81,9 +84,6 @@ net.anidb://anime/19670 :: episode(episode=1) <=> com.thetvdb://series/431162 ::
 
 #[discovered identifier name tags relation dates titles size]
 net.anidb://anime/17870 :: episode(episode=1..24) <=> com.thetvdb://series/431162 :: episode(episode=1..24, order=official, season=1)
-
-#[discovered identifier name tags relation dates size]
-net.anidb://anime/18365 :: episode(episode=124..171) <=> com.thetvdb://series/392226 :: episode(episode=1..48, order=official, season=5)
 
 #[discovered identifier name tags dates titles size]
 net.anidb://anime/10069 :: episode(episode=1..11) <=> com.thetvdb://series/279396 :: episode(episode=1..11, order=dvd, season=1)

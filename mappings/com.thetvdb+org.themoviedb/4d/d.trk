@@ -55,7 +55,7 @@ org.themoviedb://movie/1093995 <=> com.thetvdb://movie/356456
 #[discovered identifier name tags size]
 org.themoviedb://tv/7305 :: season(season=2) <=> com.thetvdb://series/333427 :: season(order=official, season=2)
 
-#[discovered identifier name dates]
+#[discovered identifier name dates size]
 org.themoviedb://tv/316673 <=> com.thetvdb://series/474555
 
 #[discovered identifier name dates]
@@ -210,6 +210,9 @@ org.themoviedb://movie/393714 <=> com.thetvdb://movie/252391
 
 #[discovered identifier name]
 org.themoviedb://tv/197512 :: episode(episode=1..2, season=1) <=> com.thetvdb://series/431959 :: episode(episode=1..2, order=official, season=1)
+
+#[discovered identifier name dates size]
+org.themoviedb://tv/316673 :: episode(episode=1..10, season=1) <=> com.thetvdb://series/474555 :: episode(episode=1..10, order=official, season=1)
 
 #[discovered identifier name dates titles size]
 org.themoviedb://tv/80343 :: episode(episode=19..22, season=1) <=> com.thetvdb://series/441538 :: episode(episode=19..22, order=official, season=1)
@@ -475,9 +478,6 @@ org.themoviedb://movie/656223 <=> com.thetvdb://movie/317918
 #[discovered identifier name dates]
 org.themoviedb://movie/304145 <=> com.thetvdb://movie/253747
 
-#[discovered identifier name dates]
-org.themoviedb://tv/316673 :: episode(episode=1..6, season=1) <=> com.thetvdb://series/474555 :: episode(episode=1..6, order=official, season=1)
-
 #[discovered identifier dates]
 org.themoviedb://movie/260491 <=> com.thetvdb://movie/345583
 
@@ -519,6 +519,9 @@ org.themoviedb://tv/68293 :: season(season=1) <=> com.thetvdb://series/317047 ::
 
 #[discovered name dates size]
 org.themoviedb://tv/259385 :: season(season=1) <=> com.thetvdb://series/309187 :: season(order=official, season=1)
+
+#[discovered identifier name dates size]
+org.themoviedb://tv/316673 :: season(season=1) <=> com.thetvdb://series/474555 :: season(order=official, season=1)
 
 #[discovered identifier name size]
 org.themoviedb://tv/201691 :: episode(episode=1..24, season=2) <=> com.thetvdb://series/420729 :: episode(episode=1..24, order=official, season=2)

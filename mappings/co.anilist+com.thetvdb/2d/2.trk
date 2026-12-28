@@ -40,9 +40,6 @@ co.anilist://media/3059 <=> com.thetvdb://series/83587
 #[discovered name tags dates size]
 co.anilist://media/187510 :: episode(episode=4) <=> com.thetvdb://series/466880 :: episode(episode=19, order=absolute, season=1)
 
-#[discovered name tags dates]
-co.anilist://media/219621 :: episode(episode=1) <=> com.thetvdb://series/486031 :: episode(episode=1, order=absolute, season=1)
-
 #[discovered name tags dates size]
 co.anilist://media/187510 <=> com.thetvdb://series/466880 :: season(order=official, season=3)
 
@@ -81,6 +78,9 @@ co.anilist://media/187510 :: episode(episode=20..21) <=> com.thetvdb://series/46
 
 #[discovered name tags relation dates size]
 co.anilist://media/15061 :: episode(episode=1..50) <=> com.thetvdb://series/263310 :: episode(episode=1..50, order=absolute, season=1)
+
+#[discovered name tags dates]
+co.anilist://media/219621 :: episode(episode=1..11) <=> com.thetvdb://series/486031 :: episode(episode=1..11, order=absolute, season=1)
 
 #[discovered name tags dates size]
 co.anilist://media/187510 :: episode(episode=2) <=> com.thetvdb://series/466880 :: episode(episode=18, order=absolute, season=1)

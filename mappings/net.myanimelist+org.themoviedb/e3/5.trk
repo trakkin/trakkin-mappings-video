@@ -4,8 +4,14 @@ net.myanimelist://anime/2624 :: episode(episode=1..26) <=> org.themoviedb://tv/4
 #[discovered name tags dates size]
 net.myanimelist://anime/60856 :: episode(episode=1..10) <=> org.themoviedb://tv/286576 :: episode(episode=1..10, season=1)
 
+#[discovered name tags relation dates size]
+net.myanimelist://anime/47606 :: episode(episode=1..52) <=> org.themoviedb://tv/226227 :: episode(episode=1..52, season=2)
+
 #[discovered name tags dates size]
 net.myanimelist://anime/2624 <=> org.themoviedb://tv/44985
 
 #[discovered name tags dates size]
 net.myanimelist://anime/60856 <=> org.themoviedb://tv/286576
+
+#[discovered name tags relation dates size]
+net.myanimelist://anime/47606 <=> org.themoviedb://tv/226227 :: season(season=2)

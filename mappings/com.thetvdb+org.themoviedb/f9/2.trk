@@ -43,6 +43,9 @@ org.themoviedb://tv/312415 :: season(season=13) <=> com.thetvdb://series/369316 
 #[discovered identifier name dates titles size]
 org.themoviedb://tv/81476 <=> com.thetvdb://series/322406
 
+#[discovered identifier name dates titles]
+org.themoviedb://tv/312415 :: episode(episode=1..9, season=19) <=> com.thetvdb://series/369316 :: episode(episode=1..9, order=official, season=24)
+
 #[discovered identifier name dates]
 org.themoviedb://movie/415565 <=> com.thetvdb://movie/249578
 
@@ -309,6 +312,9 @@ org.themoviedb://movie/378590 <=> com.thetvdb://movie/244599
 
 #[discovered identifier name]
 org.themoviedb://movie/342399 <=> com.thetvdb://movie/140111
+
+#[discovered identifier dates titles]
+org.themoviedb://tv/347209 :: episode(episode=1, season=1) <=> com.thetvdb://series/486288 :: episode(episode=1, order=official, season=1)
 
 #[discovered identifier name dates titles]
 org.themoviedb://tv/82222 :: season(season=3) <=> com.thetvdb://series/301506 :: season(order=official, season=2015)
@@ -588,9 +594,6 @@ org.themoviedb://movie/351068 <=> com.thetvdb://movie/278010
 
 #[discovered identifier name dates titles]
 org.themoviedb://tv/146955 <=> com.thetvdb://series/297020
-
-#[discovered identifier name dates titles]
-org.themoviedb://tv/312415 :: episode(episode=1..8, season=19) <=> com.thetvdb://series/369316 :: episode(episode=1..8, order=official, season=24)
 
 #[discovered identifier name]
 org.themoviedb://movie/658492 <=> com.thetvdb://movie/232680
@@ -1005,6 +1008,9 @@ org.themoviedb://tv/213909 :: season(season=1) <=> com.thetvdb://series/426881 :
 
 #[discovered identifier name dates titles]
 org.themoviedb://tv/312415 :: episode(episode=1..14, season=14) <=> com.thetvdb://series/369316 :: episode(episode=1..14, order=official, season=19)
+
+#[discovered identifier dates titles]
+org.themoviedb://tv/347209 <=> com.thetvdb://series/486288
 
 #[discovered identifier name dates]
 org.themoviedb://tv/294218 :: season(season=1) <=> com.thetvdb://series/254422 :: season(order=official, season=1)

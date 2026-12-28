@@ -8,10 +8,13 @@ co.anilist://media/20900 :: episode(episode=1) <=> net.myanimelist://anime/24151
 co.anilist://media/155783 <=> net.myanimelist://anime/53393
 
 #[discovered identifier name tags]
+co.anilist://media/218783 :: episode(episode=1) <=> net.myanimelist://anime/65261 :: episode(episode=1)
+
+#[discovered identifier name tags]
 co.anilist://media/218783 <=> net.myanimelist://anime/65261
 
 #[discovered identifier name tags dates titles]
 co.anilist://media/20900 <=> net.myanimelist://anime/24151 :: episode(episode=2)
 
 #[discovered identifier name tags]
-co.anilist://media/218783 :: episode(episode=1..) <=> net.myanimelist://anime/65261 :: episode(episode=1..)
+net.myanimelist://anime/65261 <=> co.anilist://media/218783 :: episode(episode=1)

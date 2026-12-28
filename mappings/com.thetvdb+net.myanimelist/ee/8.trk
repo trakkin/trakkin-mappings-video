@@ -118,6 +118,9 @@ net.myanimelist://anime/1198 :: episode(episode=1..12) <=> com.thetvdb://series/
 #[discovered name tags relation dates]
 net.myanimelist://anime/882 <=> com.thetvdb://series/76665 :: episode(episode=13, order=dvd, season=0)
 
+#[discovered through "co.anilist"]
+net.myanimelist://anime/45611 :: episode(episode=1..13) <=> com.thetvdb://series/399444 :: episode(episode=13..25, order=absolute, season=1)
+
 #[discovered name tags relation dates size]
 net.myanimelist://anime/22123 <=> com.thetvdb://series/278158
 
@@ -180,6 +183,9 @@ net.myanimelist://anime/1972 :: episode(episode=3) <=> com.thetvdb://series/7308
 
 #[discovered name tags relation dates]
 net.myanimelist://anime/882 :: episode(episode=1) <=> com.thetvdb://series/76665 :: episode(episode=13, order=dvd, season=0)
+
+#[discovered name tags dates size]
+net.myanimelist://anime/42500 :: episode(episode=1..12) <=> com.thetvdb://series/399444 :: episode(episode=1..12, order=absolute, season=1)
 
 #[discovered name tags dates titles size]
 net.myanimelist://anime/1972 :: episode(episode=8) <=> com.thetvdb://series/73082 :: episode(episode=12, order=dvd, season=1)

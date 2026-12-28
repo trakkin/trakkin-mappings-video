@@ -4,6 +4,12 @@ net.anidb://anime/18521 :: episode(episode=1..4) <=> com.thetvdb://series/446908
 #[discovered name tags relation dates size]
 net.anidb://anime/19884 :: episode(episode=1) <=> com.thetvdb://series/446908 :: episode(episode=9, order=absolute, season=1)
 
+#[discovered name tags dates titles size]
+net.anidb://anime/11137 <=> com.thetvdb://series/486993
+
+#[discovered name tags dates titles size]
+net.anidb://anime/11137 :: episode(episode=1..130) <=> com.thetvdb://series/486993 :: episode(episode=1..130, order=official, season=1)
+
 #[discovered name tags relation dates size]
 net.anidb://anime/18797 :: episode(episode=1..4) <=> com.thetvdb://series/446908 :: episode(episode=1..4, order=official, season=2)
 
