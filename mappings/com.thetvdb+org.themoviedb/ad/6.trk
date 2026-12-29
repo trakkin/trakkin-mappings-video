@@ -754,6 +754,9 @@ org.themoviedb://tv/2568 :: episode(episode=1..5, season=0) <=> com.thetvdb://se
 #[discovered name dates size]
 org.themoviedb://tv/199355 :: season(season=12) <=> com.thetvdb://series/279238 :: season(order=official, season=12)
 
+#[discovered through "net.anidb" through "co.anilist" through "net.myanimelist"]
+org.themoviedb://movie/31034 <=> com.thetvdb://series/85312 :: episode(episode=1, order=official, season=0)
+
 #[discovered name dates size]
 org.themoviedb://tv/199355 :: season(season=6) <=> com.thetvdb://series/279238 :: season(order=official, season=6)
 

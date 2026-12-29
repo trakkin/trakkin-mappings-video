@@ -304,9 +304,6 @@ org.themoviedb://movie/331684 <=> com.thetvdb://movie/340266
 #[discovered identifier name dates]
 org.themoviedb://movie/471779 <=> com.thetvdb://movie/335908
 
-#[discovered identifier name dates]
-org.themoviedb://tv/328915 :: episode(episode=1..149, season=1) <=> com.thetvdb://series/422663 :: episode(episode=1..149, order=official, season=1)
-
 #[discovered identifier name tags dates titles]
 org.themoviedb://tv/296261 :: episode(episode=1, season=8) <=> com.thetvdb://series/229041 :: episode(episode=13, order=official, season=7)
 
@@ -445,7 +442,7 @@ org.themoviedb://tv/296261 :: season(season=5) <=> com.thetvdb://series/229041 :
 #[discovered identifier name dates titles]
 org.themoviedb://tv/41280 :: season(season=4) <=> com.thetvdb://series/82138 :: season(order=official, season=4)
 
-#[discovered identifier name dates]
+#[discovered identifier name dates size]
 org.themoviedb://tv/328915 :: season(season=1) <=> com.thetvdb://series/422663 :: season(order=official, season=1)
 
 #[discovered identifier name dates]
@@ -538,7 +535,7 @@ org.themoviedb://tv/99091 :: season(season=1) <=> com.thetvdb://series/376678 ::
 #[discovered identifier name size]
 org.themoviedb://tv/255541 <=> com.thetvdb://series/431779
 
-#[discovered identifier name dates]
+#[discovered identifier name dates size]
 org.themoviedb://tv/328915 <=> com.thetvdb://series/422663
 
 #[discovered identifier name dates titles]
@@ -636,6 +633,9 @@ org.themoviedb://tv/39304 :: episode(episode=1..11, season=1) <=> com.thetvdb://
 
 #[discovered identifier name]
 org.themoviedb://tv/329780 :: season(season=1) <=> com.thetvdb://series/478821 :: season(order=official, season=1)
+
+#[discovered identifier name dates size]
+org.themoviedb://tv/328915 :: episode(episode=1..157, season=1) <=> com.thetvdb://series/422663 :: episode(episode=1..157, order=official, season=1)
 
 #[discovered identifier name dates titles]
 org.themoviedb://tv/6929 :: episode(episode=1..13, season=1) <=> com.thetvdb://series/275211 :: episode(episode=1..13, order=official, season=1)

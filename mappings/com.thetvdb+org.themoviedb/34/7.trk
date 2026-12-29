@@ -499,6 +499,12 @@ org.themoviedb://movie/237766 <=> com.thetvdb://movie/171192
 #[discovered identifier name dates]
 org.themoviedb://movie/1649 <=> com.thetvdb://movie/2559
 
+#[discovered identifier name dates size]
+org.themoviedb://tv/12196 :: episode(episode=1..130, season=1) <=> com.thetvdb://series/487037 :: episode(episode=1..130, order=official, season=1)
+
+#[discovered identifier name dates size]
+org.themoviedb://tv/12196 <=> com.thetvdb://series/487037
+
 #[discovered identifier name dates titles size]
 org.themoviedb://tv/258353 :: episode(episode=1..6, season=2) <=> com.thetvdb://series/451627 :: episode(episode=1..6, order=official, season=2)
 
@@ -540,6 +546,9 @@ org.themoviedb://movie/608540 <=> com.thetvdb://movie/307040
 
 #[discovered identifier name]
 org.themoviedb://movie/536808 <=> com.thetvdb://movie/23139
+
+#[discovered identifier name dates size]
+org.themoviedb://tv/12196 :: season(season=1) <=> com.thetvdb://series/487037 :: season(order=official, season=1)
 
 #[discovered name dates titles size]
 org.themoviedb://tv/321316 :: episode(episode=1..8, season=1) <=> com.thetvdb://series/478616 :: episode(episode=1..8, order=absolute, season=1)

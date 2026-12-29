@@ -76,9 +76,6 @@ org.themoviedb://tv/227469 :: episode(episode=1..8, season=3) <=> com.thetvdb://
 #[discovered identifier name dates]
 org.themoviedb://movie/656742 <=> com.thetvdb://movie/262532
 
-#[discovered identifier name tags dates]
-org.themoviedb://tv/259844 :: episode(episode=1..240, season=1) <=> com.thetvdb://series/449563 :: episode(episode=1..240, order=official, season=1)
-
 #[discovered identifier name tags dates size]
 org.themoviedb://tv/88865 :: season(season=1) <=> com.thetvdb://series/319976 :: season(order=official, season=1)
 
@@ -135,6 +132,9 @@ org.themoviedb://tv/2833 :: season(season=1) <=> com.thetvdb://series/76365 :: s
 
 #[discovered identifier name]
 org.themoviedb://movie/913849 <=> com.thetvdb://movie/341995
+
+#[discovered identifier name tags dates]
+org.themoviedb://tv/259844 :: episode(episode=213..250, season=1) <=> com.thetvdb://series/449563 :: episode(episode=213..250, order=absolute, season=1)
 
 #[discovered identifier name dates]
 org.themoviedb://movie/52938 <=> com.thetvdb://movie/212856
@@ -508,9 +508,6 @@ org.themoviedb://movie/218902 <=> com.thetvdb://movie/162234
 #[discovered identifier name dates]
 org.themoviedb://movie/455376 <=> com.thetvdb://movie/267853
 
-#[discovered identifier name tags dates]
-org.themoviedb://tv/259844 :: episode(episode=213..240, season=1) <=> com.thetvdb://series/449563 :: episode(episode=213..240, order=absolute, season=1)
-
 #[discovered identifier name dates size]
 org.themoviedb://tv/273120 <=> com.thetvdb://series/466626
 
@@ -522,6 +519,9 @@ org.themoviedb://movie/142906 <=> com.thetvdb://movie/217788
 
 #[discovered identifier name dates titles size]
 org.themoviedb://tv/72232 :: episode(episode=1..11, season=1) <=> com.thetvdb://series/300910 :: episode(episode=1..11, order=official, season=1)
+
+#[discovered identifier name tags dates]
+org.themoviedb://tv/259844 :: episode(episode=1..250, season=1) <=> com.thetvdb://series/449563 :: episode(episode=1..250, order=official, season=1)
 
 #[discovered identifier name dates]
 org.themoviedb://tv/254996 :: season(season=1) <=> com.thetvdb://series/450127 :: season(order=official, season=1)

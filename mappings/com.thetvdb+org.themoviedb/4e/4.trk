@@ -154,6 +154,9 @@ org.themoviedb://movie/291779 <=> com.thetvdb://movie/272417
 #[discovered identifier name tags dates titles size]
 org.themoviedb://tv/84508 :: episode(episode=30, season=2) <=> com.thetvdb://series/325402 :: episode(episode=28, order=dvd, season=2)
 
+#[discovered identifier name dates size]
+org.themoviedb://tv/237786 :: episode(episode=1..6, season=1) <=> com.thetvdb://series/441154 :: episode(episode=1..6, order=official, season=1)
+
 #[discovered identifier name dates titles]
 org.themoviedb://tv/58559 :: season(season=3) <=> com.thetvdb://series/247965 :: season(order=official, season=3)
 
@@ -280,9 +283,6 @@ org.themoviedb://tv/239233 <=> com.thetvdb://series/442222
 #[discovered identifier name dates titles size]
 org.themoviedb://tv/121332 <=> com.thetvdb://series/328853
 
-#[discovered identifier name dates]
-org.themoviedb://tv/237786 :: episode(episode=1, season=1) <=> com.thetvdb://series/441154 :: episode(episode=1, order=official, season=1)
-
 #[discovered identifier name dates titles size]
 org.themoviedb://tv/101438 :: season(season=2) <=> com.thetvdb://series/379487 :: season(order=official, season=2)
 
@@ -402,6 +402,9 @@ org.themoviedb://tv/84508 :: episode(episode=42, season=4) <=> com.thetvdb://ser
 
 #[discovered identifier name dates titles size]
 org.themoviedb://tv/35576 :: episode(episode=1..10, season=5) <=> com.thetvdb://series/81729 :: episode(episode=1..10, order=official, season=5)
+
+#[discovered identifier name dates size]
+org.themoviedb://tv/237786 :: season(season=1) <=> com.thetvdb://series/441154 :: season(order=official, season=1)
 
 #[discovered identifier name dates titles]
 org.themoviedb://tv/58559 :: episode(episode=1..8, season=8) <=> com.thetvdb://series/247965 :: episode(episode=1..8, order=official, season=8)
@@ -790,7 +793,7 @@ org.themoviedb://tv/84508 :: episode(episode=48, season=3) <=> com.thetvdb://ser
 #[discovered identifier name dates titles]
 org.themoviedb://tv/203985 <=> com.thetvdb://series/421146
 
-#[discovered identifier name dates]
+#[discovered identifier name dates size]
 org.themoviedb://tv/237786 <=> com.thetvdb://series/441154
 
 #[discovered identifier name tags dates titles size]

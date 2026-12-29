@@ -1,6 +1,12 @@
 #[discovered name tags dates size]
 net.myanimelist://anime/55720 :: episode(episode=1..2) <=> org.themoviedb://tv/291946 :: episode(episode=1..2, season=1)
 
+#[discovered tags relation dates size]
+net.myanimelist://anime/65978 :: episode(episode=1..26) <=> org.themoviedb://tv/196399 :: episode(episode=1..26, season=2)
+
+#[discovered tags relation dates size]
+net.myanimelist://anime/65978 <=> org.themoviedb://tv/196399 :: season(season=2)
+
 #[discovered name tags dates size]
 net.myanimelist://anime/55720 <=> org.themoviedb://tv/291946
 

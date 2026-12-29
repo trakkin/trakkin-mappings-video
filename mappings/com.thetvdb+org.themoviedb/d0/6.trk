@@ -100,6 +100,9 @@ org.themoviedb://tv/205917 :: season(season=1) <=> com.thetvdb://series/415312 :
 #[discovered identifier name dates titles]
 org.themoviedb://tv/35480 :: episode(episode=1..2, season=1) <=> com.thetvdb://series/487029 :: episode(episode=1..2, order=absolute, season=1)
 
+#[discovered identifier name dates titles]
+org.themoviedb://tv/35480 :: episode(episode=1..2, season=0) <=> com.thetvdb://series/487029 :: episode(episode=1..2, order=official, season=0)
+
 #[discovered identifier name dates size]
 org.themoviedb://tv/226762 :: season(season=1) <=> com.thetvdb://series/434939 :: season(order=official, season=1)
 
