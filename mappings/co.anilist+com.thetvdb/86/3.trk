@@ -15,3 +15,9 @@ co.anilist://media/163329 :: episode(episode=1..13) <=> com.thetvdb://series/393
 
 #[discovered name tags dates size]
 co.anilist://media/197731 :: episode(episode=1..12) <=> com.thetvdb://series/464977 :: episode(episode=1..12, order=absolute, season=1)
+
+#[discovered name tags relation dates]
+co.anilist://media/213353 :: episode(episode=1) <=> com.thetvdb://series/361218 :: episode(episode=5, order=official, season=0)
+
+#[discovered name tags relation dates]
+co.anilist://media/213353 <=> com.thetvdb://series/361218 :: episode(episode=5, order=official, season=0)

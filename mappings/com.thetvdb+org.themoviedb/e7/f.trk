@@ -106,6 +106,9 @@ org.themoviedb://tv/92496 <=> com.thetvdb://series/457604
 #[discovered identifier name tags dates titles size]
 org.themoviedb://tv/10826 :: episode(episode=113, season=1) <=> com.thetvdb://series/71952 :: episode(episode=101, order=absolute, season=1)
 
+#[discovered identifier name dates size]
+org.themoviedb://tv/6054 :: episode(episode=1..27, season=1) <=> com.thetvdb://series/477174 :: episode(episode=1..27, order=official, season=1)
+
 #[discovered identifier name tags dates]
 org.themoviedb://movie/402536 <=> com.thetvdb://movie/119707
 
@@ -304,7 +307,7 @@ org.themoviedb://tv/219147 <=> com.thetvdb://series/430364
 #[discovered identifier name dates titles size]
 org.themoviedb://tv/67158 :: season(season=1) <=> com.thetvdb://series/313540 :: season(order=official, season=1)
 
-#[discovered identifier name dates]
+#[discovered identifier name dates size]
 org.themoviedb://tv/6054 <=> com.thetvdb://series/477174
 
 #[discovered identifier name dates]
@@ -315,9 +318,6 @@ org.themoviedb://tv/76837 :: episode(episode=1..6, season=7) <=> com.thetvdb://s
 
 #[discovered identifier name tags dates titles size]
 org.themoviedb://tv/10826 :: episode(episode=18, season=1) <=> com.thetvdb://series/71952 :: episode(episode=15, order=absolute, season=1)
-
-#[discovered identifier name dates]
-org.themoviedb://tv/6054 :: episode(episode=1..4, season=1) <=> com.thetvdb://series/477174 :: episode(episode=1..4, order=official, season=1)
 
 #[discovered identifier name dates]
 org.themoviedb://movie/53670 <=> com.thetvdb://movie/80798
@@ -642,6 +642,9 @@ org.themoviedb://tv/314516 <=> com.thetvdb://series/474340
 
 #[discovered identifier name dates titles size]
 org.themoviedb://tv/76837 <=> com.thetvdb://series/312690
+
+#[discovered identifier name dates size]
+org.themoviedb://tv/6054 :: season(season=1) <=> com.thetvdb://series/477174 :: season(order=official, season=1)
 
 #[discovered identifier name tags dates titles size]
 org.themoviedb://tv/10826 :: episode(episode=15, season=1) <=> com.thetvdb://series/71952 :: episode(episode=6, order=absolute, season=1)

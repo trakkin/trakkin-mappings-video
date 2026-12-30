@@ -433,11 +433,17 @@ org.themoviedb://tv/96475 :: episode(episode=1, season=1) <=> com.thetvdb://seri
 #[discovered identifier name]
 org.themoviedb://movie/191857 <=> com.thetvdb://movie/220585
 
+#[discovered identifier tags dates]
+org.themoviedb://tv/125333 :: episode(episode=1..25, season=1) <=> com.thetvdb://series/487097 :: episode(episode=1..25, order=official, season=1)
+
 #[discovered identifier name dates titles size]
 org.themoviedb://tv/29906 :: season(season=1) <=> com.thetvdb://series/75309 :: season(order=official, season=1)
 
 #[discovered identifier name tags dates]
 org.themoviedb://movie/415540 <=> com.thetvdb://movie/170933
+
+#[discovered identifier tags dates]
+org.themoviedb://tv/125333 <=> com.thetvdb://series/487097
 
 #[discovered identifier name dates titles size]
 org.themoviedb://tv/81918 <=> com.thetvdb://series/349670

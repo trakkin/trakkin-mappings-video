@@ -11,16 +11,13 @@ co.anilist://media/882 :: episode(episode=1) <=> com.thetvdb://series/76665 :: e
 co.anilist://media/882 :: episode(episode=1) <=> com.thetvdb://series/76665 :: episode(episode=113, order=absolute, season=1)
 
 #[discovered name tags relation dates]
-co.anilist://media/20657 :: episode(episode=2..13) <=> com.thetvdb://series/281275 :: episode(episode=1..12, order=dvd, season=1)
-
-#[discovered name tags relation dates]
 co.anilist://media/20657 :: episode(episode=2..13) <=> com.thetvdb://series/281275 :: episode(episode=1..12, order=absolute, season=1)
 
 #[discovered name tags relation dates]
-co.anilist://media/20657 :: episode(episode=1) <=> com.thetvdb://series/281275 :: episode(episode=13, order=dvd, season=1)
+co.anilist://media/882 <=> com.thetvdb://series/76665 :: episode(episode=113, order=absolute, season=1)
 
 #[discovered name tags relation dates]
-co.anilist://media/882 <=> com.thetvdb://series/76665 :: episode(episode=113, order=absolute, season=1)
+co.anilist://media/20657 :: episode(episode=1..13) <=> com.thetvdb://series/281275 :: episode(episode=1..13, order=dvd, season=1)
 
 #[discovered name tags relation dates]
 co.anilist://media/882 <=> com.thetvdb://series/76665 :: episode(episode=13, order=dvd, season=0)
