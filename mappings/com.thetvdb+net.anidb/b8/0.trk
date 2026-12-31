@@ -3,3 +3,9 @@ net.anidb://anime/7127 <=> com.thetvdb://movie/161195
 
 #[discovered identifier tags dates]
 net.anidb://anime/7183 <=> com.thetvdb://movie/41934
+
+#[discovered name tags dates titles]
+net.anidb://anime/19726 :: episode(episode=1..2) <=> com.thetvdb://series/470611 :: episode(episode=1..2, order=official, season=1)
+
+#[discovered name tags dates titles]
+net.anidb://anime/19726 :: episode(episode=1..2) <=> com.thetvdb://series/470611 :: episode(episode=1..2, order=absolute, season=1)

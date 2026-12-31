@@ -5,6 +5,12 @@ net.anidb://anime/7885 :: episode(episode=1) <=> co.anilist://media/9340 :: epis
 net.anidb://anime/7885 <=> co.anilist://media/9340
 
 #[discovered identifier name tags dates]
+net.anidb://anime/19726 :: episode(episode=1..4) <=> co.anilist://media/202503 :: episode(episode=1..4)
+
+#[discovered identifier name tags dates]
+co.anilist://media/202503 <=> net.anidb://anime/19726 :: episode(episode=1)
+
+#[discovered identifier name tags dates]
 net.anidb://anime/5008 <=> co.anilist://media/5622
 
 #[discovered identifier name tags dates]
