@@ -4,8 +4,14 @@ net.anidb://anime/18638 :: episode(episode=1..13) <=> org.themoviedb://tv/60761 
 #[discovered name dates]
 net.anidb://anime/13719 <=> org.themoviedb://movie/1372601
 
+#[discovered name dates]
+net.anidb://anime/20528 <=> org.themoviedb://tv/347625
+
 #[discovered name tags dates titles size]
 net.anidb://anime/337 <=> org.themoviedb://tv/20485
+
+#[discovered name dates]
+net.anidb://anime/20528 :: episode(episode=1..2) <=> org.themoviedb://tv/347625 :: episode(episode=1..2, season=1)
 
 #[discovered name tags dates titles size]
 net.anidb://anime/337 :: episode(episode=1..26) <=> org.themoviedb://tv/20485 :: episode(episode=1..26, season=1)

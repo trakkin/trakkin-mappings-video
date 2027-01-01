@@ -136,8 +136,14 @@ org.themoviedb://tv/198263 <=> com.thetvdb://series/419347
 #[discovered identifier name dates]
 org.themoviedb://movie/103870 <=> com.thetvdb://movie/144144
 
+#[discovered identifier name dates size]
+org.themoviedb://tv/301708 :: season(season=2) <=> com.thetvdb://series/470041 :: season(order=official, season=2)
+
 #[discovered identifier name dates]
 org.themoviedb://movie/95320 <=> com.thetvdb://movie/93660
+
+#[discovered identifier name dates size]
+org.themoviedb://tv/301708 :: episode(episode=1..8, season=2) <=> com.thetvdb://series/470041 :: episode(episode=1..8, order=official, season=2)
 
 #[discovered identifier name dates titles]
 org.themoviedb://tv/13654 :: episode(episode=1..19, season=7) <=> com.thetvdb://series/76376 :: episode(episode=1..19, order=official, season=7)
@@ -165,9 +171,6 @@ org.themoviedb://tv/77977 :: episode(episode=1..10, season=1) <=> com.thetvdb://
 
 #[discovered identifier name dates]
 org.themoviedb://tv/131781 :: episode(episode=1..3, season=1) <=> com.thetvdb://series/406034 :: episode(episode=1..3, order=official, season=1)
-
-#[discovered identifier name dates]
-org.themoviedb://tv/301708 :: episode(episode=1..6, season=2) <=> com.thetvdb://series/470041 :: episode(episode=1..6, order=official, season=2)
 
 #[discovered identifier name dates]
 org.themoviedb://movie/340887 <=> com.thetvdb://movie/196838
@@ -385,7 +388,7 @@ org.themoviedb://movie/127004 <=> com.thetvdb://movie/42273
 #[discovered identifier name dates titles]
 org.themoviedb://tv/129876 :: season(season=6) <=> com.thetvdb://series/379554 :: season(order=official, season=6)
 
-#[discovered identifier name dates]
+#[discovered identifier name dates size]
 org.themoviedb://tv/301708 :: season(season=1) <=> com.thetvdb://series/470041 :: season(order=official, season=1)
 
 #[discovered identifier dates size]
@@ -550,7 +553,7 @@ org.themoviedb://movie/346217 <=> com.thetvdb://movie/206050
 #[discovered identifier name dates size]
 org.themoviedb://tv/115065 :: season(season=1) <=> com.thetvdb://series/408932 :: season(order=official, season=1)
 
-#[discovered identifier name dates]
+#[discovered identifier name dates size]
 org.themoviedb://tv/301708 :: episode(episode=1..10, season=1) <=> com.thetvdb://series/470041 :: episode(episode=1..10, order=official, season=1)
 
 #[discovered identifier name dates]
@@ -655,7 +658,7 @@ org.themoviedb://tv/329960 <=> com.thetvdb://series/251796
 #[discovered identifier name]
 org.themoviedb://movie/144454 <=> com.thetvdb://movie/100759
 
-#[discovered identifier name dates]
+#[discovered identifier name dates size]
 org.themoviedb://tv/301708 <=> com.thetvdb://series/470041
 
 #[discovered identifier name dates]

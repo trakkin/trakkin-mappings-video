@@ -88,9 +88,6 @@ org.themoviedb://movie/101217 <=> com.thetvdb://movie/100173
 #[discovered identifier name dates size]
 org.themoviedb://tv/224054 :: episode(episode=1..13, season=1) <=> com.thetvdb://series/432649 :: episode(episode=1..13, order=official, season=1)
 
-#[discovered identifier name tags dates]
-org.themoviedb://tv/46195 :: episode(episode=11..14, season=5) <=> com.thetvdb://series/102261 :: episode(episode=69..72, order=absolute, season=1)
-
 #[discovered identifier name dates]
 org.themoviedb://movie/211317 <=> com.thetvdb://movie/84155
 
@@ -136,6 +133,9 @@ org.themoviedb://tv/46195 :: season(season=2) <=> com.thetvdb://series/102261 ::
 #[discovered identifier name dates]
 org.themoviedb://movie/449774 <=> com.thetvdb://movie/285977
 
+#[discovered through "net.anidb" through "co.anilist" through "net.myanimelist"]
+org.themoviedb://tv/343752 :: season(season=1) <=> com.thetvdb://series/102261 :: season(order=dvd, season=10)
+
 #[discovered identifier name tags dates titles size]
 org.themoviedb://tv/17911 <=> com.thetvdb://series/106341
 
@@ -144,9 +144,6 @@ org.themoviedb://tv/109808 <=> com.thetvdb://series/414273
 
 #[discovered identifier name dates]
 org.themoviedb://movie/291509 <=> com.thetvdb://movie/178363
-
-#[discovered identifier name tags dates]
-org.themoviedb://tv/46195 :: episode(episode=11..14, season=5) <=> com.thetvdb://series/102261 :: episode(episode=1..4, order=dvd, season=11)
 
 #[discovered identifier name tags dates]
 org.themoviedb://movie/100391 <=> com.thetvdb://movie/65056
@@ -234,6 +231,9 @@ org.themoviedb://tv/37871 :: episode(episode=1..8, season=4) <=> com.thetvdb://s
 
 #[discovered identifier name dates size]
 org.themoviedb://tv/112218 :: season(season=2) <=> com.thetvdb://series/389590 :: season(order=official, season=2)
+
+#[discovered identifier name tags dates]
+org.themoviedb://tv/46195 :: episode(episode=11..17, season=5) <=> com.thetvdb://series/102261 :: episode(episode=69..75, order=absolute, season=1)
 
 #[discovered identifier name dates]
 org.themoviedb://movie/29303 <=> com.thetvdb://movie/211184
@@ -364,14 +364,14 @@ org.themoviedb://movie/384145 <=> com.thetvdb://movie/258051
 #[discovered identifier dates]
 org.themoviedb://movie/310745 <=> com.thetvdb://movie/241877
 
+#[discovered identifier name tags dates]
+org.themoviedb://tv/46195 :: episode(episode=17, season=5) <=> com.thetvdb://series/102261 :: episode(episode=2, order=alternate, season=16)
+
 #[discovered identifier name dates titles]
 org.themoviedb://tv/42150 :: episode(episode=2..8, season=2) <=> com.thetvdb://series/265365 :: episode(episode=2..8, order=official, season=2)
 
 #[discovered identifier name dates size]
 org.themoviedb://tv/136316 <=> com.thetvdb://series/382092
-
-#[discovered identifier name tags dates]
-org.themoviedb://tv/46195 :: episode(episode=11..14, season=5) <=> com.thetvdb://series/102261 :: episode(episode=1..4, order=official, season=6)
 
 #[discovered identifier name dates size]
 org.themoviedb://tv/136316 :: episode(episode=1..16, season=1) <=> com.thetvdb://series/382092 :: episode(episode=1..16, order=official, season=1)
@@ -402,6 +402,9 @@ org.themoviedb://tv/86771 :: episode(episode=1..7, season=5) <=> com.thetvdb://s
 
 #[discovered through "net.anidb" through "co.anilist" through "net.myanimelist"]
 org.themoviedb://movie/362585 <=> com.thetvdb://series/102261 :: episode(episode=3, order=alternate, season=2)
+
+#[discovered through "net.anidb" through "co.anilist" through "net.myanimelist"]
+org.themoviedb://tv/343752 :: episode(episode=1..6, season=1) <=> com.thetvdb://series/102261 :: episode(episode=33..38, order=official, season=0)
 
 #[discovered identifier name dates]
 org.themoviedb://tv/305668 :: episode(episode=1..4, season=1) <=> com.thetvdb://series/470606 :: episode(episode=1..4, order=official, season=1)
@@ -461,6 +464,9 @@ org.themoviedb://movie/151356 <=> com.thetvdb://movie/85224
 org.themoviedb://movie/347090 <=> com.thetvdb://movie/104025
 
 #[discovered through "net.anidb" through "co.anilist" through "net.myanimelist"]
+org.themoviedb://tv/343752 :: season(season=1) <=> com.thetvdb://series/102261 :: season(order=alternate, season=14)
+
+#[discovered through "net.anidb" through "co.anilist" through "net.myanimelist"]
 org.themoviedb://movie/362584 <=> com.thetvdb://series/102261 :: episode(episode=2, order=alternate, season=2)
 
 #[discovered identifier name dates]
@@ -514,6 +520,9 @@ org.themoviedb://tv/46195 :: season(season=2) <=> com.thetvdb://series/102261 ::
 #[discovered identifier name dates]
 org.themoviedb://movie/1162650 <=> com.thetvdb://movie/349048
 
+#[discovered through "net.anidb" through "co.anilist" through "net.myanimelist"]
+org.themoviedb://tv/343752 :: episode(episode=1..6, season=1) <=> com.thetvdb://series/102261 :: episode(episode=1..6, order=alternate, season=14)
+
 #[discovered identifier name size]
 org.themoviedb://tv/226978 <=> com.thetvdb://series/434856
 
@@ -528,6 +537,9 @@ org.themoviedb://tv/46195 :: episode(episode=2..4, season=0) <=> com.thetvdb://s
 
 #[discovered identifier name tags dates]
 org.themoviedb://tv/46195 :: episode(episode=2..4, season=0) <=> com.thetvdb://series/102261 :: episode(episode=13..15, order=alternate, season=1)
+
+#[discovered through "net.anidb" through "co.anilist" through "net.myanimelist"]
+org.themoviedb://tv/343752 :: episode(episode=1..6, season=1) <=> com.thetvdb://series/102261 :: episode(episode=1..6, order=dvd, season=10)
 
 #[discovered identifier name dates]
 org.themoviedb://movie/265542 <=> com.thetvdb://movie/320157
@@ -580,11 +592,11 @@ org.themoviedb://tv/46195 :: season(season=3) <=> com.thetvdb://series/102261 ::
 #[discovered identifier name tags dates]
 org.themoviedb://tv/46195 :: episode(episode=11, season=0) <=> com.thetvdb://series/102261 :: episode(episode=5, order=alternate, season=6)
 
+#[discovered through "net.anidb" through "co.anilist" through "net.myanimelist"]
+org.themoviedb://tv/343752 <=> com.thetvdb://series/102261 :: season(order=dvd, season=10)
+
 #[discovered name dates titles]
 org.themoviedb://tv/243157 <=> com.thetvdb://series/435611
-
-#[discovered identifier name tags dates]
-org.themoviedb://tv/46195 :: episode(episode=12..14, season=5) <=> com.thetvdb://series/102261 :: episode(episode=1..3, order=alternate, season=17)
 
 #[discovered identifier name dates titles size]
 org.themoviedb://tv/37871 :: season(season=3) <=> com.thetvdb://series/209971 :: season(order=official, season=3)
@@ -600,6 +612,9 @@ org.themoviedb://tv/109808 :: season(season=1) <=> com.thetvdb://series/414273 :
 
 #[discovered identifier name dates]
 org.themoviedb://movie/491397 <=> com.thetvdb://movie/293925
+
+#[discovered through "net.anidb" through "co.anilist" through "net.myanimelist"]
+org.themoviedb://tv/343752 <=> com.thetvdb://series/102261 :: season(order=alternate, season=14)
 
 #[discovered identifier name dates]
 org.themoviedb://movie/263915 <=> com.thetvdb://movie/100884
@@ -629,10 +644,16 @@ org.themoviedb://tv/109808 :: episode(episode=1..6, season=1) <=> com.thetvdb://
 org.themoviedb://tv/314646 :: episode(episode=1..8, season=1) <=> com.thetvdb://series/474755 :: episode(episode=1..8, order=official, season=1)
 
 #[discovered identifier name tags dates]
+org.themoviedb://tv/46195 :: episode(episode=12..16, season=5) <=> com.thetvdb://series/102261 :: episode(episode=1..5, order=alternate, season=17)
+
+#[discovered identifier name tags dates]
 org.themoviedb://tv/46195 :: episode(episode=10, season=0) <=> com.thetvdb://series/102261 :: episode(episode=6, order=alternate, season=5)
 
 #[discovered identifier name tags dates]
 org.themoviedb://tv/46195 :: episode(episode=1..12, season=4) <=> com.thetvdb://series/102261 :: episode(episode=50..61, order=absolute, season=1)
+
+#[discovered identifier name tags dates]
+org.themoviedb://tv/46195 :: episode(episode=11..17, season=5) <=> com.thetvdb://series/102261 :: episode(episode=1..7, order=official, season=6)
 
 #[discovered identifier name dates]
 org.themoviedb://tv/282393 :: episode(episode=1..25, season=1) <=> com.thetvdb://series/468340 :: episode(episode=1..25, order=official, season=1)
@@ -714,6 +735,9 @@ org.themoviedb://tv/75816 :: episode(episode=1..6, season=1) <=> com.thetvdb://s
 
 #[discovered identifier name dates titles]
 org.themoviedb://tv/42150 :: episode(episode=11, season=1) <=> com.thetvdb://series/265365 :: episode(episode=11, order=official, season=1)
+
+#[discovered identifier name tags dates]
+org.themoviedb://tv/46195 :: episode(episode=11..17, season=5) <=> com.thetvdb://series/102261 :: episode(episode=1..7, order=dvd, season=11)
 
 #[discovered identifier name tags dates titles size]
 org.themoviedb://tv/228672 :: episode(episode=2, season=1) <=> com.thetvdb://series/454056 :: episode(episode=1, order=official, season=1)
