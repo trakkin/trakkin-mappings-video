@@ -451,6 +451,9 @@ org.themoviedb://movie/444723 <=> com.thetvdb://movie/171375
 #[discovered identifier name dates size]
 org.themoviedb://tv/222809 :: episode(episode=1..5, season=1) <=> com.thetvdb://series/403571 :: episode(episode=1..5, order=official, season=1)
 
+#[discovered identifier dates titles]
+org.themoviedb://tv/33297 :: episode(episode=10, season=11) <=> com.thetvdb://series/140141 :: episode(episode=1, order=official, season=12)
+
 #[discovered identifier name tags dates size]
 org.themoviedb://tv/22098 :: season(season=1) <=> com.thetvdb://series/79241 :: season(order=official, season=1)
 

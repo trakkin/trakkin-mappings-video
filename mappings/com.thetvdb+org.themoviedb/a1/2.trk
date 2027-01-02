@@ -286,6 +286,9 @@ org.themoviedb://movie/777620 <=> com.thetvdb://movie/332928
 #[discovered identifier name dates]
 org.themoviedb://tv/216697 :: episode(episode=1..4, season=1) <=> com.thetvdb://series/424184 :: episode(episode=1..4, order=official, season=1)
 
+#[discovered name dates titles]
+org.themoviedb://tv/255471 :: season(season=1) <=> com.thetvdb://series/487263 :: season(order=official, season=1)
+
 #[discovered identifier name size]
 org.themoviedb://tv/82120 <=> com.thetvdb://series/366468
 
@@ -432,6 +435,9 @@ org.themoviedb://tv/155064 <=> com.thetvdb://series/414372
 
 #[discovered identifier name dates titles]
 org.themoviedb://tv/155064 :: season(season=1) <=> com.thetvdb://series/414372 :: season(order=official, season=1)
+
+#[discovered name dates titles]
+org.themoviedb://tv/255471 :: episode(episode=1..30, season=2) <=> com.thetvdb://series/487263 :: episode(episode=1..30, order=official, season=2)
 
 #[discovered identifier name dates]
 org.themoviedb://tv/56838 :: season(season=1) <=> com.thetvdb://series/271614 :: season(order=official, season=1)
@@ -607,6 +613,9 @@ org.themoviedb://movie/68199 <=> com.thetvdb://movie/68074
 #[discovered identifier name dates]
 org.themoviedb://movie/633146 <=> com.thetvdb://movie/202300
 
+#[discovered name dates titles]
+org.themoviedb://tv/255471 :: episode(episode=1..20, season=1) <=> com.thetvdb://series/487263 :: episode(episode=1..20, order=official, season=1)
+
 #[discovered identifier name dates size]
 org.themoviedb://tv/15135 :: episode(episode=1..77, season=1) <=> com.thetvdb://series/224201 :: episode(episode=1..77, order=official, season=1)
 
@@ -705,6 +714,9 @@ org.themoviedb://tv/216697 <=> com.thetvdb://series/424184
 
 #[discovered identifier name tags dates size]
 org.themoviedb://tv/286691 :: episode(episode=1..12, season=1) <=> com.thetvdb://series/456934 :: episode(episode=1..12, order=absolute, season=1)
+
+#[discovered name dates titles]
+org.themoviedb://tv/255471 <=> com.thetvdb://series/487263
 
 #[discovered identifier dates]
 org.themoviedb://movie/1018268 <=> com.thetvdb://movie/138556

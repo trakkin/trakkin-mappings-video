@@ -482,6 +482,9 @@ org.themoviedb://movie/156471 <=> com.thetvdb://movie/172234
 org.themoviedb://movie/346828 <=> com.thetvdb://movie/277730
 
 #[discovered identifier name dates]
+org.themoviedb://tv/74405 :: season(season=2) <=> com.thetvdb://series/262629 :: season(order=official, season=3)
+
+#[discovered identifier name dates]
 org.themoviedb://tv/74405 :: episode(episode=12..13, season=1) <=> com.thetvdb://series/262629 :: episode(episode=4..5, order=dvd, season=2)
 
 #[discovered identifier name dates]

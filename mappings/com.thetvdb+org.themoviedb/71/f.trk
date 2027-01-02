@@ -29,6 +29,9 @@ org.themoviedb://tv/757 :: season(season=2) <=> com.thetvdb://series/336094 :: s
 org.themoviedb://tv/26324 :: episode(episode=1, season=5) <=> com.thetvdb://series/80701 :: episode(episode=5, order=dvd, season=5)
 
 #[discovered identifier name dates titles]
+org.themoviedb://tv/26324 :: episode(episode=1..7, season=21) <=> com.thetvdb://series/80701 :: episode(episode=1..7, order=official, season=21)
+
+#[discovered identifier name dates titles]
 org.themoviedb://tv/26324 :: episode(episode=5, season=12) <=> com.thetvdb://series/80701 :: episode(episode=5, order=dvd, season=12)
 
 #[discovered identifier name dates]

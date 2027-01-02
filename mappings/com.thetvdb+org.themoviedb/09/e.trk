@@ -148,6 +148,9 @@ org.themoviedb://movie/446522 <=> com.thetvdb://movie/257113
 #[discovered identifier name dates]
 org.themoviedb://movie/1514863 <=> com.thetvdb://movie/375390
 
+#[discovered identifier name dates]
+org.themoviedb://tv/75808 :: season(season=3) <=> com.thetvdb://series/338536 :: season(order=official, season=3)
+
 #[discovered identifier name dates size]
 org.themoviedb://tv/36901 :: episode(episode=1..11, season=1) <=> com.thetvdb://series/194691 :: episode(episode=1..11, order=official, season=1)
 
@@ -405,9 +408,6 @@ org.themoviedb://tv/221165 :: episode(episode=1..12, season=1) <=> com.thetvdb:/
 
 #[discovered identifier name dates size]
 org.themoviedb://tv/218671 <=> com.thetvdb://series/426507
-
-#[discovered identifier name dates]
-org.themoviedb://tv/75808 :: episode(episode=1..2, season=3) <=> com.thetvdb://series/338536 :: episode(episode=3..4, order=official, season=3)
 
 #[discovered identifier name dates size]
 org.themoviedb://tv/209004 :: season(season=1) <=> com.thetvdb://series/322237 :: season(order=official, season=1)
@@ -796,6 +796,9 @@ org.themoviedb://tv/63873 :: season(season=2) <=> com.thetvdb://series/300431 ::
 #[discovered identifier name dates]
 org.themoviedb://movie/373161 <=> com.thetvdb://movie/256834
 
+#[discovered identifier name dates]
+org.themoviedb://tv/75808 :: episode(episode=1..6, season=3) <=> com.thetvdb://series/338536 :: episode(episode=3..8, order=official, season=3)
+
 #[discovered identifier name dates titles]
 org.themoviedb://tv/62074 :: episode(episode=1..7, season=1) <=> com.thetvdb://series/235671 :: episode(episode=1..7, order=official, season=1)
 
@@ -852,9 +855,6 @@ org.themoviedb://movie/571344 <=> com.thetvdb://movie/302605
 
 #[discovered identifier name dates]
 org.themoviedb://movie/508175 <=> com.thetvdb://movie/118711
-
-#[discovered identifier name dates]
-org.themoviedb://tv/75808 :: episode(episode=4..6, season=3) <=> com.thetvdb://series/338536 :: episode(episode=6..8, order=official, season=3)
 
 #[discovered identifier name dates titles size]
 org.themoviedb://tv/226857 :: episode(episode=1..17, season=8) <=> com.thetvdb://series/350452 :: episode(episode=1..17, order=official, season=8)

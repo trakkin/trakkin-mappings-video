@@ -85,6 +85,9 @@ org.themoviedb://movie/215133 <=> com.thetvdb://movie/48125
 #[discovered identifier name dates]
 org.themoviedb://tv/214077 :: season(season=4) <=> com.thetvdb://series/427553 :: season(order=official, season=4)
 
+#[discovered identifier name]
+org.themoviedb://tv/333867 :: episode(episode=1, season=1) <=> com.thetvdb://series/486551 :: episode(episode=1, order=absolute, season=1)
+
 #[discovered identifier name tags dates titles size]
 org.themoviedb://tv/2192 :: episode(episode=1..25, season=3) <=> com.thetvdb://series/76828 :: episode(episode=1..25, order=official, season=3)
 

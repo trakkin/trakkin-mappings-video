@@ -712,6 +712,9 @@ org.themoviedb://tv/21630 :: episode(episode=1..4, season=1) <=> com.thetvdb://s
 #[discovered identifier name tags dates size]
 org.themoviedb://tv/318311 :: episode(episode=1, season=1) <=> com.thetvdb://series/457640 :: episode(episode=1, order=absolute, season=1)
 
+#[discovered through "net.anidb" through "co.anilist" through "net.myanimelist"]
+org.themoviedb://movie/1675042 <=> com.thetvdb://series/457640 :: episode(episode=2, order=official, season=0)
+
 #[discovered identifier name tags]
 org.themoviedb://movie/449958 <=> com.thetvdb://movie/228974
 

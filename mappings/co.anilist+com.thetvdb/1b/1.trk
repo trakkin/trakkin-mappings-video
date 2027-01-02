@@ -10,7 +10,7 @@ co.anilist://media/128740 <=> com.thetvdb://series/284131 :: episode(episode=12,
 #[discovered name tags dates]
 co.anilist://media/2080 <=> com.thetvdb://movie/165117
 
-#[discovered name dates size]
+#[discovered name relation dates size]
 co.anilist://media/119929 :: episode(episode=1..40) <=> com.thetvdb://series/388386 :: episode(episode=1..40, order=official, season=1)
 
 #[discovered name tags relation dates]
@@ -19,8 +19,8 @@ co.anilist://media/128740 :: episode(episode=1) <=> com.thetvdb://series/284131 
 #[discovered name tags dates]
 co.anilist://media/128740 <=> com.thetvdb://movie/157503
 
-#[discovered name dates size]
+#[discovered name relation dates size]
 co.anilist://media/119929 <=> com.thetvdb://series/388386 :: season(order=official, season=1)
 
-#[discovered name dates size]
+#[discovered name relation dates size]
 co.anilist://media/119929 :: episode(episode=1..40) <=> com.thetvdb://series/388386 :: episode(episode=1..40, order=absolute, season=1)

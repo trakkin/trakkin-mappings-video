@@ -1,3 +1,6 @@
+#[discovered through "net.anidb" through "net.myanimelist" through "org.themoviedb"]
+co.anilist://media/184072 <=> com.thetvdb://series/330692 :: season(order=official, season=4)
+
 #[discovered name tags relation dates size]
 co.anilist://media/3638 :: episode(episode=1..52) <=> com.thetvdb://series/128411 :: episode(episode=1..52, order=official, season=1)
 
@@ -45,6 +48,9 @@ co.anilist://media/8230 :: episode(episode=1) <=> com.thetvdb://series/81144 :: 
 
 #[discovered name tags dates size]
 co.anilist://media/133866 :: episode(episode=1..12) <=> com.thetvdb://series/419915 :: episode(episode=1..12, order=official, season=1)
+
+#[discovered through "net.anidb" through "net.myanimelist" through "org.themoviedb"]
+co.anilist://media/184072 :: episode(episode=1) <=> com.thetvdb://series/330692 :: episode(episode=1, order=official, season=4)
 
 #[discovered name tags relation dates size]
 co.anilist://media/3638 <=> com.thetvdb://series/128411 :: season(order=official, season=1)

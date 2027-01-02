@@ -151,6 +151,9 @@ org.themoviedb://tv/220903 :: episode(episode=1..15, season=4) <=> com.thetvdb:/
 #[discovered identifier name titles]
 org.themoviedb://tv/220903 :: episode(episode=1..15, season=3) <=> com.thetvdb://series/469334 :: episode(episode=1..15, order=official, season=3)
 
+#[discovered identifier name dates titles]
+org.themoviedb://tv/57714 :: episode(episode=1..6, season=5) <=> com.thetvdb://series/189771 :: episode(episode=1..6, order=official, season=5)
+
 #[discovered identifier name dates size]
 org.themoviedb://tv/229499 :: season(season=1) <=> com.thetvdb://series/439146 :: season(order=official, season=1)
 
@@ -174,9 +177,6 @@ org.themoviedb://movie/226901 <=> com.thetvdb://movie/73222
 
 #[discovered identifier name titles]
 org.themoviedb://tv/220903 <=> com.thetvdb://series/469334
-
-#[discovered identifier name dates titles]
-org.themoviedb://tv/57714 :: episode(episode=1..5, season=3) <=> com.thetvdb://series/189771 :: episode(episode=1..5, order=official, season=3)
 
 #[discovered name dates]
 org.themoviedb://tv/87441 :: episode(episode=1..4, season=1) <=> com.thetvdb://series/328809 :: episode(episode=1..4, order=official, season=1)
@@ -568,8 +568,14 @@ org.themoviedb://movie/630163 <=> com.thetvdb://movie/171721
 #[discovered name dates size]
 org.themoviedb://tv/106961 <=> com.thetvdb://series/294353
 
+#[discovered identifier name dates titles]
+org.themoviedb://tv/57714 :: episode(episode=1..6, season=3) <=> com.thetvdb://series/189771 :: episode(episode=1..6, order=official, season=3)
+
 #[discovered identifier name dates titles size]
 org.themoviedb://tv/70249 :: episode(episode=1..12, season=5) <=> com.thetvdb://series/306194 :: episode(episode=1..12, order=official, season=5)
+
+#[discovered identifier name dates titles]
+org.themoviedb://tv/57714 :: season(season=5) <=> com.thetvdb://series/189771 :: season(order=official, season=5)
 
 #[discovered identifier name titles]
 org.themoviedb://tv/220903 :: season(season=1) <=> com.thetvdb://series/469334 :: season(order=official, season=1)
